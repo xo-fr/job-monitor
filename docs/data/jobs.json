@@ -125523,6 +125523,18 @@
    "title": "Cloud Software Development Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Cloud-Software-Development-Engineer_JR0287694"
   },
+  "intel:aa19ec083d4d": {
+   "company": "Intel",
+   "first_seen": "2026-11-29",
+   "location": "India, Bangalore",
+   "posted_at": "2026-11-26",
+   "role": "platform",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Cloud Software Development Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Cloud-Software-Development-Engineer_JR0289578"
+  },
   "intel:ae63baf2ba21": {
    "company": "Intel",
    "first_seen": "2026-10-05",
@@ -235472,7 +235484,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 246,
+   "last": 245,
    "last_ok": "2026-11-29"
   },
   "Applied Materials": {
@@ -235657,8 +235669,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-11-27"
+   "last": 100,
+   "last_ok": "2026-11-29"
   },
   "Komodo Health": {
    "best": 30,
@@ -235886,6 +235898,6 @@
    "last_ok": "2026-11-28"
   }
  },
- "updated": "2026-11-29T07:54:10Z",
+ "updated": "2026-11-29T12:26:29Z",
  "version": 1
 }
