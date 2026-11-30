@@ -25916,6 +25916,18 @@
    "title": "Software Development Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer_R171304"
   },
+  "adobe:1863c56e3ba5": {
+   "company": "Adobe",
+   "first_seen": "2026-11-30",
+   "location": "Bangalore",
+   "posted_at": "2026-11-30",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer 3",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Software-Development-Engineer-3_R173822"
+  },
   "adobe:191f90729c1d": {
    "company": "Adobe",
    "first_seen": "2026-10-02",
@@ -25976,6 +25988,18 @@
    "title": "Member of Technical Staff 1",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Member-of-Technical-Staff-1_R171786"
   },
+  "adobe:3c695999cfc0": {
+   "company": "Adobe",
+   "first_seen": "2026-11-30",
+   "location": "Noida",
+   "posted_at": "2026-11-27",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer 3",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173717"
+  },
   "adobe:51f1e8187daf": {
    "company": "Adobe",
    "first_seen": "2026-10-02",
@@ -25999,6 +26023,18 @@
    "tier": "mid",
    "title": "Computer Scientist-I (Java)",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173668"
+  },
+  "adobe:61abb1d2faf5": {
+   "company": "Adobe",
+   "first_seen": "2026-11-30",
+   "location": "Noida",
+   "posted_at": "2026-11-26",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer 3",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173715"
   },
   "adobe:7d5364d254c9": {
    "company": "Adobe",
@@ -26072,6 +26108,18 @@
    "tier": "mid",
    "title": "Software Development Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer_R170776"
+  },
+  "adobe:e48da5d703e2": {
+   "company": "Adobe",
+   "first_seen": "2026-11-30",
+   "location": "Noida",
+   "posted_at": "2026-11-27",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer 3",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173673"
   },
   "adobe:ef448e12118b": {
    "company": "Adobe",
@@ -237389,8 +237437,8 @@
   },
   "Adobe": {
    "best": 80,
-   "last": 0,
-   "last_ok": "2026-11-26"
+   "last": 27,
+   "last_ok": "2026-11-30"
   },
   "Agoda": {
    "best": 360,
@@ -237509,7 +237557,7 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 30,
+   "last": 0,
    "last_ok": "2026-11-30"
   },
   "Experian": {
@@ -237544,7 +237592,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 97,
+   "last": 100,
    "last_ok": "2026-11-30"
   },
   "Groww": {
@@ -237629,7 +237677,7 @@
   },
   "MongoDB": {
    "best": 425,
-   "last": 423,
+   "last": 422,
    "last_ok": "2026-11-30"
   },
   "Morgan Stanley": {
@@ -237754,7 +237802,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 771,
+   "last": 770,
    "last_ok": "2026-11-30"
   },
   "Target": {
@@ -237818,6 +237866,6 @@
    "last_ok": "2026-11-28"
   }
  },
- "updated": "2026-11-30T12:07:58Z",
+ "updated": "2026-11-30T14:16:37Z",
  "version": 1
 }
