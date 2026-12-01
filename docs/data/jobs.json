@@ -34694,6 +34694,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10575929/software-development-engineer-connectivity-emerging-device-software",
    "yoe": 3
   },
+  "amazon:e5330d0799c7": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-01",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-01",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "SDE III, GT Foundation",
+   "url": "https://www.amazon.jobs/en/jobs/10617363/sde-iii-gt-foundation",
+   "yoe": 5
+  },
   "amazon:eb1dbf4fd161": {
    "company": "Amazon",
    "department": "Software Development",
@@ -238134,7 +238149,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 241,
+   "last": 242,
    "last_ok": "2026-12-01"
   },
   "Applied Materials": {
@@ -238239,8 +238254,8 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 0,
-   "last_ok": "2026-11-30"
+   "last": 30,
+   "last_ok": "2026-12-01"
   },
   "Experian": {
    "best": 100,
@@ -238319,7 +238334,7 @@
   },
   "Intel": {
    "best": 202,
-   "last": 113,
+   "last": 0,
    "last_ok": "2026-12-01"
   },
   "Komodo Health": {
@@ -238409,7 +238424,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 362,
+   "last": 361,
    "last_ok": "2026-12-01"
   },
   "PayPal": {
@@ -238484,7 +238499,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 769,
+   "last": 768,
    "last_ok": "2026-12-01"
   },
   "Target": {
@@ -238548,6 +238563,6 @@
    "last_ok": "2026-11-28"
   }
  },
- "updated": "2026-12-01T02:59:00Z",
+ "updated": "2026-12-01T06:00:45Z",
  "version": 1
 }
