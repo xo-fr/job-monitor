@@ -34071,6 +34071,21 @@
    "title": "Sr Software Engineer, Tax Engine",
    "url": "https://www.linkedin.com/jobs/view/4471647071"
   },
+  "amazon:9a420a1da27b": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-03",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer III",
+   "url": "https://www.amazon.jobs/en/jobs/10619789/software-development-engineer-iii",
+   "yoe": 5
+  },
   "amazon:9be86d044545": {
    "company": "Amazon",
    "department": "Software Development",
@@ -243332,8 +243347,8 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 238,
-   "last_ok": "2026-12-02"
+   "last": 241,
+   "last_ok": "2026-12-03"
   },
   "Applied Materials": {
    "best": 134,
@@ -243412,8 +243427,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 881,
-   "last_ok": "2026-12-02"
+   "last": 878,
+   "last_ok": "2026-12-03"
   },
   "Datadog": {
    "best": 445,
@@ -243473,7 +243488,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-02"
+   "last_ok": "2026-12-03"
   },
   "Groww": {
    "best": 11,
@@ -243556,9 +243571,9 @@
    "last_ok": "2026-12-02"
   },
   "MongoDB": {
-   "best": 425,
-   "last": 425,
-   "last_ok": "2026-12-02"
+   "best": 426,
+   "last": 426,
+   "last_ok": "2026-12-03"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -243607,8 +243622,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 367,
-   "last_ok": "2026-12-02"
+   "last": 363,
+   "last_ok": "2026-12-03"
   },
   "PayPal": {
    "best": 170,
@@ -243682,8 +243697,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 762,
-   "last_ok": "2026-12-02"
+   "last": 761,
+   "last_ok": "2026-12-03"
   },
   "Target": {
    "best": 76,
@@ -243742,10 +243757,10 @@
   },
   "eBay": {
    "best": 108,
-   "last": 58,
+   "last": 0,
    "last_ok": "2026-12-02"
   }
  },
- "updated": "2026-12-02T22:01:01Z",
+ "updated": "2026-12-03T05:29:15Z",
  "version": 1
 }
