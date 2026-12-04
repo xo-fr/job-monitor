@@ -32828,6 +32828,21 @@
    "title": "Software Development Engineer II, Alexa Smart Home Cameras",
    "url": "https://www.linkedin.com/jobs/view/4469520642"
   },
+  "amazon:1f2cd4486aff": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-04",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr. Software Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10617966/sr-software-engineer",
+   "yoe": 5
+  },
   "amazon:1fa20d857143": {
    "company": "Amazon",
    "department": "Software Development",
@@ -33582,6 +33597,21 @@
    "tier": "mid",
    "title": "Software Development Engineer II, Amazon Leo",
    "url": "https://www.linkedin.com/jobs/view/4477828922"
+  },
+  "amazon:5e7852db62c2": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-04",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Amazon Business",
+   "url": "https://www.amazon.jobs/en/jobs/10620731/software-development-engineer-ii-amazon-business",
+   "yoe": 2
   },
   "amazon:5f73212c82ef": {
    "company": "Amazon",
@@ -245636,8 +245666,8 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 241,
-   "last_ok": "2026-12-03"
+   "last": 239,
+   "last_ok": "2026-12-04"
   },
   "Applied Materials": {
    "best": 134,
@@ -245716,8 +245746,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 864,
-   "last_ok": "2026-12-03"
+   "last": 856,
+   "last_ok": "2026-12-04"
   },
   "Datadog": {
    "best": 445,
@@ -245741,8 +245771,8 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 0,
-   "last_ok": "2026-12-01"
+   "last": 9,
+   "last_ok": "2026-12-04"
   },
   "Experian": {
    "best": 100,
@@ -245777,7 +245807,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-03"
+   "last_ok": "2026-12-04"
   },
   "Groww": {
    "best": 11,
@@ -245861,8 +245891,8 @@
   },
   "MongoDB": {
    "best": 433,
-   "last": 433,
-   "last_ok": "2026-12-03"
+   "last": 428,
+   "last_ok": "2026-12-04"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -245911,8 +245941,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 367,
-   "last_ok": "2026-12-03"
+   "last": 368,
+   "last_ok": "2026-12-04"
   },
   "PayPal": {
    "best": 170,
@@ -245986,8 +246016,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 760,
-   "last_ok": "2026-12-03"
+   "last": 761,
+   "last_ok": "2026-12-04"
   },
   "Target": {
    "best": 76,
@@ -246050,6 +246080,6 @@
    "last_ok": "2026-12-02"
   }
  },
- "updated": "2026-12-03T21:46:26Z",
+ "updated": "2026-12-04T06:16:47Z",
  "version": 1
 }
