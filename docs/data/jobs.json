@@ -96434,6 +96434,18 @@
    "title": "Software Development Engineer II",
    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Bangalore/Software-Development-Engineer-II_R-111143"
   },
+  "expedia:f47a9d282b7b": {
+   "company": "Expedia",
+   "first_seen": "2026-12-05",
+   "location": "India - Gurgaon",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer",
+   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Senior-Software-Development-Engineer_R-111465"
+  },
   "expedia:f4aa4ff68635": {
    "company": "Expedia",
    "first_seen": "2026-10-16",
@@ -248570,7 +248582,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 240,
+   "last": 239,
    "last_ok": "2026-12-05"
   },
   "Applied Materials": {
@@ -248650,7 +248662,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 846,
+   "last": 847,
    "last_ok": "2026-12-05"
   },
   "Datadog": {
@@ -248675,8 +248687,8 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 0,
-   "last_ok": "2026-12-04"
+   "last": 112,
+   "last_ok": "2026-12-05"
   },
   "Experian": {
    "best": 100,
@@ -248795,7 +248807,7 @@
   },
   "MongoDB": {
    "best": 433,
-   "last": 433,
+   "last": 432,
    "last_ok": "2026-12-05"
   },
   "Morgan Stanley": {
@@ -248885,8 +248897,8 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 0,
-   "last_ok": "2026-11-26"
+   "last": 103,
+   "last_ok": "2026-12-05"
   },
   "Samsara": {
    "best": 340,
@@ -248984,6 +248996,6 @@
    "last_ok": "2026-12-02"
   }
  },
- "updated": "2026-12-05T03:48:18Z",
+ "updated": "2026-12-05T09:41:00Z",
  "version": 1
 }
