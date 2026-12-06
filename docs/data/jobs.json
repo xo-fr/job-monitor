@@ -63891,6 +63891,18 @@
    "title": "Security Software Engineering Technical Leader--Cisco Intersight",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Security-Software-Engineering-Technical-Leader--Cisco-Intersight_2028196-1"
   },
+  "cisco:43f4b22156c9": {
+   "company": "Cisco",
+   "first_seen": "2026-12-06",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-01",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineering Technical Leader - performance Testing - 10 to 15 years - Bangalore",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineering-Technical-Leader---performance-Testing---10-to-15-years---Bangalore_2031256"
+  },
   "cisco:4666c8dc9d41": {
    "company": "Cisco",
    "first_seen": "2026-11-18",
@@ -64056,6 +64068,18 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2029284"
+  },
+  "cisco:5468b7d0ede0": {
+   "company": "Cisco",
+   "first_seen": "2026-12-06",
+   "location": "Bangalore, India",
+   "posted_at": "2026-11-20",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031308"
   },
   "cisco:563171e9e451": {
    "company": "Cisco",
@@ -169727,6 +169751,30 @@
    "title": "Senior Software Solutions Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Software-Solutions-Engineer_JR2027697"
   },
+  "nvidia:26bb18eb1748": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-06",
+   "location": "India, Pune",
+   "posted_at": "2026-12-01",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Product Engineer - Board Products",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Product-Engineer---Board-Products_JR2016886"
+  },
+  "nvidia:28dd7cdb20a7": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-06",
+   "location": "India, Pune",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Product Engineer",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Product-Engineer_JR2030700"
+  },
   "nvidia:2b1cdc608291": {
    "company": "Nvidia",
    "first_seen": "2026-10-02",
@@ -169738,6 +169786,18 @@
    "tier": "mid",
    "title": "System Security Software Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Security-Software-Engineer_JR2026548"
+  },
+  "nvidia:345aff12cb6c": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-06",
+   "location": "India, Pune",
+   "posted_at": "2026-12-02",
+   "role": "platform",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Data Platform Engineer",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
   },
   "nvidia:3b30ad2f75b5": {
    "company": "NVIDIA",
@@ -249607,7 +249667,7 @@
   "Amazon": {
    "best": 249,
    "last": 239,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Applied Materials": {
    "best": 134,
@@ -249666,8 +249726,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-11-30"
+   "last": 100,
+   "last_ok": "2026-12-06"
   },
   "Citi": {
    "best": 292,
@@ -249687,7 +249747,7 @@
   "Databricks": {
    "best": 929,
    "last": 847,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Datadog": {
    "best": 445,
@@ -249712,7 +249772,7 @@
   "Expedia": {
    "best": 137,
    "last": 112,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Experian": {
    "best": 100,
@@ -249747,7 +249807,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Groww": {
    "best": 11,
@@ -249832,7 +249892,7 @@
   "MongoDB": {
    "best": 433,
    "last": 432,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -249876,13 +249936,13 @@
   },
   "Nvidia": {
    "best": 169,
-   "last": 0,
-   "last_ok": "2026-11-28"
+   "last": 105,
+   "last_ok": "2026-12-06"
   },
   "Okta": {
    "best": 400,
    "last": 360,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "PayPal": {
    "best": 170,
@@ -249922,7 +249982,7 @@
   "Salesforce": {
    "best": 113,
    "last": 103,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Samsara": {
    "best": 340,
@@ -249957,7 +250017,7 @@
   "Stripe": {
    "best": 795,
    "last": 750,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Target": {
    "best": 76,
@@ -250020,6 +250080,6 @@
    "last_ok": "2026-12-02"
   }
  },
- "updated": "2026-12-05T22:02:30Z",
+ "updated": "2026-12-06T01:10:19Z",
  "version": 1
 }
