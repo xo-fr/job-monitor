@@ -29854,6 +29854,20 @@
    "title": "Sr. Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4484464115"
   },
+  "allegis-global-solutions-ags:0c1f41a5090f": {
+   "company": "Allegis Global Solutions (AGS)",
+   "first_seen": "2026-12-06",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-06",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Consultant Software Engineer - Cloud Data Platform (Snowflake)",
+   "url": "https://www.naukri.com/job-listings-consultant-software-engineer-cloud-data-platform-snowflake-allegis-global-solutions-ags-bengaluru-9-to-14-years-061226001748",
+   "workplace": "Hybrid"
+  },
   "allegis-global-solutions-ags:0ce183539b5c": {
    "company": "Allegis Global Solutions (AGS)",
    "first_seen": "2026-11-27",
@@ -57451,6 +57465,20 @@
    "url": "https://www.naukri.com/job-listings-java-technical-lead-capgemini-bengaluru-9-to-13-years-191126036237",
    "workplace": "Hybrid"
   },
+  "capgemini:917e8172d023": {
+   "company": "Capgemini",
+   "first_seen": "2026-12-06",
+   "location": "Ahmedabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-06",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Adobe Analytics Developer",
+   "url": "https://www.naukri.com/job-listings-adobe-analytics-developer-capgemini-ahmedabad-chennai-bengaluru-4-to-9-years-031226043380",
+   "workplace": "Hybrid"
+  },
   "capgemini:9298fdd94cd0": {
    "comp": "₹10L - ₹20L / yr",
    "company": "Capgemini",
@@ -57588,6 +57616,20 @@
    "tier": "mid",
    "title": "Java Spring Boot React.js",
    "url": "https://www.capgemini.com/jobs/595533-en_GB_SAPBTP/"
+  },
+  "capgemini:a48e64b0d3c1": {
+   "company": "Capgemini",
+   "first_seen": "2026-12-06",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-06",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "SFMC Developer",
+   "url": "https://www.naukri.com/job-listings-sfmc-developer-capgemini-hyderabad-chennai-bengaluru-6-to-11-years-011226028049",
+   "workplace": "Hybrid"
   },
   "capgemini:a8ee24fa47c2": {
    "company": "Capgemini",
@@ -58088,6 +58130,20 @@
    "title": "Senior Developer-Teamcenter Contact",
    "url": "https://www.naukri.com/job-listings-senior-developer-teamcenter-contact-capgemini-technology-services-india-limited-bengaluru-2-to-6-years-191126924354",
    "workplace": "Work From Office"
+  },
+  "capgemini:ef2dcc812ac3": {
+   "company": "Capgemini",
+   "first_seen": "2026-12-06",
+   "location": "Hyderabad, Bengaluru, Delhi / NCR, India",
+   "posted_at": "2026-12-06",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Adobe Target Developer",
+   "url": "https://www.naukri.com/job-listings-adobe-target-developer-capgemini-hyderabad-bengaluru-delhi-ncr-4-to-9-years-261126011808",
+   "workplace": "Hybrid"
   },
   "capgemini:ef76119b5afb": {
    "company": "Capgemini",
@@ -59214,6 +59270,7 @@
    "workplace": "Hybrid"
   },
   "cargill:13410a2fbdf2": {
+   "comp": "₹35L - ₹65L / yr",
    "company": "Cargill",
    "first_seen": "2026-10-10",
    "location": "Bengaluru, Karnataka, India",
@@ -78313,6 +78370,21 @@
    "title": "Platform Developer",
    "url": "https://www.linkedin.com/jobs/view/4486930602"
   },
+  "cosima-consulting:bba46c33a836": {
+   "comp": "₹3L - ₹8L / yr",
+   "company": "Cosima Consulting",
+   "first_seen": "2026-12-06",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-06",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Web Developer",
+   "url": "https://www.naukri.com/job-listings-full-stack-web-developer-cosima-consulting-hyderabad-2-to-7-years-061226001641",
+   "workplace": "Work From Office"
+  },
   "cosmonaut-technologies:8ed4b4253435": {
    "comp": "₹6L - ₹15L / yr",
    "company": "Cosmonaut Technologies",
@@ -79416,6 +79488,21 @@
    "tier": "senior",
    "title": "Back-End Development Senior Specialist",
    "url": "https://www.linkedin.com/jobs/view/4478231373"
+  },
+  "crewstack:4222fac399f7": {
+   "comp": "₹95,000 / month",
+   "company": "CrewStack",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-06",
+   "location": "MH, India",
+   "posted_at": "2026-12-06",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Liferay Developer",
+   "url": "https://in.indeed.com/viewjob?jk=61d6f9e51eb24aa8"
   },
   "cricbattle:bb0fb8f64c1b": {
    "company": "Cricbattle",
@@ -156380,6 +156467,20 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-lead-spring-hibernate-mityung-infotech-p-ltd-mumbai-navi-mumbai-5-to-6-years-121126913332",
    "workplace": "Work From Office"
   },
+  "miyo-global:a0f153ba109c": {
+   "company": "MIYO Global",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-06",
+   "location": "MH, India",
+   "posted_at": "2026-12-06",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer",
+   "url": "https://in.indeed.com/viewjob?jk=34caa120afaa44f3"
+  },
   "mizuho-global-services:6aa7e49db47a": {
    "company": "Mizuho Global Services",
    "first_seen": "2026-11-16",
@@ -172825,6 +172926,20 @@
    "title": "Java Developer",
    "url": "https://www.naukri.com/job-listings-java-developer-optimum-solutions-chennai-5-to-8-years-071026017419",
    "workplace": "Hybrid"
+  },
+  "optimum-solutions:78104784997c": {
+   "company": "Optimum Solutions",
+   "first_seen": "2026-12-06",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-06",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Java Developer / Senior Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-senior-java-developer-optimum-solutions-chennai-6-to-11-years-061226002811",
+   "workplace": "Work From Office"
   },
   "optimum-solutions:7abff3f58242": {
    "company": "Optimum Solutions",
@@ -242733,6 +242848,21 @@
    "title": "Senior Software Engineer, Software Engineering",
    "url": "https://www.linkedin.com/jobs/view/4490423655"
   },
+  "white-and-box-tech-products-services:ed7b00959943": {
+   "comp": "₹8L - ₹12L / yr",
+   "company": "White And Box - Tech Products & Services",
+   "first_seen": "2026-12-06",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-06",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Web Developer",
+   "url": "https://www.naukri.com/job-listings-web-developer-white-and-box-tech-products-services-bengaluru-0-to-2-years-061226002074",
+   "workplace": "Hybrid"
+  },
   "white-horse-manpower-consultancy:04841b5b44f2": {
    "comp": "₹5L - ₹6.5L / yr",
    "company": "White Horse Manpower Consultancy",
@@ -249720,7 +249850,7 @@
   },
   "Agoda": {
    "best": 360,
-   "last": 329,
+   "last": 323,
    "last_ok": "2026-12-06"
   },
   "Airbnb": {
@@ -249755,8 +249885,8 @@
   },
   "Barclays": {
    "best": 240,
-   "last": 0,
-   "last_ok": "2026-12-02"
+   "last": 27,
+   "last_ok": "2026-12-06"
   },
   "BlackRock": {
    "best": 166,
@@ -249800,7 +249930,7 @@
   },
   "Cloudflare": {
    "best": 551,
-   "last": 539,
+   "last": 538,
    "last_ok": "2026-12-06"
   },
   "Coinbase": {
@@ -249830,7 +249960,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 365,
+   "last": 366,
    "last_ok": "2026-12-06"
   },
   "Expedia": {
@@ -249850,7 +249980,7 @@
   },
   "Fivetran": {
    "best": 210,
-   "last": 186,
+   "last": 183,
    "last_ok": "2026-12-06"
   },
   "Flexport": {
@@ -249910,7 +250040,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 166,
+   "last": 96,
    "last_ok": "2026-12-06"
   },
   "Intel": {
@@ -249925,7 +250055,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 75,
+   "last": 20,
    "last_ok": "2026-12-06"
   },
   "Lowe's": {
@@ -249970,7 +250100,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 330,
+   "last": 220,
    "last_ok": "2026-12-06"
   },
   "Netskope": {
@@ -249980,7 +250110,7 @@
   },
   "New Relic": {
    "best": 59,
-   "last": 42,
+   "last": 41,
    "last_ok": "2026-12-06"
   },
   "NielsenIQ": {
@@ -250045,12 +250175,12 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 103,
+   "last": 104,
    "last_ok": "2026-12-06"
   },
   "Samsara": {
    "best": 340,
-   "last": 291,
+   "last": 292,
    "last_ok": "2026-12-06"
   },
   "Sarvam AI": {
@@ -250070,7 +250200,7 @@
   },
   "Snowflake": {
    "best": 401,
-   "last": 398,
+   "last": 399,
    "last_ok": "2026-12-06"
   },
   "State Street": {
@@ -250144,6 +250274,6 @@
    "last_ok": "2026-12-06"
   }
  },
- "updated": "2026-12-06T09:21:57Z",
+ "updated": "2026-12-06T13:53:21Z",
  "version": 1
 }
