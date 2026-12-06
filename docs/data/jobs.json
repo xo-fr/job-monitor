@@ -56302,6 +56302,19 @@
    "title": "Full Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4488108832"
   },
+  "capgemini-engineering:00b3b7d75113": {
+   "company": "Capgemini Engineering",
+   "first_seen": "2026-12-06",
+   "location": "KA, India",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Aptiv Teamcenter EB Cable Integration Senior Developer C1",
+   "url": "https://www.capgemini.com/jobs/586687-en_GB_SAPBTP/"
+  },
   "capgemini-engineering:0cc33f4f0bbf": {
    "company": "Capgemini Engineering",
    "first_seen": "2026-12-01",
@@ -76301,6 +76314,19 @@
    "url": "https://www.naukri.com/job-listings-senior-technical-lead-application-development-java-telecom-oss-colt-technology-services-gurugram-7-to-12-years-041226029318",
    "workplace": "Hybrid"
   },
+  "colt-technology-services:4ffd56b59e76": {
+   "company": "Colt Technology Services",
+   "first_seen": "2026-12-06",
+   "location": "Gurugram, Haryana, India",
+   "posted_at": "2026-12-04",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Engineer, Application Development (Java Full stack)",
+   "url": "https://www.linkedin.com/jobs/view/4497504796"
+  },
   "colt-technology-services:8196a46b1cda": {
    "company": "Colt Technology Services",
    "first_seen": "2026-12-05",
@@ -88708,6 +88734,18 @@
    "tier": "senior",
    "title": "Software Engineer 3 (Fullstack)",
    "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Software-Engineer-3--Fullstack-_R0075531"
+  },
+  "ebay:c43655d61e03": {
+   "company": "eBay",
+   "first_seen": "2026-12-06",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-04",
+   "role": "backend",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Opensearch Backend Engineer",
+   "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Opensearch-Backend-Engineer_R0076428"
   },
   "ebay:cae6a5e7c4fc": {
    "company": "eBay",
@@ -131553,6 +131591,19 @@
    "title": "Java Backend Developer (8+yrs, 25 LPA, log analysis and application monitoring (Splunk, Dynatrace))",
    "url": "https://www.linkedin.com/jobs/view/4485436760"
   },
+  "insight-international-uk-ltd:de110dcef487": {
+   "company": "Insight International (UK) Ltd",
+   "first_seen": "2026-12-06",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2026-12-04",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java FSD Angular with AWS (min 8yrs, 27 LPA)",
+   "url": "https://www.linkedin.com/jobs/view/4497520613"
+  },
   "insight-international-uk-ltd:e4690349719e": {
    "company": "Insight International (UK) Ltd",
    "first_seen": "2026-12-04",
@@ -159931,6 +159982,19 @@
    "tier": "mid",
    "title": "Java Spring Boot Developer",
    "url": "https://in.indeed.com/viewjob?jk=7bd55bfe575fed97"
+  },
+  "mysivi-yc-w22:0ef3cc6a8d5a": {
+   "company": "MySivi (YC W22)",
+   "first_seen": "2026-12-06",
+   "location": "Greater Bengaluru Area",
+   "posted_at": "2026-12-04",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Backend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4497511016"
   },
   "myusit-jobs:d84ed97fc09b": {
    "company": "Myusit Jobs",
@@ -249657,12 +249721,12 @@
   "Agoda": {
    "best": 360,
    "last": 329,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Airbnb": {
    "best": 217,
    "last": 191,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Amazon": {
    "best": 249,
@@ -249682,7 +249746,7 @@
   "Atlan": {
    "best": 9,
    "last": 9,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Autodesk": {
    "best": 37,
@@ -249712,12 +249776,12 @@
   "CRED": {
    "best": 15,
    "last": 11,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Capital One": {
    "best": 264,
-   "last": 244,
-   "last_ok": "2026-12-05"
+   "last": 243,
+   "last_ok": "2026-12-06"
   },
   "Ciena": {
    "best": 16,
@@ -249726,7 +249790,7 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-06"
   },
   "Citi": {
@@ -249737,22 +249801,22 @@
   "Cloudflare": {
    "best": 551,
    "last": 539,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Coinbase": {
    "best": 286,
    "last": 259,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Databricks": {
    "best": 929,
-   "last": 847,
+   "last": 846,
    "last_ok": "2026-12-06"
   },
   "Datadog": {
    "best": 445,
    "last": 392,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -249762,12 +249826,12 @@
   "Druva": {
    "best": 38,
    "last": 15,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Elastic": {
    "best": 430,
-   "last": 364,
-   "last_ok": "2026-12-05"
+   "last": 365,
+   "last_ok": "2026-12-06"
   },
   "Expedia": {
    "best": 137,
@@ -249777,7 +249841,7 @@
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Fidelity": {
    "best": 18,
@@ -249787,22 +249851,22 @@
   "Fivetran": {
    "best": 210,
    "last": 186,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Flexport": {
    "best": 218,
    "last": 214,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "GitLab": {
    "best": 259,
    "last": 231,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Google": {
    "best": 105,
@@ -249812,7 +249876,7 @@
   "Groww": {
    "best": 11,
    "last": 9,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "HP": {
    "best": 99,
@@ -249822,32 +249886,32 @@
   "HackerRank": {
    "best": 33,
    "last": 31,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Harvey": {
    "best": 397,
    "last": 366,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Hevo Data": {
    "best": 55,
    "last": 42,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "HighRadius": {
    "best": 80,
    "last": 66,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "InMobi": {
    "best": 82,
    "last": 64,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 171,
-   "last_ok": "2026-12-05"
+   "last": 166,
+   "last_ok": "2026-12-06"
   },
   "Intel": {
    "best": 202,
@@ -249857,12 +249921,12 @@
   "Komodo Health": {
    "best": 30,
    "last": 19,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 131,
-   "last_ok": "2026-12-05"
+   "last": 75,
+   "last_ok": "2026-12-06"
   },
   "Lowe's": {
    "best": 166,
@@ -249877,17 +249941,17 @@
   "Meesho": {
    "best": 65,
    "last": 60,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Mindtickle": {
    "best": 22,
    "last": 17,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Mixpanel": {
    "best": 66,
    "last": 35,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "MongoDB": {
    "best": 433,
@@ -249906,23 +249970,23 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 333,
-   "last_ok": "2026-12-05"
+   "last": 330,
+   "last_ok": "2026-12-06"
   },
   "Netskope": {
    "best": 154,
    "last": 130,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "New Relic": {
    "best": 59,
    "last": 42,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Nike": {
    "best": 180,
@@ -249932,16 +249996,16 @@
   "Notion": {
    "best": 179,
    "last": 177,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Nvidia": {
    "best": 169,
-   "last": 105,
+   "last": 0,
    "last_ok": "2026-12-06"
   },
   "Okta": {
    "best": 400,
-   "last": 360,
+   "last": 359,
    "last_ok": "2026-12-06"
   },
   "PayPal": {
@@ -249952,12 +250016,12 @@
   "Paytm": {
    "best": 206,
    "last": 184,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "PubMatic": {
    "best": 86,
    "last": 84,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Red Hat": {
    "best": 9,
@@ -249967,12 +250031,12 @@
   "Roblox": {
    "best": 277,
    "last": 257,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Rubrik": {
    "best": 240,
    "last": 230,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Sabre": {
    "best": 45,
@@ -249986,13 +250050,13 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 292,
-   "last_ok": "2026-12-05"
+   "last": 291,
+   "last_ok": "2026-12-06"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 47,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "ServiceNow": {
    "best": 100,
@@ -250002,12 +250066,12 @@
   "Sigmoid": {
    "best": 47,
    "last": 44,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Snowflake": {
    "best": 401,
    "last": 398,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "State Street": {
    "best": 161,
@@ -250031,23 +250095,23 @@
   },
   "Toast": {
    "best": 358,
-   "last": 293,
-   "last_ok": "2026-12-05"
+   "last": 294,
+   "last_ok": "2026-12-06"
   },
   "Twilio": {
    "best": 148,
    "last": 103,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Verizon": {
    "best": 150,
    "last": 137,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Waymo": {
    "best": 382,
    "last": 333,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Wells Fargo": {
    "best": 123,
@@ -250062,24 +250126,24 @@
   "Yugabyte": {
    "best": 21,
    "last": 19,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Zeta": {
    "best": 38,
    "last": 37,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "Zscaler": {
    "best": 397,
    "last": 368,
-   "last_ok": "2026-12-05"
+   "last_ok": "2026-12-06"
   },
   "eBay": {
    "best": 108,
-   "last": 0,
-   "last_ok": "2026-12-02"
+   "last": 56,
+   "last_ok": "2026-12-06"
   }
  },
- "updated": "2026-12-06T01:10:19Z",
+ "updated": "2026-12-06T03:26:51Z",
  "version": 1
 }
