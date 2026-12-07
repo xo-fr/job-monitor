@@ -171411,6 +171411,18 @@
    "url": "https://www.linkedin.com/jobs/view/4493870474",
    "workplace": "Work From Office"
   },
+  "okta:478e65e7fea8": {
+   "company": "Okta",
+   "first_seen": "2026-12-07",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer ",
+   "url": "https://www.okta.com/company/careers/opportunity/8441027?gh_jid=8441027"
+  },
   "okta:487c123e4741": {
    "company": "Okta",
    "first_seen": "2026-11-11",
@@ -250547,7 +250559,7 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 182,
+   "last": 0,
    "last_ok": "2026-12-07"
   },
   "Citi": {
@@ -250567,7 +250579,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 846,
+   "last": 844,
    "last_ok": "2026-12-07"
   },
   "Datadog": {
@@ -250592,7 +250604,7 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 109,
+   "last": 106,
    "last_ok": "2026-12-07"
   },
   "Experian": {
@@ -250672,7 +250684,7 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
+   "last": 86,
    "last_ok": "2026-12-07"
   },
   "Komodo Health": {
@@ -250712,7 +250724,7 @@
   },
   "MongoDB": {
    "best": 433,
-   "last": 432,
+   "last": 431,
    "last_ok": "2026-12-07"
   },
   "Morgan Stanley": {
@@ -250762,7 +250774,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 359,
+   "last": 355,
    "last_ok": "2026-12-07"
   },
   "PayPal": {
@@ -250802,7 +250814,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 102,
+   "last": 98,
    "last_ok": "2026-12-07"
   },
   "Samsara": {
@@ -250837,7 +250849,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 751,
+   "last": 750,
    "last_ok": "2026-12-07"
   },
   "Target": {
@@ -250901,6 +250913,6 @@
    "last_ok": "2026-12-06"
   }
  },
- "updated": "2026-12-07T03:46:40Z",
+ "updated": "2026-12-07T10:27:26Z",
  "version": 1
 }
