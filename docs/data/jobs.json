@@ -65330,6 +65330,18 @@
    "title": "Software Development Engineer – Routing Platforms(4 to 8 Years)",
    "url": "https://www.linkedin.com/jobs/view/4480508650"
   },
+  "cisco:a2e320da74f8": {
+   "company": "Cisco",
+   "first_seen": "2026-12-08",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031876-1"
+  },
   "cisco:a3065d97d25d": {
    "company": "Cisco",
    "first_seen": "2026-11-13",
@@ -65623,6 +65635,18 @@
    "title": "Software Development Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Development-Engineer---5-years----Networking---C-C----Python--Cloud--Linux--kernel--Docker--Container--Kubernetes-_2027535-1?locations=8676de3331b41001f4eaac80a6280000&locations=6bed8334bf4b1001f4f15a1f787a0000&locations=8676de3331b41001f4f96625fdde0000&locations=ef8a5a22403d1001f4fde228ba110000&locations=026fa05becb01001f506953e0df00000&locations=3dbd26f9e73e1001f4d59df763f20000&locations=662e524adea41001f4d0bd5a1ddd0000&locations=0696c83bbe641001f4f0800dae0d0000",
    "workplace": "Work From Office"
+  },
+  "cisco:bc6df8a3ea33": {
+   "company": "Cisco",
+   "first_seen": "2026-12-08",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-08",
+   "role": "java",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer | FullStack Developer with Strong Java Expertise | 9+ years exp",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---FullStack-Developer-with-Strong-Java-Expertise---9--years-exp_2032086"
   },
   "cisco:bfa79b60272a": {
    "company": "Cisco",
@@ -252479,8 +252503,8 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 236,
-   "last_ok": "2026-12-07"
+   "last": 235,
+   "last_ok": "2026-12-08"
   },
   "Applied Materials": {
    "best": 134,
@@ -252539,8 +252563,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-07"
+   "last": 100,
+   "last_ok": "2026-12-08"
   },
   "Citi": {
    "best": 292,
@@ -252559,8 +252583,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 839,
-   "last_ok": "2026-12-07"
+   "last": 838,
+   "last_ok": "2026-12-08"
   },
   "Datadog": {
    "best": 445,
@@ -252584,8 +252608,8 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 108,
-   "last_ok": "2026-12-07"
+   "last": 109,
+   "last_ok": "2026-12-08"
   },
   "Experian": {
    "best": 100,
@@ -252620,7 +252644,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-07"
+   "last_ok": "2026-12-08"
   },
   "Groww": {
    "best": 11,
@@ -252664,8 +252688,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-07"
+   "last": 86,
+   "last_ok": "2026-12-08"
   },
   "Komodo Health": {
    "best": 30,
@@ -252704,8 +252728,8 @@
   },
   "MongoDB": {
    "best": 433,
-   "last": 428,
-   "last_ok": "2026-12-07"
+   "last": 433,
+   "last_ok": "2026-12-08"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -252754,8 +252778,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 353,
-   "last_ok": "2026-12-07"
+   "last": 351,
+   "last_ok": "2026-12-08"
   },
   "PayPal": {
    "best": 170,
@@ -252794,8 +252818,8 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 101,
-   "last_ok": "2026-12-07"
+   "last": 99,
+   "last_ok": "2026-12-08"
   },
   "Samsara": {
    "best": 340,
@@ -252829,8 +252853,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 747,
-   "last_ok": "2026-12-07"
+   "last": 742,
+   "last_ok": "2026-12-08"
   },
   "Target": {
    "best": 76,
@@ -252889,10 +252913,10 @@
   },
   "eBay": {
    "best": 108,
-   "last": 0,
-   "last_ok": "2026-12-06"
+   "last": 23,
+   "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-07T16:02:17Z",
+ "updated": "2026-12-08T00:44:01Z",
  "version": 1
 }
