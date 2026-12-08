@@ -33802,6 +33802,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10578193/software-development-engineer-sw-device-os",
    "yoe": 2
   },
+  "amazon:48b2e9f928c7": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "url": "https://www.amazon.jobs/en/jobs/10615106/software-development-engineer-ii-prime-benefits",
+   "yoe": 2
+  },
   "amazon:490522b0487f": {
    "company": "Amazon",
    "department": "Software Development",
@@ -34750,6 +34765,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10560180/software-development-engineer-ii",
    "workplace": "Work From Office",
    "yoe": 3
+  },
+  "amazon:93a4ae5e402f": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer, Device OS",
+   "url": "https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os",
+   "yoe": 2
   },
   "amazon:9450bc7074da": {
    "company": "Amazon",
@@ -35971,6 +36001,21 @@
    "tier": "mid",
    "title": "Software Development Engineer II, Alexa Connectivity Devices",
    "url": "https://www.amazon.jobs/en/jobs/10596461/software-development-engineer-ii-alexa-connectivity-devices",
+   "yoe": 2
+  },
+  "amazon:fe4b0f747fca": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer, Vendor Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience",
    "yoe": 2
   },
   "amazon:fe61833a1034": {
@@ -253055,7 +253100,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 838,
+   "last": 833,
    "last_ok": "2026-12-08"
   },
   "Datadog": {
@@ -253199,8 +253244,8 @@
    "last_ok": "2026-12-08"
   },
   "MongoDB": {
-   "best": 433,
-   "last": 433,
+   "best": 434,
+   "last": 434,
    "last_ok": "2026-12-08"
   },
   "Morgan Stanley": {
@@ -253290,7 +253335,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 100,
+   "last": 102,
    "last_ok": "2026-12-08"
   },
   "Samsara": {
@@ -253325,7 +253370,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 742,
+   "last": 738,
    "last_ok": "2026-12-08"
   },
   "Target": {
@@ -253389,6 +253434,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-08T05:22:36Z",
+ "updated": "2026-12-08T12:16:45Z",
  "version": 1
 }
