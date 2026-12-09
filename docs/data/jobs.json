@@ -35777,6 +35777,21 @@
    "title": "Software Development Engineer, AFT External Fulfillment",
    "url": "https://www.linkedin.com/jobs/view/4457306890"
   },
+  "amazon:da38a7608aab": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10624127/software-development-engineer",
+   "yoe": 2
+  },
   "amazon:dbc931c6b9f3": {
    "company": "Amazon",
    "department": "Software Development",
@@ -174947,6 +174962,18 @@
    "url": "https://www.okta.com/company/careers/opportunity/8239278?gh_jid=8239278",
    "workplace": "Work From Office"
   },
+  "okta:1702dc60da49": {
+   "company": "Okta",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Authentication",
+   "url": "https://www.okta.com/company/careers/opportunity/8443723?gh_jid=8443723"
+  },
   "okta:2109ba68ee1b": {
    "company": "Okta",
    "first_seen": "2026-10-12",
@@ -175254,6 +175281,18 @@
    "tier": "senior",
    "title": "Senior Software engineer - Advanced Threat Protection",
    "url": "https://www.okta.com/company/careers/opportunity/8242557?gh_jid=8242557"
+  },
+  "okta:9aebaf665bcc": {
+   "company": "Okta",
+   "first_seen": "2026-12-09",
+   "location": "Bengaluru",
+   "posted_at": "2026-12-09",
+   "role": "java",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer- (System design & Java programming)",
+   "url": "https://www.okta.com/company/careers/opportunity/8462090?gh_jid=8462090"
   },
   "okta:a00fe898f666": {
    "company": "Okta",
@@ -256396,7 +256435,7 @@
   },
   "MongoDB": {
    "best": 435,
-   "last": 435,
+   "last": 434,
    "last_ok": "2026-12-09"
   },
   "Morgan Stanley": {
@@ -256441,12 +256480,12 @@
   },
   "Nvidia": {
    "best": 169,
-   "last": 19,
+   "last": 0,
    "last_ok": "2026-12-09"
   },
   "Okta": {
    "best": 400,
-   "last": 342,
+   "last": 345,
    "last_ok": "2026-12-09"
   },
   "PayPal": {
@@ -256521,7 +256560,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
+   "last": 736,
    "last_ok": "2026-12-09"
   },
   "Target": {
@@ -256585,6 +256624,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-09T05:02:12Z",
+ "updated": "2026-12-09T13:26:59Z",
  "version": 1
 }
