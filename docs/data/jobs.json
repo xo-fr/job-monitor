@@ -65100,6 +65100,18 @@
    "title": "Leader, Software Engineering | Go/Python/Java, Microservices, CASB Domain | 12+ years,",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Leader--Software-Engineering---Go-Python-Java--Microservices--Secure-Access--Cloud---10--years--Bangalore_2019451"
   },
+  "cisco:23325420f40f": {
+   "company": "Cisco",
+   "first_seen": "2026-12-10",
+   "location": "Gurgaon, India",
+   "posted_at": "2026-12-10",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Gurgaon-India/Software-Engineer_2027645"
+  },
   "cisco:25272fff3ad0": {
    "company": "Cisco",
    "first_seen": "2026-10-06",
@@ -66002,6 +66014,18 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027198"
+  },
+  "cisco:7fecc12f053e": {
+   "company": "Cisco",
+   "first_seen": "2026-12-10",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-10",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030943-1"
   },
   "cisco:8024ca61eb98": {
    "company": "Cisco",
@@ -67116,6 +67140,18 @@
    "tier": "mid",
    "title": "Leader, Software Engineering",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Leader--Software-Engineering_2029331"
+  },
+  "cisco:fd8e1cef1f82": {
+   "company": "Cisco",
+   "first_seen": "2026-12-10",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Senior-Software-Engineer_2025667"
   },
   "cisco:fdf64e070b32": {
    "company": "Cisco",
@@ -258536,8 +258572,8 @@
   },
   "Adobe": {
    "best": 80,
-   "last": 5,
-   "last_ok": "2026-12-09"
+   "last": 30,
+   "last_ok": "2026-12-10"
   },
   "Agoda": {
    "best": 360,
@@ -258552,7 +258588,7 @@
   "Amazon": {
    "best": 249,
    "last": 233,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "Applied Materials": {
    "best": 134,
@@ -258611,8 +258647,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-08"
+   "last": 187,
+   "last_ok": "2026-12-10"
   },
   "Citi": {
    "best": 292,
@@ -258631,8 +258667,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 820,
-   "last_ok": "2026-12-09"
+   "last": 818,
+   "last_ok": "2026-12-10"
   },
   "Datadog": {
    "best": 445,
@@ -258657,7 +258693,7 @@
   "Expedia": {
    "best": 137,
    "last": 110,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "Experian": {
    "best": 100,
@@ -258692,7 +258728,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-09"
+   "last_ok": "2026-12-10"
   },
   "Groww": {
    "best": 11,
@@ -258736,8 +258772,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-08"
+   "last": 33,
+   "last_ok": "2026-12-10"
   },
   "Komodo Health": {
    "best": 30,
@@ -258775,9 +258811,9 @@
    "last_ok": "2026-12-09"
   },
   "MongoDB": {
-   "best": 441,
-   "last": 441,
-   "last_ok": "2026-12-09"
+   "best": 442,
+   "last": 442,
+   "last_ok": "2026-12-10"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -258821,13 +258857,13 @@
   },
   "Nvidia": {
    "best": 169,
-   "last": 0,
-   "last_ok": "2026-12-09"
+   "last": 105,
+   "last_ok": "2026-12-10"
   },
   "Okta": {
    "best": 400,
-   "last": 345,
-   "last_ok": "2026-12-09"
+   "last": 346,
+   "last_ok": "2026-12-10"
   },
   "PayPal": {
    "best": 170,
@@ -258866,8 +258902,8 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 100,
-   "last_ok": "2026-12-09"
+   "last": 99,
+   "last_ok": "2026-12-10"
   },
   "Samsara": {
    "best": 340,
@@ -258901,8 +258937,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
-   "last_ok": "2026-12-09"
+   "last": 737,
+   "last_ok": "2026-12-10"
   },
   "Target": {
    "best": 76,
@@ -258965,6 +259001,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-09T21:35:20Z",
+ "updated": "2026-12-10T04:29:23Z",
  "version": 1
 }
