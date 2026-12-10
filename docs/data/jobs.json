@@ -99667,6 +99667,18 @@
    "url": "https://www.naukri.com/job-listings-software-development-engineer-ii-full-stack-expedia-group-gurugram-2-to-7-years-071026504192",
    "workplace": "Work From Office"
   },
+  "expedia:24ea7e063613": {
+   "company": "Expedia",
+   "first_seen": "2026-12-10",
+   "location": "India - Gurgaon",
+   "posted_at": "2026-12-10",
+   "role": "backend",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II - (Backend)",
+   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Software-Development-Engineer-II----Backend-_R-111652"
+  },
   "expedia:28d4d13d3e6a": {
    "company": "Expedia",
    "first_seen": "2026-10-02",
@@ -99762,6 +99774,18 @@
    "tier": "senior",
    "title": "Software Development Engineer III - Platform Productivity Tools",
    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Software-Development-Engineer-III---Platform-Productivity-Tools_R-109169"
+  },
+  "expedia:566d3e9bc17f": {
+   "company": "Expedia",
+   "first_seen": "2026-12-10",
+   "location": "India - Gurgaon",
+   "posted_at": "2026-12-10",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II",
+   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/India---Gurgaon/Software-Development-Engineer-II_R-111497"
   },
   "expedia:6d2bdc193733": {
    "company": "Expedia",
@@ -259828,7 +259852,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 233,
+   "last": 235,
    "last_ok": "2026-12-10"
   },
   "Applied Materials": {
@@ -259908,7 +259932,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 821,
+   "last": 819,
    "last_ok": "2026-12-10"
   },
   "Datadog": {
@@ -260103,7 +260127,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 349,
+   "last": 346,
    "last_ok": "2026-12-10"
   },
   "PayPal": {
@@ -260178,7 +260202,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
+   "last": 728,
    "last_ok": "2026-12-10"
   },
   "Target": {
@@ -260242,6 +260266,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-10T10:43:05Z",
+ "updated": "2026-12-10T21:13:55Z",
  "version": 1
 }
