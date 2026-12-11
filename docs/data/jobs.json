@@ -35199,6 +35199,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10571793/software-development-engineer",
    "yoe": 2
   },
+  "amazon:a0f21d555c53": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-11",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-11",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, EU INTech PGX",
+   "url": "https://www.amazon.jobs/en/jobs/10626653/software-development-engineer-ii-eu-intech-pgx",
+   "yoe": 2
+  },
   "amazon:a224c2e19aec": {
    "company": "Amazon",
    "department": "Software Development",
@@ -261368,7 +261383,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 235,
+   "last": 236,
    "last_ok": "2026-12-11"
   },
   "Applied Materials": {
@@ -261448,7 +261463,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 820,
+   "last": 808,
    "last_ok": "2026-12-11"
   },
   "Datadog": {
@@ -261508,7 +261523,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 100,
+   "last": 96,
    "last_ok": "2026-12-11"
   },
   "Groww": {
@@ -261592,8 +261607,8 @@
    "last_ok": "2026-12-11"
   },
   "MongoDB": {
-   "best": 442,
-   "last": 440,
+   "best": 444,
+   "last": 444,
    "last_ok": "2026-12-11"
   },
   "Morgan Stanley": {
@@ -261643,7 +261658,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 342,
+   "last": 340,
    "last_ok": "2026-12-11"
   },
   "PayPal": {
@@ -261683,7 +261698,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 96,
+   "last": 97,
    "last_ok": "2026-12-11"
   },
   "Samsara": {
@@ -261718,7 +261733,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 726,
+   "last": 727,
    "last_ok": "2026-12-11"
   },
   "Target": {
@@ -261782,6 +261797,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-11T06:06:58Z",
+ "updated": "2026-12-11T11:04:48Z",
  "version": 1
 }
