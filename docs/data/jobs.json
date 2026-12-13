@@ -27493,6 +27493,19 @@
    "title": "Java Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=ee1f2e2ba6b3cd94"
   },
+  "agco-corporation:bb5a1b06b585": {
+   "company": "AGCO Corporation",
+   "first_seen": "2026-12-13",
+   "location": "KA, India",
+   "posted_at": "2026-12-11",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Developer, Backend CPQ NM",
+   "url": "https://careers.agcocorp.com/job/Bengaluru-Developer%2C-Backend-CPQ-NM-KA/1438993800/"
+  },
   "agco-corporation:d4cbfced4adb": {
    "company": "AGCO Corporation",
    "first_seen": "2026-10-12",
@@ -35562,16 +35575,18 @@
   },
   "amazon:b8e7264429f3": {
    "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
    "first_seen": "2026-10-18",
    "location": "Hyderabad, Telangana, India",
    "posted_at": "2026-10-18",
    "role": "software",
-   "soft_dedupe": true,
-   "source": "jobspy-linkedin",
+   "source": "amazon.jobs",
    "status": "new",
    "tier": "mid",
    "title": "Software Development Engineer, Time & Pay Innovation",
-   "url": "https://www.linkedin.com/jobs/view/4472437678"
+   "url": "https://www.amazon.jobs/en/jobs/10627463/software-development-engineer-time-pay-innovation",
+   "yoe": 2
   },
   "amazon:bb7c5840ce5f": {
    "company": "Amazon",
@@ -56724,6 +56739,21 @@
    "title": "Senior Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=62be5ce0a7902374"
   },
+  "byteflow-innovations-private-limited:60e54397774e": {
+   "comp": "₹8L - ₹20L / yr",
+   "company": "Byteflow Innovations Private Limited",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-13",
+   "location": "KA, India",
+   "posted_at": "2026-12-12",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=df1b72c13231419b"
+  },
   "byteflow-innovations-private-limited:ac604067f0f6": {
    "comp": "₹10L - ₹25L / yr",
    "company": "Byteflow Innovations Private Limited",
@@ -66544,6 +66574,18 @@
    "title": "Software Engineer- Java |8 to 14yrs| Bangalore",
    "url": "https://careers.cisco.com/global/en/job/2026382"
   },
+  "cisco:4ef9dec1fa40": {
+   "company": "Cisco",
+   "first_seen": "2026-12-13",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-12",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030983"
+  },
   "cisco:51e5367d8db6": {
    "company": "Cisco",
    "first_seen": "2026-11-07",
@@ -67096,6 +67138,18 @@
    "tier": "mid",
    "title": "Software Engineer | Java/Golang/Python | 2 to 4 years | Bangalore",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Java-Golang-Python---2-to-4-years---Bangalore_2027389"
+  },
+  "cisco:8522e633e94d": {
+   "company": "Cisco",
+   "first_seen": "2026-12-13",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-10",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032494-1"
   },
   "cisco:857de4a11576": {
    "company": "Cisco",
@@ -67804,6 +67858,18 @@
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025525-1"
   },
+  "cisco:d94ae19fba40": {
+   "company": "Cisco",
+   "first_seen": "2026-12-13",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032669-1"
+  },
   "cisco:dbb47a28eff5": {
    "company": "Cisco",
    "employment_type": "Full-time",
@@ -68123,6 +68189,18 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027309-1"
+  },
+  "cisco:fad4e2c42588": {
+   "company": "Cisco",
+   "first_seen": "2026-12-13",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Chennai-India/Software-Engineer_2029906-1"
   },
   "cisco:fcbf6427b708": {
    "company": "Cisco",
@@ -110030,6 +110108,20 @@
    "title": "Sr. Developer - Application Development JAVA S 4B",
    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-D-4-Sec-59-Noida/Sr-Developer---Application-Development-JAVA-S-4B_JR10025356-1"
   },
+  "genpact:95715662820f": {
+   "company": "Genpact",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-13",
+   "location": "TS, India",
+   "posted_at": "2026-12-11",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr. Developer - Automation N 4B",
+   "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Sr-Developer---Automation-N-4B_JR10033593"
+  },
   "genpact:96f32fa6a429": {
    "company": "Genpact",
    "employment_type": "Full-time",
@@ -129621,6 +129713,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://careers.infoedge.com/infoedge/jobview/senior-software-engineer-noida-2026051117001960"
+  },
+  "info-edge-india-ltd:ea147d5016d0": {
+   "company": "Info Edge India Ltd",
+   "first_seen": "2026-12-13",
+   "location": "KA, India",
+   "posted_at": "2026-12-12",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://careers.infoedge.com/infoedge/jobview/senior-software-engineer-bangalore-2026121114501741"
   },
   "info-edge:20c3cdbe906f": {
    "company": "Info Edge",
@@ -264625,17 +264730,17 @@
   "Agoda": {
    "best": 360,
    "last": 312,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Airbnb": {
    "best": 217,
    "last": 179,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Amazon": {
    "best": 249,
    "last": 235,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Applied Materials": {
    "best": 134,
@@ -264650,7 +264755,7 @@
   "Atlan": {
    "best": 9,
    "last": 9,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Autodesk": {
    "best": 37,
@@ -264674,18 +264779,18 @@
   },
   "Broadridge": {
    "best": 42,
-   "last": 2,
+   "last": 0,
    "last_ok": "2026-12-12"
   },
   "CRED": {
    "best": 15,
    "last": 6,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Capital One": {
    "best": 264,
    "last": 236,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Ciena": {
    "best": 16,
@@ -264694,8 +264799,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-10"
+   "last": 180,
+   "last_ok": "2026-12-13"
   },
   "Citi": {
    "best": 292,
@@ -264705,22 +264810,22 @@
   "Cloudflare": {
    "best": 551,
    "last": 551,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Coinbase": {
    "best": 286,
-   "last": 243,
-   "last_ok": "2026-12-12"
+   "last": 245,
+   "last_ok": "2026-12-13"
   },
   "Databricks": {
    "best": 929,
    "last": 802,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Datadog": {
    "best": 445,
    "last": 405,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -264730,22 +264835,22 @@
   "Druva": {
    "best": 38,
    "last": 18,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Elastic": {
    "best": 430,
    "last": 347,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Expedia": {
    "best": 137,
    "last": 108,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Fidelity": {
    "best": 18,
@@ -264755,67 +264860,67 @@
   "Fivetran": {
    "best": 210,
    "last": 176,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Flexport": {
    "best": 227,
    "last": 227,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "GitLab": {
    "best": 259,
    "last": 229,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Groww": {
    "best": 11,
    "last": 11,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "HP": {
    "best": 99,
-   "last": 39,
+   "last": 0,
    "last_ok": "2026-12-12"
   },
   "HackerRank": {
    "best": 33,
    "last": 30,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Harvey": {
    "best": 397,
    "last": 337,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Hevo Data": {
    "best": 55,
    "last": 41,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "HighRadius": {
    "best": 80,
    "last": 63,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "InMobi": {
    "best": 82,
    "last": 68,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 214,
-   "last_ok": "2026-12-12"
+   "last": 174,
+   "last_ok": "2026-12-13"
   },
   "Intel": {
    "best": 202,
@@ -264825,17 +264930,17 @@
   "Komodo Health": {
    "best": 30,
    "last": 16,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 111,
-   "last_ok": "2026-12-12"
+   "last": 39,
+   "last_ok": "2026-12-13"
   },
   "Lowe's": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2026-12-11"
+   "last": 44,
+   "last_ok": "2026-12-13"
   },
   "Mastercard": {
    "best": 273,
@@ -264845,22 +264950,22 @@
   "Meesho": {
    "best": 65,
    "last": 62,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Mindtickle": {
    "best": 22,
    "last": 17,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Mixpanel": {
    "best": 66,
    "last": 43,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "MongoDB": {
    "best": 450,
    "last": 450,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -264874,33 +264979,33 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 287,
+   "last": 0,
    "last_ok": "2026-12-12"
   },
   "Netskope": {
    "best": 154,
    "last": 137,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "New Relic": {
    "best": 59,
    "last": 42,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Nike": {
    "best": 180,
-   "last": 22,
+   "last": 0,
    "last_ok": "2026-12-12"
   },
   "Notion": {
    "best": 179,
    "last": 172,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Nvidia": {
    "best": 169,
@@ -264910,7 +265015,7 @@
   "Okta": {
    "best": 400,
    "last": 343,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "PayPal": {
    "best": 170,
@@ -264920,12 +265025,12 @@
   "Paytm": {
    "best": 206,
    "last": 190,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "PubMatic": {
    "best": 86,
    "last": 80,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Red Hat": {
    "best": 9,
@@ -264935,12 +265040,12 @@
   "Roblox": {
    "best": 277,
    "last": 259,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Rubrik": {
    "best": 240,
    "last": 230,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Sabre": {
    "best": 45,
@@ -264950,32 +265055,32 @@
   "Salesforce": {
    "best": 113,
    "last": 96,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Samsara": {
    "best": 340,
-   "last": 314,
-   "last_ok": "2026-12-12"
+   "last": 315,
+   "last_ok": "2026-12-13"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 48,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "ServiceNow": {
    "best": 100,
    "last": 2,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Sigmoid": {
    "best": 48,
    "last": 47,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Snowflake": {
    "best": 418,
    "last": 411,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "State Street": {
    "best": 161,
@@ -264985,7 +265090,7 @@
   "Stripe": {
    "best": 795,
    "last": 732,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Target": {
    "best": 76,
@@ -265000,22 +265105,22 @@
   "Toast": {
    "best": 358,
    "last": 268,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Twilio": {
    "best": 148,
-   "last": 109,
-   "last_ok": "2026-12-12"
+   "last": 111,
+   "last_ok": "2026-12-13"
   },
   "Verizon": {
    "best": 150,
    "last": 132,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Waymo": {
    "best": 382,
    "last": 332,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Wells Fargo": {
    "best": 123,
@@ -265029,18 +265134,18 @@
   },
   "Yugabyte": {
    "best": 21,
-   "last": 19,
-   "last_ok": "2026-12-12"
+   "last": 18,
+   "last_ok": "2026-12-13"
   },
   "Zeta": {
    "best": 38,
    "last": 33,
-   "last_ok": "2026-12-12"
+   "last_ok": "2026-12-13"
   },
   "Zscaler": {
    "best": 397,
-   "last": 347,
-   "last_ok": "2026-12-12"
+   "last": 348,
+   "last_ok": "2026-12-13"
   },
   "eBay": {
    "best": 108,
@@ -265048,6 +265153,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-12T20:59:12Z",
+ "updated": "2026-12-13T06:35:42Z",
  "version": 1
 }
