@@ -32329,6 +32329,20 @@
    "title": "Software Development Engineer, Finance Technology",
    "url": "https://www.amazon.jobs/jobs/10583673/software-development-engineer-finance-technology?cmpid=DA_INAD200785B"
   },
+  "amazon-com:436fb642c91c": {
+   "company": "Amazon.com",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-14",
+   "location": "TS, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer, Time & Pay Innovation",
+   "url": "https://www.amazon.jobs/jobs/10627463/software-development-engineer-time--pay-innovation?cmpid=DA_INAD200785B"
+  },
   "amazon-com:499c5959675e": {
    "company": "Amazon.com",
    "employment_type": "Full-time",
@@ -32860,6 +32874,20 @@
    "tier": "mid",
    "title": "Software Development Engineer, Just Walk Out",
    "url": "https://www.amazon.jobs/jobs/10600480/software-development-engineer-just-walk-out?cmpid=DA_INAD200785B"
+  },
+  "amazon-com:ce4324b3bffc": {
+   "company": "Amazon.com",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-14",
+   "location": "TS, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Timehub Experience",
+   "url": "https://www.amazon.jobs/jobs/10627464/software-development-engineer-ii-timehub-experience?cmpid=DA_INAD200785B"
   },
   "amazon-com:d0dfca6d228e": {
    "company": "Amazon.com",
@@ -35559,6 +35587,21 @@
    "title": "Software Development Engineer II, Prime Benefits",
    "url": "https://www.amazon.jobs/en/jobs/10585996/software-development-engineer-ii-prime-benefits",
    "yoe": 2
+  },
+  "amazon:b6f1bc04600d": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-14",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Software Engineer, Amazon Now ",
+   "url": "https://www.amazon.jobs/en/jobs/10627524/sr-software-engineer-amazon-now",
+   "yoe": 6
   },
   "amazon:b87d86a74a34": {
    "company": "Amazon",
@@ -45652,6 +45695,21 @@
    "tier": "senior",
    "title": "Senior Developer, Applications",
    "url": "https://www.linkedin.com/jobs/view/4488605423"
+  },
+  "axioneuarx-pvt-ltd:65e7c2d1bd37": {
+   "comp": "₹10,000 - ₹32,000 / month",
+   "company": "Axioneuarx Pvt Ltd",
+   "employment_type": "Part-time",
+   "first_seen": "2026-12-14",
+   "location": "MH, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=eb9796df9bed3cb9"
   },
   "axleweb-technologies:74a598ee1ce7": {
    "company": "Axleweb Technologies",
@@ -115141,6 +115199,21 @@
    "tier": "mid",
    "title": "Backend Developer (Java/Spring Boot)",
    "url": "https://www.linkedin.com/jobs/view/4478860676"
+  },
+  "groot-institute-of-technology:0e7888d33454": {
+   "comp": "₹6,000 / month",
+   "company": "Groot Institute Of Technology",
+   "employment_type": "Parttime, Internship",
+   "first_seen": "2026-12-14",
+   "location": "PB, India",
+   "posted_at": "2026-12-13",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Java Training",
+   "url": "https://in.indeed.com/viewjob?jk=092733676cbe3758"
   },
   "growe-global:39101839fd27": {
    "company": "Growe Global",
@@ -204122,6 +204195,19 @@
    "title": "Full-Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4476959606"
   },
+  "revun:22cb7955b865": {
+   "company": "Revun",
+   "first_seen": "2026-12-14",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-12",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full-Stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4476970206"
+  },
   "revun:554a08021be7": {
    "company": "Revun",
    "first_seen": "2026-10-11",
@@ -242112,6 +242198,19 @@
    "title": "MTS / SMTS Backend Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4411192816"
   },
+  "transactor:359a930da646": {
+   "company": "Transactor",
+   "first_seen": "2026-12-14",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-13",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4500559815"
+  },
   "transamerica:03bfe6049afa": {
    "company": "Transamerica",
    "first_seen": "2026-10-07",
@@ -260229,6 +260328,19 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-wsne-consulting-pune-gurugram-bengaluru-6-to-11-years-211126009290",
    "workplace": "Hybrid"
   },
+  "wsp:8269f8385687": {
+   "company": "WSP",
+   "first_seen": "2026-12-14",
+   "location": "UP, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Professional, Software Development",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101084"
+  },
   "wtilth-technologies:53ac78969c3b": {
    "company": "Wtilth Technologies",
    "first_seen": "2026-11-25",
@@ -260395,6 +260507,21 @@
    "url": "https://www.naukri.com/job-listings-java-fullstack-angular-xebia-mumbai-xebia-it-architects-mumbai-6-to-10-years-301026013344",
    "workplace": "Work From Office"
   },
+  "xeroadss-pvt-ltd:3dc348a7a429": {
+   "comp": "₹800,000 - ₹1,600,000 / month",
+   "company": "Xeroadss Pvt Ltd",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-14",
+   "location": "UP, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Pega Developer",
+   "url": "https://in.indeed.com/viewjob?jk=6ddcb4316922934c"
+  },
   "xeroadss-pvt-ltd:403b948d79a4": {
    "comp": "₹10L - ₹20L / yr",
    "company": "Xeroadss Pvt Ltd",
@@ -260409,6 +260536,21 @@
    "tier": "mid",
    "title": "Apigee Developer",
    "url": "https://in.indeed.com/viewjob?jk=cb7c11d871f12eda"
+  },
+  "xeroadss-pvt-ltd:8477cfe2445f": {
+   "comp": "₹1,000,000 - ₹2,000,000 / month",
+   "company": "Xeroadss Pvt Ltd",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-14",
+   "location": "UP, India",
+   "posted_at": "2026-12-13",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Appian Developer",
+   "url": "https://in.indeed.com/viewjob?jk=e911494402c895c5"
   },
   "xeroadss-pvt-ltd:b8b30b255c5d": {
    "comp": "₹3.84L - ₹16.5L / yr",
@@ -264731,18 +264873,18 @@
   },
   "Agoda": {
    "best": 360,
-   "last": 312,
-   "last_ok": "2026-12-13"
+   "last": 309,
+   "last_ok": "2026-12-14"
   },
   "Airbnb": {
    "best": 217,
    "last": 179,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Amazon": {
    "best": 249,
-   "last": 236,
-   "last_ok": "2026-12-13"
+   "last": 237,
+   "last_ok": "2026-12-14"
   },
   "Applied Materials": {
    "best": 134,
@@ -264757,7 +264899,7 @@
   "Atlan": {
    "best": 9,
    "last": 9,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Autodesk": {
    "best": 37,
@@ -264787,12 +264929,12 @@
   "CRED": {
    "best": 15,
    "last": 6,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Capital One": {
    "best": 264,
    "last": 236,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Ciena": {
    "best": 16,
@@ -264810,24 +264952,24 @@
    "last_ok": "2026-11-26"
   },
   "Cloudflare": {
-   "best": 551,
-   "last": 551,
-   "last_ok": "2026-12-13"
+   "best": 553,
+   "last": 553,
+   "last_ok": "2026-12-14"
   },
   "Coinbase": {
    "best": 286,
    "last": 245,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Databricks": {
    "best": 929,
-   "last": 802,
-   "last_ok": "2026-12-13"
+   "last": 801,
+   "last_ok": "2026-12-14"
   },
   "Datadog": {
    "best": 445,
    "last": 405,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -264837,22 +264979,22 @@
   "Druva": {
    "best": 38,
    "last": 18,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Elastic": {
    "best": 430,
-   "last": 347,
-   "last_ok": "2026-12-13"
+   "last": 341,
+   "last_ok": "2026-12-14"
   },
   "Expedia": {
    "best": 137,
-   "last": 108,
-   "last_ok": "2026-12-13"
+   "last": 107,
+   "last_ok": "2026-12-14"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Fidelity": {
    "best": 18,
@@ -264862,32 +265004,32 @@
   "Fivetran": {
    "best": 210,
    "last": 176,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Flexport": {
    "best": 227,
    "last": 227,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "GitLab": {
    "best": 259,
    "last": 229,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Groww": {
    "best": 11,
    "last": 11,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "HP": {
    "best": 99,
@@ -264897,32 +265039,32 @@
   "HackerRank": {
    "best": 33,
    "last": 30,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Harvey": {
    "best": 397,
-   "last": 337,
-   "last_ok": "2026-12-13"
+   "last": 334,
+   "last_ok": "2026-12-14"
   },
   "Hevo Data": {
    "best": 55,
    "last": 41,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "HighRadius": {
    "best": 80,
    "last": 63,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "InMobi": {
    "best": 82,
    "last": 68,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 174,
-   "last_ok": "2026-12-13"
+   "last": 39,
+   "last_ok": "2026-12-14"
   },
   "Intel": {
    "best": 202,
@@ -264932,16 +265074,16 @@
   "Komodo Health": {
    "best": 30,
    "last": 16,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 39,
-   "last_ok": "2026-12-13"
+   "last": 25,
+   "last_ok": "2026-12-14"
   },
   "Lowe's": {
    "best": 166,
-   "last": 44,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Mastercard": {
@@ -264952,22 +265094,22 @@
   "Meesho": {
    "best": 65,
    "last": 62,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Mindtickle": {
    "best": 22,
    "last": 17,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Mixpanel": {
    "best": 66,
    "last": 43,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "MongoDB": {
    "best": 450,
-   "last": 450,
-   "last_ok": "2026-12-13"
+   "last": 448,
+   "last_ok": "2026-12-14"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -264987,17 +265129,17 @@
   "Netskope": {
    "best": 154,
    "last": 137,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "New Relic": {
    "best": 59,
    "last": 42,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Nike": {
    "best": 180,
@@ -265007,7 +265149,7 @@
   "Notion": {
    "best": 179,
    "last": 172,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Nvidia": {
    "best": 169,
@@ -265016,8 +265158,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 342,
-   "last_ok": "2026-12-13"
+   "last": 340,
+   "last_ok": "2026-12-14"
   },
   "PayPal": {
    "best": 170,
@@ -265026,13 +265168,13 @@
   },
   "Paytm": {
    "best": 206,
-   "last": 190,
-   "last_ok": "2026-12-13"
+   "last": 191,
+   "last_ok": "2026-12-14"
   },
   "PubMatic": {
    "best": 86,
    "last": 80,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Red Hat": {
    "best": 9,
@@ -265042,12 +265184,12 @@
   "Roblox": {
    "best": 277,
    "last": 259,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Rubrik": {
    "best": 240,
-   "last": 230,
-   "last_ok": "2026-12-13"
+   "last": 229,
+   "last_ok": "2026-12-14"
   },
   "Sabre": {
    "best": 45,
@@ -265056,33 +265198,33 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 96,
-   "last_ok": "2026-12-13"
+   "last": 91,
+   "last_ok": "2026-12-14"
   },
   "Samsara": {
    "best": 340,
-   "last": 315,
-   "last_ok": "2026-12-13"
+   "last": 318,
+   "last_ok": "2026-12-14"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 48,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "ServiceNow": {
    "best": 100,
    "last": 2,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Sigmoid": {
    "best": 48,
    "last": 47,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Snowflake": {
    "best": 418,
    "last": 411,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "State Street": {
    "best": 161,
@@ -265091,8 +265233,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 732,
-   "last_ok": "2026-12-13"
+   "last": 730,
+   "last_ok": "2026-12-14"
   },
   "Target": {
    "best": 76,
@@ -265106,23 +265248,23 @@
   },
   "Toast": {
    "best": 358,
-   "last": 268,
-   "last_ok": "2026-12-13"
+   "last": 267,
+   "last_ok": "2026-12-14"
   },
   "Twilio": {
    "best": 148,
    "last": 111,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Verizon": {
    "best": 150,
    "last": 132,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Waymo": {
    "best": 382,
-   "last": 332,
-   "last_ok": "2026-12-13"
+   "last": 333,
+   "last_ok": "2026-12-14"
   },
   "Wells Fargo": {
    "best": 123,
@@ -265137,17 +265279,17 @@
   "Yugabyte": {
    "best": 21,
    "last": 18,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Zeta": {
    "best": 38,
    "last": 33,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Zscaler": {
    "best": 397,
-   "last": 348,
-   "last_ok": "2026-12-13"
+   "last": 347,
+   "last_ok": "2026-12-14"
   },
   "eBay": {
    "best": 108,
@@ -265155,6 +265297,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-13T09:15:24Z",
+ "updated": "2026-12-14T00:02:12Z",
  "version": 1
 }
