@@ -67375,6 +67375,18 @@
    "title": "Cloud Engineer - 8+yrs - Cloud-native SaaS applications, Java, Python, Kafka/Flink/Spark/Ice berg",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Cloud-Engineer---8-yrs---Cloud-native-SaaS-applications--Java--Python--Kafka-Flink-Spark-Ice-berg_2021180"
   },
+  "cisco:7ea9ef934276": {
+   "company": "Cisco",
+   "first_seen": "2026-12-14",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-14",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031495"
+  },
   "cisco:7fc693f375b8": {
    "company": "Cisco",
    "first_seen": "2026-11-06",
@@ -67581,6 +67593,18 @@
    "tier": "mid",
    "title": "Software Engineering Technical Leader - Proxy, Networking + Cloud Security | 12 to 16 yrs",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineering-Technical-Leader---Golang--Networking---Cloud-Security---12-to-16-yrs_2021800"
+  },
+  "cisco:8d9dc4834e38": {
+   "company": "Cisco",
+   "first_seen": "2026-12-14",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-14",
+   "role": "platform",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer - LLMs, MCPs, APIs, orchestration, telemetry and distributed systems",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---LLMs--MCPs--APIs--orchestration--telemetry-and-distributed-systems_2031494"
   },
   "cisco:8e83289c27ec": {
    "company": "Cisco",
@@ -68269,6 +68293,18 @@
    "tier": "mid",
    "title": "IT Software Engineer",
    "url": "https://careers.cisco.com/global/en/job/2026189"
+  },
+  "cisco:e393afae867b": {
+   "company": "Cisco",
+   "first_seen": "2026-12-14",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-14",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031998-1"
   },
   "cisco:e5248180789c": {
    "company": "Cisco",
@@ -266625,8 +266661,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-13"
+   "last": 100,
+   "last_ok": "2026-12-14"
   },
   "Citi": {
    "best": 292,
@@ -266645,7 +266681,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 796,
+   "last": 798,
    "last_ok": "2026-12-14"
   },
   "Datadog": {
@@ -266790,7 +266826,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 453,
+   "last": 452,
    "last_ok": "2026-12-14"
   },
   "Morgan Stanley": {
@@ -266835,12 +266871,12 @@
   },
   "Nvidia": {
    "best": 169,
-   "last": 0,
-   "last_ok": "2026-12-11"
+   "last": 100,
+   "last_ok": "2026-12-14"
   },
   "Okta": {
    "best": 400,
-   "last": 338,
+   "last": 339,
    "last_ok": "2026-12-14"
   },
   "PayPal": {
@@ -266915,7 +266951,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 733,
+   "last": 729,
    "last_ok": "2026-12-14"
   },
   "Target": {
@@ -266979,6 +267015,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-14T14:46:13Z",
+ "updated": "2026-12-14T16:15:19Z",
  "version": 1
 }
