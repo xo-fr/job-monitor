@@ -33661,6 +33661,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10605092/software-development-engineer-sw-device-os",
    "yoe": 2
   },
+  "amazon:0b665656b5d7": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-16",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Timehub Pay Extract",
+   "url": "https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract",
+   "yoe": 2
+  },
   "amazon:0bb3d0b470b7": {
    "company": "Amazon",
    "first_seen": "2026-10-03",
@@ -115204,6 +115219,17 @@
    "tier": "senior",
    "title": "Senior Software Engineer, Full Stack, Google Cloud",
    "url": "https://careers.google.com/jobs/results/74728921479684806-senior-software-engineer/"
+  },
+  "google:38646e4d72f1": {
+   "company": "Google",
+   "first_seen": "2026-12-16",
+   "location": "Bengaluru, Karnataka, India",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Web Data Indexing",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/78780838455452358-senior-software-engineer-web-data-indexing"
   },
   "google:3cf166fb0ef4": {
    "company": "Google",
@@ -269535,7 +269561,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 239,
+   "last": 240,
    "last_ok": "2026-12-16"
   },
   "Applied Materials": {
@@ -269615,7 +269641,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 782,
+   "last": 779,
    "last_ok": "2026-12-16"
   },
   "Datadog": {
@@ -269640,7 +269666,7 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 113,
+   "last": 115,
    "last_ok": "2026-12-16"
   },
   "Experian": {
@@ -269760,7 +269786,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 450,
+   "last": 448,
    "last_ok": "2026-12-16"
   },
   "Morgan Stanley": {
@@ -269810,7 +269836,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 344,
+   "last": 343,
    "last_ok": "2026-12-16"
   },
   "PayPal": {
@@ -269850,7 +269876,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 90,
+   "last": 92,
    "last_ok": "2026-12-16"
   },
   "Samsara": {
@@ -269885,7 +269911,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 736,
+   "last": 738,
    "last_ok": "2026-12-16"
   },
   "Target": {
@@ -269949,6 +269975,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-16T07:10:47Z",
+ "updated": "2026-12-16T18:15:38Z",
  "version": 1
 }
