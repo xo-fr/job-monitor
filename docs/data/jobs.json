@@ -34381,6 +34381,21 @@
    "title": "Software Development Engineer, Amazon Flex",
    "url": "https://www.linkedin.com/jobs/view/4475832789"
   },
+  "amazon:455d11265369": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-16",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Tax Services",
+   "url": "https://www.amazon.jobs/en/jobs/10629933/software-development-engineer-ii-tax-services",
+   "yoe": 2
+  },
   "amazon:46209bb4e01e": {
    "company": "Amazon",
    "department": "Software Development",
@@ -34527,6 +34542,21 @@
    "tier": "mid",
    "title": "Software Dev Engineer II, DSP Tech",
    "url": "https://www.amazon.jobs/en/jobs/10552162/software-dev-engineer-ii-dsp-tech",
+   "yoe": 2
+  },
+  "amazon:4d63936775ad": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-16",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)",
+   "url": "https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact",
    "yoe": 2
   },
   "amazon:4d95d91c8816": {
@@ -35146,6 +35176,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10594189/software-development-engineer-ii-amazon-pay",
    "yoe": 2
   },
+  "amazon:76a4683b5882": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-16",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer III, ProfitSphere",
+   "url": "https://www.amazon.jobs/en/jobs/10626056/software-development-engineer-iii-profitsphere",
+   "yoe": 5
+  },
   "amazon:78c42225b1ed": {
    "company": "Amazon",
    "first_seen": "2026-10-24",
@@ -35606,6 +35651,21 @@
    "title": "Software Development Engineer",
    "url": "https://www.amazon.jobs/en/jobs/10571793/software-development-engineer",
    "yoe": 2
+  },
+  "amazon:a00d7a38c1bc": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-16",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer III, FireTV",
+   "url": "https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv",
+   "yoe": 5
   },
   "amazon:a0f21d555c53": {
    "company": "Amazon",
@@ -36526,6 +36586,21 @@
    "tier": "mid",
    "title": "Software Development Engineer, Customer Experience and Business Trends",
    "url": "https://www.amazon.jobs/en/jobs/10582077/software-development-engineer-customer-experience-and-business-trends",
+   "yoe": 2
+  },
+  "amazon:ec67e164eb03": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-16",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Tax Services",
+   "url": "https://www.amazon.jobs/en/jobs/10629931/software-development-engineer-ii-tax-services",
    "yoe": 2
   },
   "amazon:ecb23fc82206": {
@@ -66455,6 +66530,18 @@
    "title": "Senior Software Engineer Infrastructure Platform",
    "url": "https://careers.cisco.com/global/en/job/2030294"
   },
+  "cisco:0cb4b51398c1": {
+   "company": "Cisco",
+   "first_seen": "2026-12-16",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2025669"
+  },
   "cisco:0ce63adc56cd": {
    "company": "Cisco",
    "first_seen": "2026-10-02",
@@ -67257,6 +67344,18 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031308"
+  },
+  "cisco:54df4579c4bf": {
+   "company": "Cisco",
+   "first_seen": "2026-12-16",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2032995-1"
   },
   "cisco:563171e9e451": {
    "company": "Cisco",
@@ -268203,7 +268302,7 @@
   "Amazon": {
    "best": 249,
    "last": 239,
-   "last_ok": "2026-12-15"
+   "last_ok": "2026-12-16"
   },
   "Applied Materials": {
    "best": 134,
@@ -268262,8 +268361,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-14"
+   "last": 100,
+   "last_ok": "2026-12-16"
   },
   "Citi": {
    "best": 292,
@@ -268282,8 +268381,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 791,
-   "last_ok": "2026-12-15"
+   "last": 782,
+   "last_ok": "2026-12-16"
   },
   "Datadog": {
    "best": 445,
@@ -268307,8 +268406,8 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 112,
-   "last_ok": "2026-12-15"
+   "last": 113,
+   "last_ok": "2026-12-16"
   },
   "Experian": {
    "best": 100,
@@ -268343,7 +268442,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-15"
+   "last_ok": "2026-12-16"
   },
   "Groww": {
    "best": 11,
@@ -268427,8 +268526,8 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 447,
-   "last_ok": "2026-12-15"
+   "last": 451,
+   "last_ok": "2026-12-16"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -268477,8 +268576,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 341,
-   "last_ok": "2026-12-15"
+   "last": 344,
+   "last_ok": "2026-12-16"
   },
   "PayPal": {
    "best": 170,
@@ -268517,8 +268616,8 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 89,
-   "last_ok": "2026-12-15"
+   "last": 90,
+   "last_ok": "2026-12-16"
   },
   "Samsara": {
    "best": 340,
@@ -268553,7 +268652,7 @@
   "Stripe": {
    "best": 795,
    "last": 736,
-   "last_ok": "2026-12-15"
+   "last_ok": "2026-12-16"
   },
   "Target": {
    "best": 76,
@@ -268616,6 +268715,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-15T13:27:09Z",
+ "updated": "2026-12-16T06:45:34Z",
  "version": 1
 }
