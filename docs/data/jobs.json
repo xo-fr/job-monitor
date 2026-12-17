@@ -271621,7 +271621,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 779,
+   "last": 771,
    "last_ok": "2026-12-17"
   },
   "Datadog": {
@@ -271766,7 +271766,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 448,
+   "last": 449,
    "last_ok": "2026-12-17"
   },
   "Morgan Stanley": {
@@ -271816,7 +271816,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 338,
+   "last": 337,
    "last_ok": "2026-12-17"
   },
   "PayPal": {
@@ -271856,7 +271856,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 88,
+   "last": 90,
    "last_ok": "2026-12-17"
   },
   "Samsara": {
@@ -271955,6 +271955,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-17T01:34:54Z",
+ "updated": "2026-12-17T07:41:14Z",
  "version": 1
 }
