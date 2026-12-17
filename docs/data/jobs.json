@@ -271131,8 +271131,8 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 239,
-   "last_ok": "2026-12-16"
+   "last": 237,
+   "last_ok": "2026-12-17"
   },
   "Applied Materials": {
    "best": 134,
@@ -271211,8 +271211,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 779,
-   "last_ok": "2026-12-16"
+   "last": 778,
+   "last_ok": "2026-12-17"
   },
   "Datadog": {
    "best": 445,
@@ -271237,7 +271237,7 @@
   "Expedia": {
    "best": 137,
    "last": 115,
-   "last_ok": "2026-12-16"
+   "last_ok": "2026-12-17"
   },
   "Experian": {
    "best": 100,
@@ -271272,7 +271272,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-16"
+   "last_ok": "2026-12-17"
   },
   "Groww": {
    "best": 11,
@@ -271356,8 +271356,8 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 448,
-   "last_ok": "2026-12-16"
+   "last": 447,
+   "last_ok": "2026-12-17"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -271406,8 +271406,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 341,
-   "last_ok": "2026-12-16"
+   "last": 338,
+   "last_ok": "2026-12-17"
   },
   "PayPal": {
    "best": 170,
@@ -271446,8 +271446,8 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 87,
-   "last_ok": "2026-12-16"
+   "last": 88,
+   "last_ok": "2026-12-17"
   },
   "Samsara": {
    "best": 340,
@@ -271481,8 +271481,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 737,
-   "last_ok": "2026-12-16"
+   "last": 738,
+   "last_ok": "2026-12-17"
   },
   "Target": {
    "best": 76,
@@ -271545,6 +271545,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-16T19:08:05Z",
+ "updated": "2026-12-17T01:00:30Z",
  "version": 1
 }
