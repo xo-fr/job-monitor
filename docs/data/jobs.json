@@ -36426,6 +36426,19 @@
    "title": "Software Development Engineer II , Amazon Cross Border Tech",
    "url": "https://www.linkedin.com/jobs/view/4465833429"
   },
+  "amazon:bc354262f784": {
+   "company": "Amazon",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Builder Foundations GRID",
+   "url": "https://www.linkedin.com/jobs/view/4503764285"
+  },
   "amazon:bc8d2fef50f9": {
    "company": "Amazon",
    "department": "Software Development",
@@ -39567,6 +39580,20 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200661775-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200661775-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D4ed57453-d7fe-11f1-846a-0328b4b5feb8%26rx_job%3D200661775-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261104T180414Z%26rx_vp%3Dcpc"
+  },
+  "apple:16be93fe8433": {
+   "company": "Apple",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-17",
+   "location": "TS, India",
+   "posted_at": "2026-12-17",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Engineer - Enterprise Business Apps",
+   "url": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200700703-1052-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200700703-1052%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Daca8ecd3-fa16-11f1-ae70-4be0bd6c9db5%26rx_job%3D200700703-1052-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T220408Z%26rx_vp%3Dcpc"
   },
   "apple:29a90533ca38": {
    "company": "Apple",
@@ -48618,6 +48645,19 @@
    "title": "Full Stack Engineer",
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Full-Stack-Engineer_JR-0000127774"
   },
+  "barclays:3611ec6e759c": {
+   "company": "Barclays",
+   "first_seen": "2026-12-17",
+   "location": "MH, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://search.jobs.barclays/job/pune/java-full-stack-developer/13015/104715844000"
+  },
   "barclays:387b087e5287": {
    "company": "Barclays",
    "first_seen": "2026-10-05",
@@ -49445,6 +49485,19 @@
    "tier": "senior",
    "title": "Senior Application Developer",
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Application-Developer_JR-0000116582"
+  },
+  "barclays:9e4594756a55": {
+   "company": "Barclays",
+   "first_seen": "2026-12-17",
+   "location": "MH, India",
+   "posted_at": "2026-12-17",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Technical Lead - AVP",
+   "url": "https://search.jobs.barclays/job/pune/full-stack-technical-lead-avp/13015/95536470448"
   },
   "barclays:9e472a31f81e": {
    "company": "Barclays",
@@ -98417,6 +98470,19 @@
    "url": "https://jobs.empower.com/job/bengaluru/developer-software/42743/104629246256",
    "workplace": "Work From Office"
   },
+  "empower:e2be64cd6159": {
+   "company": "Empower",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Engineer Software",
+   "url": "https://jobs.empower.com/job/bengaluru/engineer-software/42743/104720701744"
+  },
   "empower:e76b09e4500b": {
    "company": "Empower",
    "first_seen": "2026-10-25",
@@ -99955,6 +100021,19 @@
    "url": "https://www.naukri.com/job-listings-lead-developer-epam-systems-hyderabad-chennai-9-to-14-years-041126026181",
    "workplace": "Work From Office"
   },
+  "epam-systems:0a22b3f9c161": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "Pune Division, Maharashtra, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502441889"
+  },
   "epam-systems:0d35d7512e0b": {
    "company": "Epam Systems",
    "first_seen": "2026-10-03",
@@ -100066,6 +100145,19 @@
    "title": "Senior Software Engineer - Java with Rest API & Spring Boot",
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-java-with-rest-api-spring-boot-epam-systems-pune-gurugram-5-to-8-years-040926021550",
    "workplace": "Work From Office"
+  },
+  "epam-systems:21fc2db0abe1": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "MH, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Software Engineer",
+   "url": "https://careers.epam.com/en/vacancy/blt9dc38tcup0y8xh47_en?city=Pune&state=Maharashtra&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
   },
   "epam-systems:2354d6395f15": {
    "company": "EPAM Systems",
@@ -100564,6 +100656,19 @@
    "title": "Lead Palantir Data Software Engineer",
    "url": "https://www.naukri.com/job-listings-lead-palantir-data-software-engineer-epam-systems-coimbatore-8-to-12-years-040926017494",
    "workplace": "Work From Office"
+  },
+  "epam-systems:5f5b012b9227": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Boomi Integration Developer",
+   "url": "https://careers.epam.com/en/vacancy/bltl854p95tjvm5dsml_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
   },
   "epam-systems:6210c69e7ce4": {
    "company": "Epam Systems",
@@ -101212,6 +101317,19 @@
    "title": "Lead Software Engineer - Java with Spring Boot",
    "url": "https://careers.epam.com/en/vacancy/bltpxsucdxywl7haamr_en?city=Coimbatore&state=Tamil%20Nadu&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
   },
+  "epam-systems:9fec9699d6a4": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "TS, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer (Java)",
+   "url": "https://careers.epam.com/en/vacancy/blt7367yxuw64odc8ks_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
+  },
   "epam-systems:a012e2922470": {
    "company": "Epam Systems",
    "first_seen": "2026-10-21",
@@ -101776,6 +101894,19 @@
    "url": "https://www.naukri.com/job-listings-java-back-end-developer-epam-systems-hyderabad-pune-bengaluru-5-to-14-years-261026015285",
    "workplace": "Work From Office"
   },
+  "epam-systems:d4142f59bdc5": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "TS, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Software Engineer",
+   "url": "https://careers.epam.com/en/vacancy/blthh03u0d6f353tvqa_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
+  },
   "epam-systems:d52828017e0c": {
    "company": "Epam Systems",
    "first_seen": "2026-11-19",
@@ -101952,6 +102083,19 @@
    "title": "Software Engineer - Java with Data Structures & Algorithms",
    "url": "https://careers.epam.com/en/vacancy/bltt0qa1wbse0tvd8jw_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
   },
+  "epam-systems:e3dc732783af": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead/Senior Software Engineer - MuleSoft",
+   "url": "https://careers.epam.com/en/vacancy/bltzt1flhzilegdcfz5_en?city=Bangalore&state=Karnataka&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
+  },
   "epam-systems:e67999925ab3": {
    "company": "Epam Systems",
    "first_seen": "2026-10-20",
@@ -102107,6 +102251,19 @@
    "title": "Senior Software Engineer - Java",
    "url": "https://www.linkedin.com/jobs/view/4490103779",
    "workplace": "Work From Office"
+  },
+  "epam-systems:f3c20688c70e": {
+   "company": "EPAM Systems",
+   "first_seen": "2026-12-17",
+   "location": "HR, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead/Senior Software Engineer - MuleSoft",
+   "url": "https://careers.epam.com/en/vacancy/bltzt1flhzilegdcfz5_en?city=Gurgaon&state=HAR&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta"
   },
   "epam-systems:f67e57847136": {
    "company": "EPAM Systems",
@@ -119821,6 +119978,19 @@
    "title": "Senior Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4455877965"
   },
+  "hackertrail:0fbca8e1aab1": {
+   "company": "HackerTrail",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer",
+   "url": "https://jobs.hackertrail.com/job/senior-java-developer-1"
+  },
   "hakk-da-an-ibm-company:4b49ce1afe11": {
    "company": "Hakkōda, an IBM Company",
    "first_seen": "2026-11-01",
@@ -125170,6 +125340,19 @@
    "tier": "senior",
    "title": "Senior Cloud Developer",
    "url": "https://www.linkedin.com/jobs/view/4490614015"
+  },
+  "hexagon-india:e88a6b0f2dc3": {
+   "company": "Hexagon India",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-17",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer – Backend Development",
+   "url": "https://www.linkedin.com/jobs/view/4501677669"
   },
   "hexamatics-tech:271bc3e136e7": {
    "company": "Hexamatics Tech",
@@ -134766,6 +134949,20 @@
    "tier": "lead",
    "title": "Team Lead, Software Development - 4",
    "url": "https://www.linkedin.com/jobs/view/4480620450"
+  },
+  "infor:50344656eed4": {
+   "company": "Infor",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://careers.infor.com/postings/7d95d635-44cd-483d-b7a0-29136ed1a92a?utm_medium=job_board&utm_source=indeed"
   },
   "infor:7e6614f07974": {
    "company": "Infor",
@@ -178330,6 +178527,19 @@
    "title": "Software Engineer (MERN) (2 to 4 Years)",
    "url": "https://netclues.hrhub.app/recruit/45zd4/details"
   },
+  "netcomm-it-solutions-pvt-ltd:48bb705311c3": {
+   "company": "Netcomm IT Solutions Pvt. Ltd.",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru South, Karnataka, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Microservices Developer",
+   "url": "https://www.linkedin.com/jobs/view/4501612634"
+  },
   "netcomm-it-solutions-pvt-ltd:a69990e05e41": {
    "company": "Netcomm IT Solutions Pvt. Ltd.",
    "first_seen": "2026-10-08",
@@ -180203,6 +180413,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer, Actimize",
    "url": "https://www.linkedin.com/jobs/view/4480641155"
+  },
+  "nice:23f2d5602fa5": {
+   "company": "NiCE",
+   "first_seen": "2026-12-17",
+   "location": "Pune City, Maharashtra, India",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4501673562"
   },
   "nice:329f980e02b7": {
    "company": "NiCE",
@@ -193623,6 +193846,19 @@
    "tier": "senior",
    "title": "Sr Software Engineer",
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138297-1"
+  },
+  "paypal:b09f6df21e88": {
+   "company": "PayPal",
+   "first_seen": "2026-12-17",
+   "location": "TN, India",
+   "posted_at": "2026-12-17",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer, Fullstack",
+   "url": "https://paypal.eightfold.ai/careers/job/274923957912"
   },
   "paypal:be9a6010ee22": {
    "company": "PayPal",
@@ -210402,6 +210638,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4480777527"
+  },
+  "reqpedia:84343feb8616": {
+   "company": "Reqpedia",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503051958"
   },
   "reqroots:78e84a0cecce": {
    "company": "Reqroots",
@@ -231463,6 +231712,19 @@
    "title": "Full-Stack Developer & Product Engineer",
    "url": "http://in.indeed.com/job/full-stack-developer-product-engineer-be99d4c8f0218011"
   },
+  "syndicate-finance:bf3c875813cb": {
+   "company": "SYNDICATE Finance",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Backend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4501689013"
+  },
   "syndigo:248d2752540c": {
    "company": "SyndiGO",
    "first_seen": "2026-12-10",
@@ -251823,6 +252085,19 @@
    "url": "https://www.naukri.com/job-listings-senior-software-developer-trueblue-bengaluru-5-to-10-years-161226018952",
    "workplace": "Hybrid"
   },
+  "truecaller:bd527ccb1f72": {
+   "company": "Truecaller",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Backend",
+   "url": "https://grnh.se/gof0br4g1us"
+  },
   "truecover-consultants:ad696aa3d66d": {
    "comp": "₹8L - ₹12L / yr",
    "company": "Truecover Consultants",
@@ -255202,6 +255477,19 @@
    "title": "Lead I - Product Engineering",
    "url": "https://usource.ripplehire.com/candidate/?token=geRxlGt3slrwTtjXWwEZ&lang=en&source=INDEED&ref=INDEED#detail/job/68433"
   },
+  "ust:2d7e8ef2e1c2": {
+   "company": "UST",
+   "first_seen": "2026-12-17",
+   "location": "MH, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead II - Software Engineering (Java Developer)",
+   "url": "https://usource.ripplehire.com/candidate/?token=wOr4qiFV6TYeNXockJOd&lang=en&source=INDEED&ref=INDEED#detail/job/70000"
+  },
   "ust:2f717fe0832f": {
    "company": "UST",
    "first_seen": "2026-11-12",
@@ -255596,6 +255884,19 @@
    "tier": "mid",
    "title": "React Full Stack Developer with Java",
    "url": "https://usource.ripplehire.com/candidate/?token=3CY116NZSjQliIKQjzPh&lang=en&source=INDEED&ref=INDEED#detail/job/67776"
+  },
+  "ust:70e17c9fc8d7": {
+   "company": "UST",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead II - Software Engineering (Full Stack Lead Developer)",
+   "url": "https://usource.ripplehire.com/candidate/?token=Uw128JZQabaiDnrouQF8&lang=en&source=INDEED&ref=INDEED#detail/job/69998"
   },
   "ust:721ffb1493c9": {
    "company": "UST",
@@ -256091,6 +256392,19 @@
    "tier": "lead",
    "title": "Lead II - Software Engineering",
    "url": "https://usource.ripplehire.com/candidate/?token=zJolPUhU3lZwbdtfNxFi&lang=en&source=INDEED&ref=INDEED#detail/job/65922"
+  },
+  "ust:c7d498d6d8a3": {
+   "company": "UST",
+   "first_seen": "2026-12-17",
+   "location": "KA, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Fullstack Developer",
+   "url": "https://usource.ripplehire.com/candidate/?token=PjTi7nxb5sMfd9FV1R87&lang=en&source=INDEED&ref=INDEED#detail/job/69831"
   },
   "ust:c84db2038d6c": {
    "company": "UST",
@@ -264474,6 +264788,19 @@
    "tier": "lead",
    "title": "Lead Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4494152280"
+  },
+  "weekday-ai-yc-w21:de93f54a90f5": {
+   "company": "Weekday AI (YC W21)",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-17",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503474196"
   },
   "weekday-yc-w21:12edef847cf9": {
    "company": "Weekday (YC W21)",
@@ -273795,17 +274122,17 @@
   },
   "Agoda": {
    "best": 360,
-   "last": 306,
+   "last": 307,
    "last_ok": "2026-12-17"
   },
   "Airbnb": {
    "best": 217,
-   "last": 179,
+   "last": 180,
    "last_ok": "2026-12-17"
   },
   "Amazon": {
    "best": 249,
-   "last": 231,
+   "last": 232,
    "last_ok": "2026-12-17"
   },
   "Applied Materials": {
@@ -273855,7 +274182,7 @@
   },
   "Capital One": {
    "best": 264,
-   "last": 237,
+   "last": 238,
    "last_ok": "2026-12-17"
   },
   "Ciena": {
@@ -273875,22 +274202,22 @@
   },
   "Cloudflare": {
    "best": 558,
-   "last": 555,
+   "last": 554,
    "last_ok": "2026-12-17"
   },
   "Coinbase": {
    "best": 286,
-   "last": 225,
+   "last": 224,
    "last_ok": "2026-12-17"
   },
   "Databricks": {
    "best": 929,
-   "last": 773,
+   "last": 765,
    "last_ok": "2026-12-17"
   },
   "Datadog": {
    "best": 445,
-   "last": 403,
+   "last": 404,
    "last_ok": "2026-12-17"
   },
   "Deutsche Bank": {
@@ -273905,7 +274232,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 308,
+   "last": 311,
    "last_ok": "2026-12-17"
   },
   "Expedia": {
@@ -273930,7 +274257,7 @@
   },
   "Flexport": {
    "best": 230,
-   "last": 229,
+   "last": 228,
    "last_ok": "2026-12-17"
   },
   "Freshworks": {
@@ -273965,7 +274292,7 @@
   },
   "Harvey": {
    "best": 397,
-   "last": 321,
+   "last": 318,
    "last_ok": "2026-12-17"
   },
   "Hevo Data": {
@@ -273980,12 +274307,12 @@
   },
   "InMobi": {
    "best": 82,
-   "last": 58,
+   "last": 57,
    "last_ok": "2026-12-17"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 230,
+   "last": 227,
    "last_ok": "2026-12-17"
   },
   "Intel": {
@@ -274000,7 +274327,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 120,
+   "last": 73,
    "last_ok": "2026-12-17"
   },
   "Lowe's": {
@@ -274030,7 +274357,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 448,
+   "last": 449,
    "last_ok": "2026-12-17"
   },
   "Morgan Stanley": {
@@ -274045,17 +274372,17 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 335,
+   "last": 0,
    "last_ok": "2026-12-17"
   },
   "Netskope": {
    "best": 154,
-   "last": 136,
+   "last": 135,
    "last_ok": "2026-12-17"
   },
   "New Relic": {
    "best": 59,
-   "last": 42,
+   "last": 41,
    "last_ok": "2026-12-17"
   },
   "NielsenIQ": {
@@ -274105,12 +274432,12 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 254,
+   "last": 249,
    "last_ok": "2026-12-17"
   },
   "Rubrik": {
    "best": 240,
-   "last": 236,
+   "last": 232,
    "last_ok": "2026-12-17"
   },
   "Sabre": {
@@ -274125,7 +274452,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 302,
+   "last": 306,
    "last_ok": "2026-12-17"
   },
   "Sarvam AI": {
@@ -274145,7 +274472,7 @@
   },
   "Snowflake": {
    "best": 418,
-   "last": 408,
+   "last": 405,
    "last_ok": "2026-12-17"
   },
   "State Street": {
@@ -274170,17 +274497,17 @@
   },
   "Toast": {
    "best": 358,
-   "last": 302,
+   "last": 303,
    "last_ok": "2026-12-17"
   },
   "Twilio": {
    "best": 148,
-   "last": 105,
+   "last": 108,
    "last_ok": "2026-12-17"
   },
   "Verizon": {
    "best": 150,
-   "last": 131,
+   "last": 133,
    "last_ok": "2026-12-17"
   },
   "Waymo": {
@@ -274210,7 +274537,7 @@
   },
   "Zscaler": {
    "best": 397,
-   "last": 344,
+   "last": 347,
    "last_ok": "2026-12-17"
   },
   "eBay": {
@@ -274219,6 +274546,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-17T21:27:45Z",
+ "updated": "2026-12-17T22:25:31Z",
  "version": 1
 }
