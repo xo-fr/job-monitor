@@ -35729,6 +35729,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10574853/software-development-engineer-ii",
    "yoe": 2
   },
+  "amazon:91c02d9a4c3e": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-17",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "SDE II, Global Trade Foundations, Global Trade",
+   "url": "https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade",
+   "yoe": 2
+  },
   "amazon:91f58dae8bdd": {
    "company": "Amazon",
    "first_seen": "2026-10-14",
@@ -272412,7 +272427,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 237,
+   "last": 234,
    "last_ok": "2026-12-17"
   },
   "Applied Materials": {
@@ -272492,7 +272507,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 771,
+   "last": 778,
    "last_ok": "2026-12-17"
   },
   "Datadog": {
@@ -272552,7 +272567,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 100,
+   "last": 101,
    "last_ok": "2026-12-17"
   },
   "Groww": {
@@ -272597,8 +272612,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-15"
+   "last": 99,
+   "last_ok": "2026-12-17"
   },
   "Komodo Health": {
    "best": 30,
@@ -272637,7 +272652,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 449,
+   "last": 451,
    "last_ok": "2026-12-17"
   },
   "Morgan Stanley": {
@@ -272687,7 +272702,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 337,
+   "last": 333,
    "last_ok": "2026-12-17"
   },
   "PayPal": {
@@ -272762,7 +272777,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
+   "last": 737,
    "last_ok": "2026-12-17"
   },
   "Target": {
@@ -272826,6 +272841,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-17T08:48:10Z",
+ "updated": "2026-12-17T15:59:24Z",
  "version": 1
 }
