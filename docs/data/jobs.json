@@ -35884,6 +35884,21 @@
    "title": "SDE II, EE Experiences, Everyday Essentials Experiences",
    "url": "https://www.linkedin.com/jobs/view/4479061785"
   },
+  "amazon:92a0495a45f8": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer II, Tax Services",
+   "url": "https://www.amazon.jobs/en/jobs/10632951/software-development-engineer-ii-tax-services",
+   "yoe": 2
+  },
   "amazon:92dfdae5233e": {
    "company": "Amazon",
    "department": "Software Development",
@@ -274549,7 +274564,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 226,
+   "last": 227,
    "last_ok": "2026-12-18"
   },
   "Applied Materials": {
@@ -274609,7 +274624,7 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-18"
   },
   "Citi": {
@@ -274629,7 +274644,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 762,
+   "last": 754,
    "last_ok": "2026-12-18"
   },
   "Datadog": {
@@ -274774,7 +274789,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 450,
+   "last": 449,
    "last_ok": "2026-12-18"
   },
   "Morgan Stanley": {
@@ -274963,6 +274978,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-18T01:43:01Z",
+ "updated": "2026-12-18T07:03:15Z",
  "version": 1
 }
