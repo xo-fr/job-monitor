@@ -34215,6 +34215,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10593690/software-dev-engineer",
    "yoe": 2
   },
+  "amazon:1075d838d7f8": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Bengaluru, Karnataka, IND",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer, Prime Video Offers Expansion",
+   "url": "https://www.amazon.jobs/en/jobs/10628367/senior-software-development-engineer-prime-video-offers-expansion",
+   "yoe": 3
+  },
   "amazon:11b51c00fb38": {
    "company": "Amazon",
    "department": "Software Development",
@@ -34444,6 +34459,21 @@
    "tier": "mid",
    "title": "Software Dev Engineer 2",
    "url": "https://www.linkedin.com/jobs/view/4465827463"
+  },
+  "amazon:23a7668faf89": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Pune, Maharashtra, IND",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "SDE II, Gale, Alexa-Central Analytics and Research&Science, Alexa Central Analytics and R&S",
+   "url": "https://www.amazon.jobs/en/jobs/10629400/sde-ii-gale-alexa-central-analytics-and-research-science-alexa-central-analytics-and-r-s",
+   "yoe": 2
   },
   "amazon:24ccf3e62b1d": {
    "company": "Amazon",
@@ -117990,6 +118020,17 @@
    "tier": "senior",
    "title": "Senior Software Engineer, Workspace Search Quality",
    "url": "https://www.google.com/about/careers/applications/jobs/results/95905586297610950-senior-software-engineer-workspace-search-quality"
+  },
+  "google:4848d5f33601": {
+   "company": "Google",
+   "first_seen": "2026-12-18",
+   "location": "Bengaluru, Karnataka, India",
+   "role": "platform",
+   "source": "google careers",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, YouTube Commerce Platform",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/107048938808189638-senior-software-engineer-youtube-commerce-platform"
   },
   "google:4851d5b6dc08": {
    "company": "Google",
@@ -275356,7 +275397,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 100,
+   "last": 101,
    "last_ok": "2026-12-18"
   },
   "Groww": {
@@ -275491,7 +275532,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 338,
+   "last": 336,
    "last_ok": "2026-12-18"
   },
   "PayPal": {
@@ -275531,7 +275572,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 87,
+   "last": 84,
    "last_ok": "2026-12-18"
   },
   "Samsara": {
@@ -275566,7 +275607,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 742,
+   "last": 741,
    "last_ok": "2026-12-18"
   },
   "Target": {
@@ -275630,6 +275671,6 @@
    "last_ok": "2026-12-08"
   }
  },
- "updated": "2026-12-18T08:41:33Z",
+ "updated": "2026-12-18T14:16:53Z",
  "version": 1
 }
