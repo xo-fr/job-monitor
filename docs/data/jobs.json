@@ -277325,7 +277325,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 220,
+   "last": 216,
    "last_ok": "2026-12-19"
   },
   "Applied Materials": {
@@ -277405,7 +277405,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 746,
+   "last": 745,
    "last_ok": "2026-12-19"
   },
   "Datadog": {
@@ -277510,7 +277510,7 @@
   },
   "Intel": {
    "best": 202,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-19"
   },
   "Komodo Health": {
@@ -277640,7 +277640,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 81,
+   "last": 78,
    "last_ok": "2026-12-19"
   },
   "Samsara": {
@@ -277739,6 +277739,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-19T01:33:52Z",
+ "updated": "2026-12-19T06:50:37Z",
  "version": 1
 }
