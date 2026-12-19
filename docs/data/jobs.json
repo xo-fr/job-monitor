@@ -97048,6 +97048,18 @@
    "title": "Storage Software Engineer",
    "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Storage-Software-Engineer_R0076786-1"
   },
+  "ebay:6fcc9a2fe525": {
+   "company": "eBay",
+   "first_seen": "2026-12-19",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-12",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer – ES Tools",
+   "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Bengaluru-India/Software-Engineer---ES-Tools_R0077570"
+  },
   "ebay:772bc4302ae4": {
    "company": "eBay",
    "first_seen": "2026-10-02",
@@ -277099,8 +277111,8 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 230,
-   "last_ok": "2026-12-18"
+   "last": 220,
+   "last_ok": "2026-12-19"
   },
   "Applied Materials": {
    "best": 134,
@@ -277179,8 +277191,8 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 748,
-   "last_ok": "2026-12-18"
+   "last": 746,
+   "last_ok": "2026-12-19"
   },
   "Datadog": {
    "best": 445,
@@ -277204,8 +277216,8 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 115,
-   "last_ok": "2026-12-18"
+   "last": 114,
+   "last_ok": "2026-12-19"
   },
   "Experian": {
    "best": 100,
@@ -277240,7 +277252,7 @@
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-18"
+   "last_ok": "2026-12-19"
   },
   "Groww": {
    "best": 11,
@@ -277284,7 +277296,7 @@
   },
   "Intel": {
    "best": 202,
-   "last": 29,
+   "last": 0,
    "last_ok": "2026-12-18"
   },
   "Komodo Health": {
@@ -277324,8 +277336,8 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 456,
-   "last_ok": "2026-12-18"
+   "last": 455,
+   "last_ok": "2026-12-19"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -277375,7 +277387,7 @@
   "Okta": {
    "best": 400,
    "last": 331,
-   "last_ok": "2026-12-18"
+   "last_ok": "2026-12-19"
   },
   "PayPal": {
    "best": 170,
@@ -277415,7 +277427,7 @@
   "Salesforce": {
    "best": 113,
    "last": 81,
-   "last_ok": "2026-12-18"
+   "last_ok": "2026-12-19"
   },
   "Samsara": {
    "best": 340,
@@ -277449,8 +277461,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 745,
-   "last_ok": "2026-12-18"
+   "last": 742,
+   "last_ok": "2026-12-19"
   },
   "Target": {
    "best": 76,
@@ -277509,10 +277521,10 @@
   },
   "eBay": {
    "best": 108,
-   "last": 0,
-   "last_ok": "2026-12-08"
+   "last": 56,
+   "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-18T20:47:58Z",
+ "updated": "2026-12-19T00:50:41Z",
  "version": 1
 }
