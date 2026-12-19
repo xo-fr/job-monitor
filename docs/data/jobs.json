@@ -626,6 +626,19 @@
    "title": "Senior Software Engineer_Req 123",
    "url": "https://www.linkedin.com/jobs/view/4479293914"
   },
+  "3pillar:987ae0df7ea5": {
+   "company": "3Pillar",
+   "first_seen": "2026-12-19",
+   "location": "India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer_Req 201",
+   "url": "https://www.linkedin.com/jobs/view/4495802660"
+  },
   "3pillar:acb011fc3c6b": {
    "company": "3Pillar",
    "first_seen": "2026-10-07",
@@ -2388,6 +2401,19 @@
    "tier": "mid",
    "title": "Engineer II - Software Development (H)",
    "url": "https://www.linkedin.com/jobs/view/4480513050"
+  },
+  "accelya:b3d2c29753f6": {
+   "company": "Accelya",
+   "first_seen": "2026-12-19",
+   "location": "Mumbai, Maharashtra, India",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Engineer - Software Development",
+   "url": "https://www.linkedin.com/jobs/view/4470449288"
   },
   "accelya:bb0ca8ffca11": {
    "company": "Accelya",
@@ -28299,6 +28325,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-senior-java-developer-agiliad-pune-2-to-6-years-280926023134",
    "workplace": "Work From Office"
   },
+  "agiliad:824ec1d9a3cb": {
+   "company": "Agiliad",
+   "first_seen": "2026-12-19",
+   "location": "Pune, India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Cybersecurity Developer",
+   "url": "https://www.naukri.com/job-listings-cybersecurity-developer-agiliad-pune-4-to-9-years-201226000077",
+   "workplace": "Work From Office"
+  },
   "agiliad:a27224924271": {
    "company": "Agiliad",
    "first_seen": "2026-11-30",
@@ -34637,6 +34677,19 @@
    "tier": "mid",
    "title": "Software Dev Engineer 2",
    "url": "https://www.linkedin.com/jobs/view/4465827463"
+  },
+  "amazon:23304181a024": {
+   "company": "Amazon",
+   "first_seen": "2026-12-19",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer, Alexa Endpoint Experiences",
+   "url": "https://www.linkedin.com/jobs/view/4504141635"
   },
   "amazon:23a7668faf89": {
    "company": "Amazon",
@@ -43763,6 +43816,19 @@
    "title": "Java Developer",
    "url": "https://www.astrolitetech.com/java-developer.html",
    "workplace": "Work From Office"
+  },
+  "asurion-india-gcc:80a77c7610ef": {
+   "company": "Asurion India GCC",
+   "first_seen": "2026-12-19",
+   "location": "Pune City, Maharashtra, India",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr Software Engineer - Product Engineering [T500-31398]",
+   "url": "https://www.linkedin.com/jobs/view/4500265002"
   },
   "asv-consulting-services-pvt-ltd:79c62718d9a5": {
    "comp": "₹5.58L - ₹19.4L / yr",
@@ -97291,6 +97357,19 @@
    "tier": "senior",
    "title": "Senior Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4480061768"
+  },
+  "earnin:f7a01a7e44e4": {
+   "company": "EarnIn",
+   "first_seen": "2026-12-19",
+   "location": "Greater Bengaluru Area",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504168107"
   },
   "earthen-connect-india-pvt-ltd:73187368828b": {
    "comp": "₹3.6L - ₹7L / yr",
@@ -154061,6 +154140,19 @@
    "title": "Lead Software Engineer - Java Fullstack",
    "url": "https://www.linkedin.com/jobs/view/4489985059"
   },
+  "jpmorganchase:783c92bfaaa0": {
+   "company": "JPMorganChase",
+   "first_seen": "2026-12-19",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-19",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Engineer III - Java Backend, Kafka, Cassandra, Cloud",
+   "url": "https://www.linkedin.com/jobs/view/4504373062"
+  },
   "jpmorganchase:7f30357707e9": {
    "company": "JPMorganChase",
    "first_seen": "2026-10-08",
@@ -182753,6 +182845,19 @@
    "title": "Developers Java Spring Boot Python Django/FastAPI Node.js React MicroS",
    "url": "https://www.naukri.com/job-listings-developers-java-spring-boot-python-django-fastapi-node-js-react-micros-newaetate-918332020947-hyderabad-5-to-10-years-261026008468",
    "workplace": "Remote"
+  },
+  "newcold:a1d47c2f8df3": {
+   "company": "NewCold",
+   "first_seen": "2026-12-19",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-18",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502055719"
   },
   "newfold-digital:736d8182aed6": {
    "company": "Newfold Digital",
@@ -215480,6 +215585,19 @@
    "title": "Senior Software Engineer - Travel Integrations",
    "url": "https://www.linkedin.com/jobs/view/4466413142"
   },
+  "rippling:6056d70ba467": {
+   "company": "Rippling",
+   "first_seen": "2026-12-19",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-17",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Backend Leaning FullStack",
+   "url": "https://www.linkedin.com/jobs/view/4503799384"
+  },
   "rippling:6e2a9f918072": {
    "company": "Rippling",
    "first_seen": "2026-10-19",
@@ -235399,6 +235517,19 @@
    "title": "Java Developers",
    "url": "https://www.linkedin.com/jobs/view/4487481435"
   },
+  "swiggy:4fc2b0d6cddb": {
+   "company": "Swiggy",
+   "first_seen": "2026-12-19",
+   "location": "Greater Bengaluru Area",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502515777"
+  },
   "swiggy:e247a2cc8908": {
    "company": "Swiggy",
    "first_seen": "2026-10-14",
@@ -251210,6 +251341,19 @@
    "tier": "mid",
    "title": "Engineer (Software Solutions)",
    "url": "https://www.linkedin.com/jobs/view/4473032269"
+  },
+  "thales:7707582aa668": {
+   "company": "Thales",
+   "first_seen": "2026-12-19",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Engineer - Software",
+   "url": "https://www.linkedin.com/jobs/view/4504188439"
   },
   "thales:812c512f1022": {
    "company": "Thales",
@@ -279085,7 +279229,7 @@
   },
   "BlackRock": {
    "best": 166,
-   "last": 64,
+   "last": 0,
    "last_ok": "2026-12-19"
   },
   "Boeing": {
@@ -279095,7 +279239,7 @@
   },
   "Broadridge": {
    "best": 42,
-   "last": 14,
+   "last": 0,
    "last_ok": "2026-12-19"
   },
   "CRED": {
@@ -279195,7 +279339,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 101,
+   "last": 100,
    "last_ok": "2026-12-19"
   },
   "Groww": {
@@ -279235,7 +279379,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 174,
+   "last": 147,
    "last_ok": "2026-12-19"
   },
   "Intel": {
@@ -279250,7 +279394,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 221,
+   "last": 161,
    "last_ok": "2026-12-19"
   },
   "Lowe's": {
@@ -279295,7 +279439,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 299,
+   "last": 313,
    "last_ok": "2026-12-19"
   },
   "Netskope": {
@@ -279375,7 +279519,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 314,
+   "last": 313,
    "last_ok": "2026-12-19"
   },
   "Sarvam AI": {
@@ -279410,12 +279554,12 @@
   },
   "Target": {
    "best": 76,
-   "last": 5,
+   "last": 0,
    "last_ok": "2026-12-19"
   },
   "Thomson Reuters": {
    "best": 8,
-   "last": 1,
+   "last": 0,
    "last_ok": "2026-12-19"
   },
   "Toast": {
@@ -279469,6 +279613,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-19T22:28:49Z",
+ "updated": "2026-12-19T23:21:29Z",
  "version": 1
 }
