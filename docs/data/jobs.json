@@ -68866,6 +68866,18 @@
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027586-1"
   },
+  "cisco:0837c1ec2b94": {
+   "company": "Cisco",
+   "first_seen": "2026-12-20",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031093-1"
+  },
   "cisco:0872f81d9c69": {
    "company": "Cisco",
    "first_seen": "2026-10-27",
@@ -69099,6 +69111,18 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2026817-1"
+  },
+  "cisco:1bb65a264fde": {
+   "company": "Cisco",
+   "first_seen": "2026-12-20",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2030976"
   },
   "cisco:1c26fbf93b3b": {
    "company": "Cisco",
@@ -70282,6 +70306,18 @@
    "tier": "senior",
    "title": "Senior Software Engineer – Java Full Stack, ReactJS & Networking from 8+ Years (Open)",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Senior-Software-Engineer---Java-Full-Stack--ReactJS---Networking-from-8--Years--Open-_2029295"
+  },
+  "cisco:86bc60c32c6b": {
+   "company": "Cisco",
+   "first_seen": "2026-12-20",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-16",
+   "role": "java",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer | Python, Go and Java | cloud platforms  :: (7-10 Years)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Python--Go-and-Java---cloud-platforms------7-10-Years-_2029845-1"
   },
   "cisco:880479c9045d": {
    "company": "Cisco",
@@ -280005,8 +280041,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-18"
+   "last": 218,
+   "last_ok": "2026-12-20"
   },
   "Citi": {
    "best": 292,
@@ -280130,8 +280166,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-19"
+   "last": 100,
+   "last_ok": "2026-12-20"
   },
   "Komodo Health": {
    "best": 30,
@@ -280295,7 +280331,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 739,
+   "last": 740,
    "last_ok": "2026-12-20"
   },
   "Target": {
@@ -280359,6 +280395,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-20T18:47:24Z",
+ "updated": "2026-12-20T20:39:34Z",
  "version": 1
 }
