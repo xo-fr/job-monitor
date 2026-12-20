@@ -2703,6 +2703,19 @@
    "title": "Web Developer",
    "url": "https://www.linkedin.com/jobs/view/4479805174"
   },
+  "accenture-in-india:af186c00a3df": {
+   "company": "Accenture in India",
+   "first_seen": "2026-12-20",
+   "location": "Jaipur, Rajasthan, India",
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Custom Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4448382913"
+  },
   "accenture-in-india:af826f705198": {
    "company": "Accenture in India",
    "first_seen": "2026-12-17",
@@ -36646,6 +36659,19 @@
    "url": "https://www.amazon.jobs/en/jobs/10591184/sde2-amazon-business-external-integrations",
    "yoe": 2
   },
+  "amazon:b26273968a03": {
+   "company": "Amazon",
+   "first_seen": "2026-12-20",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Dev Engineer II, Amazon Freight",
+   "url": "https://www.linkedin.com/jobs/view/4504141642"
+  },
   "amazon:b355cffa1fc1": {
    "company": "Amazon",
    "department": "Software Development",
@@ -43802,6 +43828,19 @@
    "tier": "mid",
    "title": "Software Developer II",
    "url": "https://www.linkedin.com/jobs/view/4479426855"
+  },
+  "astreya:edc9d76416f7": {
+   "company": "Astreya",
+   "first_seen": "2026-12-20",
+   "location": "India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Engineer III",
+   "url": "https://www.linkedin.com/jobs/view/4477099858"
   },
   "astrolite-tech-solutions:10ef6387771e": {
    "company": "Astrolite Tech Solutions",
@@ -88058,6 +88097,20 @@
    "title": "Technology Lead – Java & React/Angular",
    "url": "https://www.linkedin.com/jobs/view/4473859468"
   },
+  "cseidc-technologies:45d858924e7a": {
+   "company": "Cseidc Technologies",
+   "first_seen": "2026-12-20",
+   "location": "Kochi(Infopark phase 2), India",
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "PLSQL Developer",
+   "url": "https://www.naukri.com/job-listings-plsql-developer-cseidc-technologies-pvt-ltd-kochi-6-to-10-years-201226006562",
+   "workplace": "Work From Office"
+  },
   "csg:8911b5f15875": {
    "company": "CSG",
    "employment_type": "Full-time",
@@ -101563,6 +101616,19 @@
    "title": "Software Engineer (Core Java, spring boot, restAPI, microservices development, design patterns)",
    "url": "https://www.linkedin.com/jobs/view/4490695434"
   },
+  "engradar:c85badeba13c": {
+   "company": "EngRadar",
+   "first_seen": "2026-12-20",
+   "location": "Bangalore Rural, Karnataka, India",
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504522520"
+  },
   "engradar:cb0f8025fb6f": {
    "company": "EngRadar",
    "first_seen": "2026-11-08",
@@ -106727,6 +106793,19 @@
    "title": "Java Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-evoke-technologies-hyderabad-4-to-5-years-171226018809",
    "workplace": "Work From Office"
+  },
+  "evolute-group:588921f0e838": {
+   "company": "Evolute Group",
+   "first_seen": "2026-12-20",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Engineer Software Development",
+   "url": "https://www.linkedin.com/jobs/view/4504369102"
   },
   "evoluteiq:7cecf2daeb26": {
    "company": "EvoluteIQ",
@@ -128577,6 +128656,7 @@
    "workplace": "Work From Office"
   },
   "hexaware-technologies:a178dd77ba09": {
+   "comp": "₹10L - ₹20L / yr",
    "company": "Hexaware Technologies",
    "first_seen": "2026-10-19",
    "location": "Pune, Chennai, Mumbai (All Areas), India",
@@ -131959,6 +132039,32 @@
    "title": "Java Spring Boot AWS Developer",
    "url": "https://www.linkedin.com/jobs/view/4495280136"
   },
+  "https-drone-port-in:220333b86bc0": {
+   "company": "https://drone-port.in/",
+   "first_seen": "2026-12-20",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2026-12-20",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Backend Engineer — Booking, Dispatch & Franchise Registry",
+   "url": "https://www.linkedin.com/jobs/view/4503384726"
+  },
+  "https-drone-port-in:55a729d42048": {
+   "company": "https://drone-port.in/",
+   "first_seen": "2026-12-20",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2026-12-20",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Backend Engineer — Settlement & Payments",
+   "url": "https://www.linkedin.com/jobs/view/4503386680"
+  },
   "hucon-solutions:2f238ec4746c": {
    "company": "Hucon Solutions",
    "first_seen": "2026-12-02",
@@ -134096,6 +134202,19 @@
    "title": "Advisory Software Developer",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136692&source=JB_Naukri",
    "workplace": "Work From Office"
+  },
+  "ibm:e1ff4457d118": {
+   "company": "IBM",
+   "first_seen": "2026-12-20",
+   "location": "Mumbai Metropolitan Region",
+   "posted_at": "2026-12-19",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Application Developer-Experience Fullstack",
+   "url": "https://www.linkedin.com/jobs/view/4493865601"
   },
   "ibm:e8ae7e046bb5": {
    "company": "IBM",
@@ -136439,6 +136558,19 @@
    "tier": "mid",
    "title": "Back End Developer",
    "url": "https://www.linkedin.com/jobs/view/4477253256"
+  },
+  "india-s-future-investors-money-entertainment-reality-show:2806c956eb44": {
+   "company": "India's Future Investors - Money Entertainment Reality Show",
+   "first_seen": "2026-12-20",
+   "location": "India",
+   "posted_at": "2026-12-20",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4503600421"
   },
   "india-s-future-investors-money-entertainment-reality-show:91cafa8a2a3c": {
    "company": "India's Future Investors - Money Entertainment Reality Show",
@@ -171652,6 +171784,20 @@
    "url": "https://www.naukri.com/job-listings-plc-programmer-mel-systems-and-services-chennai-3-to-5-years-200726027540",
    "workplace": "Work From Office"
   },
+  "mel-systems-and-services:9fefe5712eae": {
+   "company": "MEL Systems And Services",
+   "first_seen": "2026-12-20",
+   "location": "Hosur, Chennai, Coimbatore, India",
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Robot Programmer",
+   "url": "https://www.naukri.com/job-listings-robot-programmer-mel-systems-and-services-hosur-chennai-coimbatore-3-to-8-years-201226006656",
+   "workplace": "Work From Office"
+  },
   "meltwater:84429694e2ed": {
    "company": "Meltwater",
    "first_seen": "2026-10-14",
@@ -189405,6 +189551,19 @@
    "title": "Senior Software Developer",
    "url": "https://www.naukri.com/job-listings-senior-software-developer-nutmeg-technologies-gurugram-5-to-10-years-081026024039",
    "workplace": "Work From Office"
+  },
+  "nutrola:7a4da82b2205": {
+   "company": "Nutrola",
+   "first_seen": "2026-12-20",
+   "location": "India",
+   "posted_at": "2026-12-20",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full stack 61",
+   "url": "https://www.linkedin.com/jobs/view/4502827773"
   },
   "nuvama-group:5e6f5b62526d": {
    "company": "Nuvama Group",
@@ -213471,6 +213630,19 @@
    "title": "Full Stack Engineer",
    "url": "https://www.linkedin.com/jobs/view/4480788081"
   },
+  "recro:6cad7fdff913": {
+   "company": "Recro",
+   "first_seen": "2026-12-20",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer (ROR)",
+   "url": "https://www.linkedin.com/jobs/view/4503362771"
+  },
   "recro:89de447e2a7e": {
    "company": "Recro",
    "first_seen": "2026-11-23",
@@ -218606,6 +218778,19 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4480976063"
   },
+  "sage:2d99ff2f6071": {
+   "company": "Sage",
+   "first_seen": "2026-12-20",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4483440666"
+  },
   "sage:3eccd0f5fa14": {
    "company": "Sage",
    "first_seen": "2026-10-19",
@@ -222733,6 +222918,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4487938591"
+  },
+  "semtech:4b640c1d7580": {
+   "company": "Semtech",
+   "first_seen": "2026-12-20",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Engineer II, Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504388118"
   },
   "sense:15e648f55128": {
    "company": "Sense",
@@ -232082,6 +232280,20 @@
    "tier": "senior",
    "title": "Senior Full-stack Engineer - Remote",
    "url": "https://www.linkedin.com/jobs/view/4492137267",
+   "workplace": "Remote"
+  },
+  "sprinto:6c2092834e1f": {
+   "company": "Sprinto",
+   "first_seen": "2026-12-20",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-20",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full-Stack Engineer - Remote",
+   "url": "https://www.linkedin.com/jobs/view/4503611032",
    "workplace": "Remote"
   },
   "sproutsai:aa01e1926498": {
@@ -246640,6 +246852,19 @@
    "tier": "mid",
    "title": "Software Engineer – Java Full Slack Developer",
    "url": "https://technocentra.com/jobs/software-engineer-java-full-slack-developer/"
+  },
+  "technogen-india-pvt-ltd:4e4eb2e4db9e": {
+   "company": "Technogen India Pvt. Ltd.",
+   "first_seen": "2026-12-20",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-19",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "API Developer - Java/Python",
+   "url": "https://www.linkedin.com/jobs/view/4504303177"
   },
   "technogen-india-pvt-ltd:ba70560dd488": {
    "comp": "₹50,000 - ₹3L / yr",
@@ -279900,7 +280125,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 76,
+   "last": 37,
    "last_ok": "2026-12-20"
   },
   "Intel": {
@@ -279915,7 +280140,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 212,
+   "last": 173,
    "last_ok": "2026-12-20"
   },
   "Lowe's": {
@@ -279960,7 +280185,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 218,
+   "last": 192,
    "last_ok": "2026-12-20"
   },
   "Netskope": {
@@ -279995,7 +280220,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 331,
+   "last": 330,
    "last_ok": "2026-12-20"
   },
   "PayPal": {
@@ -280025,7 +280250,7 @@
   },
   "Rubrik": {
    "best": 241,
-   "last": 240,
+   "last": 241,
    "last_ok": "2026-12-20"
   },
   "Sabre": {
@@ -280035,12 +280260,12 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 77,
+   "last": 75,
    "last_ok": "2026-12-20"
   },
   "Samsara": {
    "best": 340,
-   "last": 312,
+   "last": 308,
    "last_ok": "2026-12-20"
   },
   "Sarvam AI": {
@@ -280070,7 +280295,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 741,
+   "last": 739,
    "last_ok": "2026-12-20"
   },
   "Target": {
@@ -280134,6 +280359,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-20T16:17:49Z",
+ "updated": "2026-12-20T18:47:24Z",
  "version": 1
 }
