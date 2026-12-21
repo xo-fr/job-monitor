@@ -65229,6 +65229,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-cerebra-bengaluru-4-to-6-years-051026002635",
    "workplace": "Work From Office"
   },
+  "cerebra:7114a2b5d7bd": {
+   "company": "Cerebra",
+   "first_seen": "2026-12-21",
+   "location": "Gandhinagar, India",
+   "posted_at": "2026-12-21",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "MSSQL Developer - Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-mssql-developer-full-stack-developer-cerebra-gandhinagar-6-to-8-years-211226003557",
+   "workplace": "Work From Office"
+  },
   "cerebra:8eeeb1f895a3": {
    "company": "Cerebra",
    "first_seen": "2026-10-05",
@@ -86583,6 +86597,19 @@
    "title": "Sr Software Engineer - Technology Platform - 11958",
    "url": "https://careers.coupa.com/en/jobs/e4cbc446-0031-42f4-9edc-c6018d1f8485/sr-software-engineer-technology-platform-11958/"
   },
+  "coupa:b6d5f79947e7": {
+   "company": "Coupa",
+   "first_seen": "2026-12-21",
+   "location": "Pune Division, Maharashtra, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Sr. Lead Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502848287"
+  },
   "coupa:f0b9a380c864": {
    "company": "Coupa",
    "first_seen": "2026-10-05",
@@ -106616,6 +106643,20 @@
    "tier": "mid",
    "title": "Calypso Developer",
    "url": "https://www.naukri.com/job-listings-calypso-developer-everforth-quinnox-bengaluru-mumbai-all-areas-7-to-10-years-021226046014",
+   "workplace": "Hybrid"
+  },
+  "everforth-quinnox:cdef321f37ae": {
+   "company": "Everforth Quinnox",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, Mumbai (All Areas), India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "GIS Developer",
+   "url": "https://www.naukri.com/job-listings-gis-developer-everforth-quinnox-bengaluru-mumbai-all-areas-4-to-7-years-211226004906",
    "workplace": "Hybrid"
   },
   "everforth-quinnox:f68514a378f0": {
@@ -157580,6 +157621,21 @@
    "url": "https://www.naukri.com/job-listings-feba-developer-kaushal-hr-solutions-noida-mumbai-3-to-5-years-021026014056",
    "workplace": "Work From Office"
   },
+  "kaushal-hr-solutions-noida:2e1345f560e3": {
+   "comp": "₹6.5L - ₹16.5L / yr",
+   "company": "Kaushal Hr Solutions Noida",
+   "first_seen": "2026-12-21",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Engineer",
+   "url": "https://www.naukri.com/job-listings-fullstack-engineer-kaushal-hr-solutions-noida-hyderabad-pune-bengaluru-7-to-12-years-211226004886",
+   "workplace": "Hybrid"
+  },
   "kaygen-consulting:1f89e1e98f6c": {
    "comp": "₹15L - ₹25L / yr",
    "company": "Kaygen Consulting",
@@ -180097,6 +180153,21 @@
    "url": "https://www.naukri.com/job-listings-software-developer-naukri-assist-noida-new-delhi-gurugram-5-to-9-years-031226028366",
    "workplace": "Work From Office"
   },
+  "naukri-assist:b791d31853b3": {
+   "comp": "₹5L - ₹11L / yr",
+   "company": "Naukri Assist",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.naukri.com/job-listings-software-developer-naukri-assist-bengaluru-2-to-5-years-211226002886",
+   "workplace": "Hybrid"
+  },
   "naukri-assist:c7c766b0d91b": {
    "company": "Naukri Assist",
    "first_seen": "2026-10-13",
@@ -194111,6 +194182,20 @@
    "url": "https://www.naukri.com/job-listings-mgr-software-engineer-optum-gurugram-14-to-20-years-111126012133",
    "workplace": "Hybrid"
   },
+  "optum:00fc98de7fb5": {
+   "company": "Optum",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-21",
+   "location": "UP, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Advisory Services Consultant - Java FSD, Azure or GCP, AIDLC",
+   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2396670&lang=en"
+  },
   "optum:020d147c923a": {
    "company": "Optum",
    "employment_type": "Full-time",
@@ -194852,6 +194937,20 @@
    "title": "Software Engineer Lead - Java, Spring, Mircoservices",
    "url": "https://www.naukri.com/job-listings-software-engineer-lead-java-spring-mircoservices-optum-global-solutions-india-private-limited-hyderabad-5-to-7-years-011026927444",
    "workplace": "Work From Office"
+  },
+  "optum:cf27bf581afe": {
+   "company": "Optum",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-21",
+   "location": "TS, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Engineer - Java and React",
+   "url": "https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2405207&lang=en"
   },
   "optum:d2f1c9df5a29": {
    "company": "Optum",
@@ -197666,6 +197765,21 @@
    "tier": "mid",
    "title": "Fullstack Software Engineer",
    "url": "https://www.naukri.com/job-listings-fullstack-software-engineer-patch-infotech-pune-bengaluru-delhi-ncr-7-to-12-years-121026001950",
+   "workplace": "Work From Office"
+  },
+  "path-infotech:3591b2a2d1f6": {
+   "comp": "₹5L - ₹5.5L / yr",
+   "company": "Path Infotech",
+   "first_seen": "2026-12-21",
+   "location": "Noida, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-path-infotech-noida-2-to-3-years-211226003936",
    "workplace": "Work From Office"
   },
   "path-saathi:5ea1f1cd7a15": {
@@ -202309,6 +202423,20 @@
    "title": "Backend Engineer SDE III",
    "url": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/jobDetails/a651fc4e82d84e",
    "workplace": "Work From Office"
+  },
+  "pi-square-technologies:9380aaedf8cd": {
+   "company": "Pi Square Technologies",
+   "first_seen": "2026-12-21",
+   "location": "Pune, Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-pi-square-technologies-pune-bengaluru-6-to-11-years-211226002940",
+   "workplace": "Hybrid"
   },
   "pi-square-technologies:ba08a64dcd9b": {
    "company": "Pi Square Technologies",
@@ -225292,6 +225420,20 @@
    "title": "Java + Spring Boot Developer",
    "url": "https://shifastar.com/jobs/java-spring-boot-developer/"
   },
+  "shimento-india:35e478436c58": {
+   "company": "Shimento India",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-shimento-india-bengaluru-6-to-11-years-211226005119",
+   "workplace": "Hybrid"
+  },
   "shimento-india:8bf43a4db2cc": {
    "company": "Shimento India",
    "first_seen": "2026-12-18",
@@ -227084,6 +227226,21 @@
    "tier": "senior",
    "title": "Senior Software Developer",
    "url": "https://www.naukri.com/job-listings-senior-software-developer-simplify-alpha-hyderabad-6-to-10-years-191126035336",
+   "workplace": "Work From Office"
+  },
+  "simpliigence:52cf92dfa645": {
+   "comp": "₹50,000 - ₹2.25L / yr",
+   "company": "Simpliigence",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer",
+   "url": "https://www.naukri.com/job-listings-senior-java-developer-simpliigence-bengaluru-6-to-8-years-211226005309",
    "workplace": "Work From Office"
   },
   "simpliigence:d86f1846f8b9": {
@@ -232024,6 +232181,21 @@
    "tier": "mid",
    "title": "Backend Developer",
    "url": "https://in.indeed.com/viewjob?jk=c0014d40a40611c4"
+  },
+  "spectrum-talent-management:9de9f15ea3dd": {
+   "comp": "₹7L - ₹17L / yr",
+   "company": "Spectrum Talent Management",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://www.naukri.com/job-listings-java-developer-spectrum-talent-management-bengaluru-7-to-11-years-211226005151",
+   "workplace": "Work From Office"
   },
   "spectrum-talent-management:cc41e3b55198": {
    "comp": "₹7L / yr",
@@ -250041,6 +250213,20 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-react-node-tekskills-india-private-limited-kolkata-4-to-9-years-131026933618",
    "workplace": "Work From Office"
   },
+  "tekskills:da2104228e53": {
+   "company": "Tekskills",
+   "first_seen": "2026-12-21",
+   "location": "Bangalore Rural, Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-tekskills-bangalore-rural-bengaluru-3-to-6-years-211226002909",
+   "workplace": "Work From Office"
+  },
   "tekskills:daa46c7bf550": {
    "comp": "₹2L - ₹4.5L / yr",
    "company": "Tekskills",
@@ -254176,6 +254362,34 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4489557328"
+  },
+  "thoucentric:1e1b46e407d3": {
+   "company": "Thoucentric",
+   "first_seen": "2026-12-21",
+   "location": "Pune, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Back End Developer",
+   "url": "https://www.naukri.com/job-listings-java-back-end-developer-thoucentric-pune-chennai-bengaluru-6-to-9-years-211226002214",
+   "workplace": "Hybrid"
+  },
+  "thoucentric:8f64c07d4461": {
+   "company": "Thoucentric",
+   "first_seen": "2026-12-21",
+   "location": "Pune, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-thoucentric-pune-chennai-bengaluru-6-to-10-years-211226002249",
+   "workplace": "Hybrid"
   },
   "thoughtbot:321eaa72cd71": {
    "company": "ThoughtBot",
@@ -260546,6 +260760,20 @@
    "title": "Senior Applications Developer - Java, SQL, Springboot",
    "url": "https://www.jobs-ups.com/imea/en/job/UPBUPSGLOBALR26035060EXTERNALENIMEA/Senior-Applications-Developer-Java-SQL-Springboot?utm_source=indeed&utm_medium=phenom-feeds"
   },
+  "upsource-by-solutions-saudi-arabia:95aff91efd52": {
+   "company": "Upsource By Solutions Saudi Arabia",
+   "first_seen": "2026-12-21",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "ACS-MDM Developer",
+   "url": "https://www.naukri.com/job-listings-acs-mdm-developer-upsource-by-solutions-saudi-arabia-hyderabad-2-to-15-years-211226005531",
+   "workplace": "Work From Office"
+  },
   "upstox:2e7f5654480f": {
    "company": "Upstox",
    "first_seen": "2026-10-03",
@@ -262671,6 +262899,21 @@
    "url": "https://www.naukri.com/job-listings-3dexperience-3dx-customization-engineer-software-engineer-v2soft-chennai-6-to-8-years-280926008230",
    "workplace": "Hybrid"
   },
+  "v2soft:28f3a24f75fb": {
+   "comp": "₹1L - ₹6L / yr",
+   "company": "V2soft",
+   "first_seen": "2026-12-21",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-v2soft-chennai-5-to-10-years-211226004761",
+   "workplace": "Hybrid"
+  },
   "v2soft:dfccf5632edf": {
    "comp": "₹15L - ₹27.5L / yr",
    "company": "V2soft",
@@ -264323,6 +264566,20 @@
    "title": "Full Stack Developer & Team Lead",
    "url": "https://www.naukri.com/job-listings-full-stack-developer-team-lead-jora-ai-nagpur-1-to-3-years-091226053706",
    "workplace": "Work From Office"
+  },
+  "velankani-communications-technologies-vcti:1eefb7389055": {
+   "company": "Velankani Communications Technologies (VCTI)",
+   "first_seen": "2026-12-21",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Optical Network Software Developer",
+   "url": "https://www.naukri.com/job-listings-optical-network-software-developer-velankani-communications-technologies-vcti-bengaluru-5-to-10-years-211226003538",
+   "workplace": "Hybrid"
   },
   "velankani-communications-technologies-vcti:4bf1fbce74a5": {
    "comp": "₹12L - ₹22L / yr",
@@ -278194,6 +278451,19 @@
    "title": "Senior Full-Stack Developer – Managed Wi-Fi Platform",
    "url": "https://www.linkedin.com/jobs/view/4483682354"
   },
+  "zensar-technologies:3c26705ad822": {
+   "company": "Zensar Technologies",
+   "first_seen": "2026-12-21",
+   "location": "TS, India",
+   "posted_at": "2026-12-21",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Fullstack",
+   "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/155304"
+  },
   "zensar-technologies:3e28fe878060": {
    "company": "Zensar Technologies",
    "first_seen": "2026-10-08",
@@ -280143,17 +280413,17 @@
   },
   "Agoda": {
    "best": 360,
-   "last": 300,
-   "last_ok": "2026-12-20"
+   "last": 297,
+   "last_ok": "2026-12-21"
   },
   "Airbnb": {
    "best": 217,
    "last": 190,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Amazon": {
    "best": 249,
-   "last": 216,
+   "last": 217,
    "last_ok": "2026-12-21"
   },
   "Applied Materials": {
@@ -280169,7 +280439,7 @@
   "Atlan": {
    "best": 10,
    "last": 9,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Autodesk": {
    "best": 37,
@@ -280197,14 +280467,14 @@
    "last_ok": "2026-12-19"
   },
   "CRED": {
-   "best": 15,
-   "last": 14,
-   "last_ok": "2026-12-20"
+   "best": 16,
+   "last": 16,
+   "last_ok": "2026-12-21"
   },
   "Capital One": {
    "best": 264,
    "last": 229,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Ciena": {
    "best": 16,
@@ -280224,22 +280494,22 @@
   "Cloudflare": {
    "best": 563,
    "last": 560,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Coinbase": {
    "best": 286,
    "last": 221,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Databricks": {
    "best": 929,
-   "last": 744,
+   "last": 745,
    "last_ok": "2026-12-21"
   },
   "Datadog": {
    "best": 445,
    "last": 392,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -280249,22 +280519,22 @@
   "Druva": {
    "best": 38,
    "last": 18,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Elastic": {
    "best": 430,
    "last": 323,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Expedia": {
    "best": 137,
-   "last": 111,
+   "last": 108,
    "last_ok": "2026-12-21"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Fidelity": {
    "best": 18,
@@ -280273,23 +280543,23 @@
   },
   "Fivetran": {
    "best": 210,
-   "last": 168,
-   "last_ok": "2026-12-20"
+   "last": 167,
+   "last_ok": "2026-12-21"
   },
   "Flexport": {
    "best": 230,
-   "last": 226,
-   "last_ok": "2026-12-20"
+   "last": 223,
+   "last_ok": "2026-12-21"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "GitLab": {
    "best": 259,
    "last": 228,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Google": {
    "best": 105,
@@ -280299,42 +280569,42 @@
   "Groww": {
    "best": 11,
    "last": 10,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "HP": {
    "best": 99,
-   "last": 0,
-   "last_ok": "2026-12-12"
+   "last": 27,
+   "last_ok": "2026-12-21"
   },
   "HackerRank": {
    "best": 33,
    "last": 29,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Harvey": {
    "best": 397,
-   "last": 317,
-   "last_ok": "2026-12-20"
+   "last": 320,
+   "last_ok": "2026-12-21"
   },
   "Hevo Data": {
    "best": 55,
    "last": 39,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "HighRadius": {
    "best": 80,
    "last": 62,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "InMobi": {
    "best": 82,
-   "last": 56,
-   "last_ok": "2026-12-20"
+   "last": 55,
+   "last_ok": "2026-12-21"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 28,
-   "last_ok": "2026-12-20"
+   "last": 27,
+   "last_ok": "2026-12-21"
   },
   "Intel": {
    "best": 202,
@@ -280344,12 +280614,12 @@
   "Komodo Health": {
    "best": 30,
    "last": 18,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 225,
-   "last_ok": "2026-12-20"
+   "last": 122,
+   "last_ok": "2026-12-21"
   },
   "Lowe's": {
    "best": 166,
@@ -280363,22 +280633,22 @@
   },
   "Meesho": {
    "best": 65,
-   "last": 64,
-   "last_ok": "2026-12-20"
+   "last": 63,
+   "last_ok": "2026-12-21"
   },
   "Mindtickle": {
    "best": 22,
    "last": 18,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Mixpanel": {
    "best": 66,
    "last": 37,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "MongoDB": {
    "best": 456,
-   "last": 455,
+   "last": 453,
    "last_ok": "2026-12-21"
   },
   "Morgan Stanley": {
@@ -280393,23 +280663,23 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 193,
-   "last_ok": "2026-12-20"
+   "last": 201,
+   "last_ok": "2026-12-21"
   },
   "Netskope": {
    "best": 154,
    "last": 132,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "New Relic": {
    "best": 59,
-   "last": 40,
-   "last_ok": "2026-12-20"
+   "last": 39,
+   "last_ok": "2026-12-21"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Nike": {
    "best": 180,
@@ -280419,16 +280689,16 @@
   "Notion": {
    "best": 179,
    "last": 172,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Nvidia": {
    "best": 169,
-   "last": 17,
+   "last": 0,
    "last_ok": "2026-12-21"
   },
   "Okta": {
    "best": 400,
-   "last": 330,
+   "last": 331,
    "last_ok": "2026-12-21"
   },
   "PayPal": {
@@ -280438,13 +280708,13 @@
   },
   "Paytm": {
    "best": 206,
-   "last": 188,
-   "last_ok": "2026-12-20"
+   "last": 189,
+   "last_ok": "2026-12-21"
   },
   "PubMatic": {
    "best": 86,
-   "last": 78,
-   "last_ok": "2026-12-20"
+   "last": 79,
+   "last_ok": "2026-12-21"
   },
   "Red Hat": {
    "best": 9,
@@ -280454,12 +280724,12 @@
   "Roblox": {
    "best": 277,
    "last": 257,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Rubrik": {
    "best": 241,
-   "last": 241,
-   "last_ok": "2026-12-20"
+   "last": 240,
+   "last_ok": "2026-12-21"
   },
   "Sabre": {
    "best": 45,
@@ -280468,33 +280738,33 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 75,
+   "last": 73,
    "last_ok": "2026-12-21"
   },
   "Samsara": {
    "best": 340,
-   "last": 309,
-   "last_ok": "2026-12-20"
+   "last": 308,
+   "last_ok": "2026-12-21"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 45,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "ServiceNow": {
    "best": 100,
    "last": 1,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Sigmoid": {
    "best": 48,
    "last": 47,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Snowflake": {
    "best": 418,
-   "last": 404,
-   "last_ok": "2026-12-20"
+   "last": 405,
+   "last_ok": "2026-12-21"
   },
   "State Street": {
    "best": 161,
@@ -280503,12 +280773,12 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 740,
+   "last": 738,
    "last_ok": "2026-12-21"
   },
   "Target": {
    "best": 76,
-   "last": 30,
+   "last": 0,
    "last_ok": "2026-12-20"
   },
   "Thomson Reuters": {
@@ -280519,22 +280789,22 @@
   "Toast": {
    "best": 358,
    "last": 306,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Twilio": {
    "best": 148,
    "last": 103,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Verizon": {
    "best": 150,
    "last": 127,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Waymo": {
    "best": 382,
-   "last": 312,
-   "last_ok": "2026-12-20"
+   "last": 311,
+   "last_ok": "2026-12-21"
   },
   "Wells Fargo": {
    "best": 123,
@@ -280549,17 +280819,17 @@
   "Yugabyte": {
    "best": 21,
    "last": 21,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Zeta": {
    "best": 38,
    "last": 32,
-   "last_ok": "2026-12-20"
+   "last_ok": "2026-12-21"
   },
   "Zscaler": {
    "best": 397,
-   "last": 343,
-   "last_ok": "2026-12-20"
+   "last": 341,
+   "last_ok": "2026-12-21"
   },
   "eBay": {
    "best": 108,
@@ -280567,6 +280837,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-21T00:38:12Z",
+ "updated": "2026-12-21T06:05:10Z",
  "version": 1
 }
