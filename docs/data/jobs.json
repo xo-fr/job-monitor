@@ -36498,6 +36498,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10603674/software-development-engineer-ii-amazon-music-international-tech",
    "yoe": 2
   },
+  "amazon:855b6e2eb3a6": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-22",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer, Alexa Kids Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10635429/software-development-engineer-alexa-kids-experience",
+   "yoe": 2
+  },
   "amazon:89e10d918e8d": {
    "company": "Amazon",
    "first_seen": "2026-10-15",
@@ -36644,6 +36659,21 @@
    "title": "Senior Software Development Engineer, Under the Roof Labor Planning, UTR",
    "url": "https://www.amazon.jobs/en/jobs/10537785/senior-software-development-engineer-under-the-roof-labor-planning-utr",
    "yoe": 5
+  },
+  "amazon:9495265f8be3": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-22",
+   "location": "Hyderabad, Telangana, IND",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer, Alexa Kids Experience",
+   "url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience",
+   "yoe": 2
   },
   "amazon:94daf13460a8": {
    "company": "Amazon",
@@ -284829,7 +284859,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 220,
+   "last": 224,
    "last_ok": "2026-12-22"
   },
   "Applied Materials": {
@@ -284909,7 +284939,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 727,
+   "last": 730,
    "last_ok": "2026-12-22"
   },
   "Datadog": {
@@ -285054,7 +285084,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 448,
+   "last": 445,
    "last_ok": "2026-12-22"
   },
   "Morgan Stanley": {
@@ -285144,7 +285174,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 70,
+   "last": 68,
    "last_ok": "2026-12-22"
   },
   "Samsara": {
@@ -285179,7 +285209,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 732,
+   "last": 731,
    "last_ok": "2026-12-22"
   },
   "Target": {
@@ -285243,6 +285273,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-22T16:08:43Z",
+ "updated": "2026-12-22T18:10:00Z",
  "version": 1
 }
