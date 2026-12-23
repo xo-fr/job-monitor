@@ -288196,7 +288196,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 223,
+   "last": 224,
    "last_ok": "2026-12-23"
   },
   "Applied Materials": {
@@ -288256,7 +288256,7 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
+   "last": 100,
    "last_ok": "2026-12-23"
   },
   "Citi": {
@@ -288276,7 +288276,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 726,
+   "last": 725,
    "last_ok": "2026-12-23"
   },
   "Datadog": {
@@ -288381,8 +288381,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-20"
+   "last": 99,
+   "last_ok": "2026-12-23"
   },
   "Komodo Health": {
    "best": 30,
@@ -288471,7 +288471,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 327,
+   "last": 326,
    "last_ok": "2026-12-23"
   },
   "PayPal": {
@@ -288606,10 +288606,10 @@
   },
   "eBay": {
    "best": 108,
-   "last": 0,
+   "last": 21,
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-23T19:18:11Z",
+ "updated": "2026-12-23T22:05:42Z",
  "version": 1
 }
