@@ -287227,7 +287227,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 223,
+   "last": 224,
    "last_ok": "2026-12-23"
   },
   "Applied Materials": {
@@ -287287,7 +287287,7 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Citi": {
@@ -287307,7 +287307,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 730,
+   "last": 727,
    "last_ok": "2026-12-23"
   },
   "Datadog": {
@@ -287452,7 +287452,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 446,
+   "last": 448,
    "last_ok": "2026-12-23"
   },
   "Morgan Stanley": {
@@ -287502,7 +287502,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 326,
+   "last": 327,
    "last_ok": "2026-12-23"
   },
   "PayPal": {
@@ -287577,7 +287577,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 727,
+   "last": 724,
    "last_ok": "2026-12-23"
   },
   "Target": {
@@ -287637,10 +287637,10 @@
   },
   "eBay": {
    "best": 108,
-   "last": 21,
+   "last": 0,
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-23T11:50:42Z",
+ "updated": "2026-12-23T16:49:53Z",
  "version": 1
 }
