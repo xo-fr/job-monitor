@@ -122903,6 +122903,17 @@
    "title": "Software Engineer III, Infrastructure, Google Cloud",
    "url": "https://careers.google.com/jobs/results/76889161985860294-software-engineer-iii/"
   },
+  "google:a08377500bf5": {
+   "company": "Google",
+   "first_seen": "2026-12-23",
+   "location": "Bengaluru, Karnataka, India",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer, Knowledge Catalog Data Products",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/118668749489218246-software-engineer-knowledge-catalog-data-products"
+  },
   "google:a471b0090b92": {
    "company": "Google",
    "employment_type": "Full-time",
@@ -285618,7 +285629,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 729,
+   "last": 728,
    "last_ok": "2026-12-23"
   },
   "Datadog": {
@@ -285763,7 +285774,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 444,
+   "last": 446,
    "last_ok": "2026-12-23"
   },
   "Morgan Stanley": {
@@ -285853,7 +285864,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 66,
+   "last": 69,
    "last_ok": "2026-12-23"
   },
   "Samsara": {
@@ -285888,7 +285899,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 726,
+   "last": 727,
    "last_ok": "2026-12-23"
   },
   "Target": {
@@ -285952,6 +285963,6 @@
    "last_ok": "2026-12-19"
   }
  },
- "updated": "2026-12-23T02:48:50Z",
+ "updated": "2026-12-23T07:44:26Z",
  "version": 1
 }
