@@ -290843,7 +290843,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 721,
+   "last": 720,
    "last_ok": "2026-12-24"
   },
   "Datadog": {
@@ -290903,7 +290903,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 101,
+   "last": 100,
    "last_ok": "2026-12-24"
   },
   "Groww": {
@@ -290948,8 +290948,8 @@
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 99,
+   "last_ok": "2026-12-24"
   },
   "Komodo Health": {
    "best": 30,
@@ -290988,7 +290988,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 443,
+   "last": 441,
    "last_ok": "2026-12-24"
   },
   "Morgan Stanley": {
@@ -291078,7 +291078,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 68,
+   "last": 67,
    "last_ok": "2026-12-24"
   },
   "Samsara": {
@@ -291177,6 +291177,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-24T17:28:29Z",
+ "updated": "2026-12-24T19:38:43Z",
  "version": 1
 }
