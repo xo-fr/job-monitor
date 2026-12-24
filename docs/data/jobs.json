@@ -92181,6 +92181,18 @@
    "title": "Senior Software Engineer - Search",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7841782002"
   },
+  "databricks:82133a5f75bd": {
+   "company": "Databricks",
+   "first_seen": "2026-12-24",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "mid",
+   "title": "Workday Integration Developer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
+  },
   "databricks:84a0e93a6263": {
    "company": "Databricks",
    "first_seen": "2026-10-07",
@@ -289712,7 +289724,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 226,
+   "last": 227,
    "last_ok": "2026-12-24"
   },
   "Applied Materials": {
@@ -289792,7 +289804,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 723,
+   "last": 725,
    "last_ok": "2026-12-24"
   },
   "Datadog": {
@@ -289987,7 +289999,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 326,
+   "last": 322,
    "last_ok": "2026-12-24"
   },
   "PayPal": {
@@ -290126,6 +290138,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-24T09:13:17Z",
+ "updated": "2026-12-24T12:44:40Z",
  "version": 1
 }
