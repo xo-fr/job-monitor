@@ -31819,6 +31819,21 @@
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-allegis-group-pune-6-to-11-years-061026015938",
    "workplace": "Hybrid"
   },
+  "allegis-group:26bc65c4cc94": {
+   "comp": "₹10L - ₹20L / yr",
+   "company": "Allegis Group",
+   "first_seen": "2026-12-25",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-25",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Mern Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-mern-full-stack-developer-allegis-group-bengaluru-5-to-8-years-251226008051",
+   "workplace": "Hybrid"
+  },
   "allegis-group:2de6285d2331": {
    "comp": "₹10L - ₹20L / yr",
    "company": "Allegis Group",
@@ -39233,6 +39248,21 @@
    "tier": "senior",
    "title": "Senior Backend Engineer (Trading)",
    "url": "https://www.linkedin.com/jobs/view/4474880873"
+  },
+  "amivi-labs:c6021106e9c2": {
+   "company": "Amivi Labs",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-25",
+   "location": "Remote, India",
+   "posted_at": "2026-12-25",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Engineer (Kotlin or Java, PostgreSQL, Next.js)",
+   "url": "https://in.indeed.com/viewjob?jk=f2fe33217e1d5d1d",
+   "workplace": "Remote"
   },
   "amlgo-labs:effa3b795231": {
    "company": "Amlgo Labs",
@@ -55225,6 +55255,19 @@
    "title": "Senior Software Engineer - Sell Side Data Acquisition Team, Pune",
    "url": "https://www.linkedin.com/jobs/view/4464214390"
   },
+  "bloomberg:58acd3a605ac": {
+   "company": "Bloomberg",
+   "first_seen": "2026-12-25",
+   "location": "Pune Division, Maharashtra, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer — Fixed Income & Derivatives, Emerging Markets (Pune)",
+   "url": "https://www.linkedin.com/jobs/view/4504206482"
+  },
   "bloomberg:5fe66bba6f6a": {
    "company": "Bloomberg",
    "first_seen": "2026-12-24",
@@ -66883,6 +66926,19 @@
    "tier": "senior",
    "title": "Senior Quantitative Developer",
    "url": "https://apply.workable.com/j/7559A82290"
+  },
+  "caxton-associates:2fb8d7b791b8": {
+   "company": "Caxton Associates",
+   "first_seen": "2026-12-25",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Quantitative Developer",
+   "url": "https://www.linkedin.com/jobs/view/4477668460"
   },
   "cayro-shop-private-limited:0487129e00f9": {
    "comp": "₹3.7L - ₹7L / yr",
@@ -87672,6 +87728,19 @@
    "title": "Java Full Stack Tech Lead",
    "url": "https://www.linkedin.com/jobs/view/4471440363"
   },
+  "confidential:a5bcbfaa1128": {
+   "company": "Confidential",
+   "first_seen": "2026-12-25",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-24",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Back End Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506195773"
+  },
   "confidential:e56964750969": {
    "company": "Confidential",
    "first_seen": "2026-10-07",
@@ -90871,6 +90940,19 @@
    "tier": "mid",
    "title": "Product Engineer - 2-Bengaluru",
    "url": "https://www.linkedin.com/jobs/view/4503109191"
+  },
+  "cs-for-all:80d28942db3c": {
+   "company": "CS FOR ALL",
+   "first_seen": "2026-12-25",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-25",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Product Engineer - 2 (SDE II)",
+   "url": "https://www.linkedin.com/jobs/view/4505228681"
   },
   "cs-for-all:9654e84569e3": {
    "company": "CS FOR ALL",
@@ -117837,6 +117919,20 @@
    "tier": "senior",
    "title": "Senior Software Development Engineer, Backend ( PNR )",
    "url": "https://www.linkedin.com/jobs/view/4487501222"
+  },
+  "fox-corporation:d5eb35ebb237": {
+   "company": "Fox Corporation",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-25",
+   "location": "KA, India",
+   "posted_at": "2026-12-25",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Development Engineer (L2), Backend",
+   "url": "https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Software-Development-Engineer--L2---Backend_R50034763"
   },
   "fox-corporation:e3d3f08a39d7": {
    "company": "Fox Corporation",
@@ -157442,6 +157538,19 @@
    "title": "Java & PHP Developer J116",
    "url": "https://www.linkedin.com/jobs/view/4504986502"
   },
+  "jobaaj-com:955e1915b54d": {
+   "company": "Jobaaj.com",
+   "first_seen": "2026-12-25",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-24",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Sr Backend Tech Lead J114",
+   "url": "https://www.linkedin.com/jobs/view/4504991246"
+  },
   "jobaaj-com:bc336e30d7bc": {
    "comp": "₹2.5L - ₹7L / yr",
    "company": "Jobaaj Com",
@@ -158212,6 +158321,33 @@
    "tier": "senior",
    "title": "Senior Software Engineer",
    "url": "https://click.appcast.io/t/Vyeu3FIqxkT1xvM26zidvJmCm69oyCJNU_bpocyCDkM="
+  },
+  "johnson-controls:e17303d894bd": {
+   "company": "Johnson Controls",
+   "first_seen": "2026-12-25",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "posted_at": "2026-12-24",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Data Platform Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504229505"
+  },
+  "johnson-controls:f0fcd6610a9b": {
+   "company": "Johnson Controls",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-25",
+   "location": "MH, India",
+   "posted_at": "2026-12-24",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Data Platform Engineer",
+   "url": "https://click.appcast.io/t/jvgbDwrFSwI2W4CjT_PlbcxtED4Ysx5vr44Kepcgv2U="
   },
   "johnson-johnson-innovative-medicine:c15c1d6513d0": {
    "company": "Johnson & Johnson Innovative Medicine",
@@ -164341,6 +164477,19 @@
    "title": "Lead Software Developer IOT",
    "url": "https://www.naukri.com/job-listings-lead-software-developer-iot-kone-chennai-10-to-14-years-231226020346",
    "workplace": "Work From Office"
+  },
+  "kone:4ad149e51c84": {
+   "company": "KONE",
+   "first_seen": "2026-12-25",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2026-12-24",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead SW Developer, IoT Cloud Platform",
+   "url": "https://www.linkedin.com/jobs/view/4494103710"
   },
   "kong:098317e5f972": {
    "company": "Kong",
@@ -177363,6 +177512,20 @@
    "tier": "mid",
    "title": "Platform Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4502931701"
+  },
+  "mcfadyen-digital:8bfb149184d0": {
+   "company": "McFadyen Digital",
+   "first_seen": "2026-12-25",
+   "location": "Kochi, Kerala, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Adobe Commerce Developer - Remote",
+   "url": "https://www.linkedin.com/jobs/view/4504980831",
+   "workplace": "Remote"
   },
   "mckesson-compile:857c87795084": {
    "company": "McKesson Compile",
@@ -192526,6 +192689,30 @@
    "title": "Software Engineer II, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II--ITC_R-96984-1"
   },
+  "nike:3f2d4e83376e": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer II,ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II-ITC_R-99144"
+  },
+  "nike:46b115db3302": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-10",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Global Converse, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--Global-Converse--ITC_R-98591"
+  },
   "nike:48426b585cb1": {
    "company": "Nike",
    "first_seen": "2026-10-28",
@@ -192562,6 +192749,18 @@
    "title": "Senior Software Engineer, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--ITC_R-86727"
   },
+  "nike:528d7161c213": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer II, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II--ITC_R-97914"
+  },
   "nike:541d839fc579": {
    "company": "Nike",
    "first_seen": "2026-10-13",
@@ -192597,6 +192796,18 @@
    "tier": "mid",
    "title": "Software Engineer II, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II--ITC_R-96981"
+  },
+  "nike:585b324a91ce": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--ITC_R-97913"
   },
   "nike:5bef98d56062": {
    "company": "Nike",
@@ -192659,6 +192870,18 @@
    "tier": "senior",
    "title": "Senior Software Engineer, ITC",
    "url": "https://careers.nike.com/senior-software-engineer-itc/job/R-95616"
+  },
+  "nike:6eeefd65c963": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Lead-DevOps-Engineer--ITC_R-92612"
   },
   "nike:6f50a5f381b2": {
    "company": "Nike",
@@ -192803,6 +193026,18 @@
    "tier": "lead",
    "title": "Lead Software Engineer, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Lead-Software-Engineer--ITC_R-97859"
+  },
+  "nike:7d377b73be53": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Lead-Software-Engineer--ITC_R-99142"
   },
   "nike:80ac8df39223": {
    "company": "Nike",
@@ -193032,6 +193267,18 @@
    "title": "Software Engineer II - OutSystems, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II---OutSystems--ITC_R-92696"
   },
+  "nike:a924a5d94ad0": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-10",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Global Converse, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--Global-Converse--ITC_R-98592"
+  },
   "nike:ad8e88010835": {
    "company": "Nike",
    "first_seen": "2026-11-19",
@@ -193043,6 +193290,18 @@
    "tier": "senior",
    "title": "Software Engineer III, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-III--ITC_R-89600"
+  },
+  "nike:b03735416371": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Lead-Software-Engineer--ITC_R-99192"
   },
   "nike:b331e402244c": {
    "company": "Nike",
@@ -193081,6 +193340,18 @@
    "tier": "mid",
    "title": "Software Engineer II, ITC",
    "url": "https://careers.nike.com/software-engineer-ii-itc/job/R-94605"
+  },
+  "nike:bc2fb8f349f4": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, Global Converse, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--Global-Converse--ITC_R-81662"
   },
   "nike:bc4d0274a6fa": {
    "company": "Nike",
@@ -193167,6 +193438,18 @@
    "tier": "senior",
    "title": "Senior Software Engineer, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--ITC_R-97105"
+  },
+  "nike:d28f904f7746": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-18",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer II - Full Stack",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Software-Engineer-II---Full-Stack_R-99031"
   },
   "nike:d796ba3980b3": {
    "company": "Nike",
@@ -193278,6 +193561,18 @@
    "title": "Senior Software Engineer-Cloud Integration, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer-Cloud-Integration--ITC_R-92620"
   },
+  "nike:e5614337068f": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-25",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Senior-Software-Engineer--ITC_R-88446-1"
+  },
   "nike:ec63c5736395": {
    "company": "Nike",
    "first_seen": "2026-11-12",
@@ -193361,6 +193656,18 @@
    "tier": "lead",
    "title": "Lead Software Engineer, Global Converse, ITC",
    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Lead-Software-Engineer--Global-Converse--ITC_R-96714"
+  },
+  "nike:f826867b965a": {
+   "company": "Nike",
+   "first_seen": "2026-12-25",
+   "location": "Karnataka, India",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer, ITC",
+   "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Karnataka-India/Lead-Software-Engineer--ITC_R-98593"
   },
   "nike:fa57e45eca31": {
    "company": "Nike",
@@ -219284,6 +219591,19 @@
    "title": "Lead Core Java Developer",
    "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP123216EXTERNALENGLOBAL/Lead-Core-Java-Developer?utm_source=indeed&utm_medium=phenom-feeds"
   },
+  "quest-global:ca4eae1f0330": {
+   "company": "Quest Global",
+   "first_seen": "2026-12-25",
+   "location": "Thiruvananthapuram, Kerala, India",
+   "posted_at": "2026-12-25",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - Java Microservices",
+   "url": "https://www.linkedin.com/jobs/view/4505227719"
+  },
   "quest-global:cac306c9c4d3": {
    "company": "Quest Global",
    "first_seen": "2026-12-21",
@@ -226360,6 +226680,19 @@
    "title": "Software Engineer",
    "url": "https://www.naukri.com/job-listings-software-engineer-rxo-pune-bengaluru-mumbai-all-areas-4-to-6-years-141226024518",
    "workplace": "Hybrid"
+  },
+  "ryan-specialty:1a58bc9f4c7f": {
+   "company": "Ryan Specialty",
+   "first_seen": "2026-12-25",
+   "location": "Mumbai Metropolitan Region",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504207380"
   },
   "ryan:f7e6db08a33a": {
    "company": "Ryan",
@@ -241819,6 +242152,20 @@
    "tier": "mid",
    "title": "FM - Java Developer",
    "url": "https://www.naukri.com/job-listings-fm-java-developer-srivango-hyderabad-chennai-bengaluru-5-to-10-years-161226012813",
+   "workplace": "Work From Office"
+  },
+  "srivango:939be83e5d40": {
+   "company": "Srivango",
+   "first_seen": "2026-12-25",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "posted_at": "2026-12-25",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "IS - Java Fullstack Developer(Angular)",
+   "url": "https://www.naukri.com/job-listings-is-java-fullstack-developer-angular-srivango-hyderabad-pune-bengaluru-8-to-13-years-251226006825",
    "workplace": "Work From Office"
   },
   "srkay-consulting:58d4f6a45116": {
@@ -264087,6 +264434,19 @@
    "tier": "mid",
    "title": "Full Stack Developer",
    "url": "https://in.indeed.com/viewjob?jk=f7b33c8ac0af99dd"
+  },
+  "thrivepass:402d1a9a2258": {
+   "company": "ThrivePass",
+   "first_seen": "2026-12-25",
+   "location": "DL, India",
+   "posted_at": "2026-12-24",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Platform Engineer",
+   "url": "https://thrivepass.na.teamtailor.com/jobs/765900-senior-platform-engineer"
   },
   "thrivepass:893b27e1d4b0": {
    "company": "ThrivePass",
@@ -290966,13 +291326,13 @@
   },
   "Agoda": {
    "best": 360,
-   "last": 297,
-   "last_ok": "2026-12-24"
+   "last": 296,
+   "last_ok": "2026-12-25"
   },
   "Airbnb": {
    "best": 217,
    "last": 198,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Amazon": {
    "best": 249,
@@ -290992,7 +291352,7 @@
   "Atlan": {
    "best": 10,
    "last": 6,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Autodesk": {
    "best": 37,
@@ -291006,8 +291366,8 @@
   },
   "BlackRock": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2026-12-24"
+   "last": 65,
+   "last_ok": "2026-12-25"
   },
   "Boeing": {
    "best": 17,
@@ -291022,12 +291382,12 @@
   "CRED": {
    "best": 16,
    "last": 15,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Capital One": {
    "best": 264,
    "last": 235,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Ciena": {
    "best": 16,
@@ -291046,13 +291406,13 @@
   },
   "Cloudflare": {
    "best": 563,
-   "last": 543,
-   "last_ok": "2026-12-24"
+   "last": 542,
+   "last_ok": "2026-12-25"
   },
   "Coinbase": {
    "best": 286,
    "last": 214,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Databricks": {
    "best": 929,
@@ -291062,7 +291422,7 @@
   "Datadog": {
    "best": 445,
    "last": 375,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -291072,12 +291432,12 @@
   "Druva": {
    "best": 38,
    "last": 17,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Elastic": {
    "best": 430,
    "last": 316,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Expedia": {
    "best": 137,
@@ -291087,7 +291447,7 @@
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Fidelity": {
    "best": 18,
@@ -291097,22 +291457,22 @@
   "Fivetran": {
    "best": 210,
    "last": 170,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Flexport": {
    "best": 231,
    "last": 231,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "GitLab": {
    "best": 259,
    "last": 246,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Google": {
    "best": 105,
@@ -291122,7 +291482,7 @@
   "Groww": {
    "best": 11,
    "last": 8,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "HP": {
    "best": 99,
@@ -291132,52 +291492,52 @@
   "HackerRank": {
    "best": 33,
    "last": 30,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Harvey": {
    "best": 397,
    "last": 329,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Hevo Data": {
    "best": 55,
    "last": 39,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "HighRadius": {
    "best": 80,
    "last": 61,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "InMobi": {
    "best": 82,
    "last": 55,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 221,
-   "last_ok": "2026-12-24"
+   "last": 217,
+   "last_ok": "2026-12-25"
   },
   "Intel": {
    "best": 202,
-   "last": 0,
-   "last_ok": "2026-12-24"
+   "last": 99,
+   "last_ok": "2026-12-25"
   },
   "Komodo Health": {
    "best": 30,
    "last": 21,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 226,
-   "last_ok": "2026-12-24"
+   "last": 280,
+   "last_ok": "2026-12-25"
   },
   "Lowe's": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 5,
+   "last_ok": "2026-12-25"
   },
   "Mastercard": {
    "best": 273,
@@ -291187,17 +291547,17 @@
   "Meesho": {
    "best": 65,
    "last": 63,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Mindtickle": {
    "best": 22,
    "last": 17,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Mixpanel": {
    "best": 66,
    "last": 42,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "MongoDB": {
    "best": 456,
@@ -291206,8 +291566,8 @@
   },
   "Morgan Stanley": {
    "best": 102,
-   "last": 0,
-   "last_ok": "2026-12-18"
+   "last": 12,
+   "last_ok": "2026-12-25"
   },
   "Motorola Solutions": {
    "best": 8,
@@ -291216,33 +291576,33 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 340,
-   "last_ok": "2026-12-24"
+   "last": 307,
+   "last_ok": "2026-12-25"
   },
   "Netskope": {
    "best": 154,
    "last": 132,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "New Relic": {
    "best": 59,
    "last": 35,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Nike": {
    "best": 180,
-   "last": 0,
-   "last_ok": "2026-12-12"
+   "last": 77,
+   "last_ok": "2026-12-25"
   },
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Nvidia": {
    "best": 169,
@@ -291251,38 +291611,38 @@
   },
   "Okta": {
    "best": 400,
-   "last": 317,
+   "last": 314,
    "last_ok": "2026-12-25"
   },
   "PayPal": {
    "best": 170,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 71,
+   "last_ok": "2026-12-25"
   },
   "Paytm": {
    "best": 206,
    "last": 188,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "PubMatic": {
    "best": 86,
    "last": 84,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Red Hat": {
    "best": 9,
-   "last": 0,
-   "last_ok": "2026-12-09"
+   "last": 9,
+   "last_ok": "2026-12-25"
   },
   "Roblox": {
    "best": 277,
    "last": 255,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Rubrik": {
    "best": 241,
    "last": 234,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Sabre": {
    "best": 45,
@@ -291297,27 +291657,27 @@
   "Samsara": {
    "best": 340,
    "last": 308,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 47,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "ServiceNow": {
    "best": 100,
    "last": 1,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Sigmoid": {
    "best": 49,
    "last": 48,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Snowflake": {
    "best": 418,
-   "last": 398,
-   "last_ok": "2026-12-24"
+   "last": 399,
+   "last_ok": "2026-12-25"
   },
   "State Street": {
    "best": 161,
@@ -291326,13 +291686,13 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 723,
+   "last": 721,
    "last_ok": "2026-12-25"
   },
   "Target": {
    "best": 76,
-   "last": 0,
-   "last_ok": "2026-12-20"
+   "last": 62,
+   "last_ok": "2026-12-25"
   },
   "Thomson Reuters": {
    "best": 8,
@@ -291342,22 +291702,22 @@
   "Toast": {
    "best": 358,
    "last": 307,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Twilio": {
    "best": 148,
    "last": 111,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Verizon": {
    "best": 150,
-   "last": 126,
-   "last_ok": "2026-12-24"
+   "last": 125,
+   "last_ok": "2026-12-25"
   },
   "Waymo": {
    "best": 382,
    "last": 304,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Wells Fargo": {
    "best": 123,
@@ -291366,23 +291726,23 @@
   },
   "Workday": {
    "best": 29,
-   "last": 1,
+   "last": 0,
    "last_ok": "2026-12-24"
   },
   "Yugabyte": {
    "best": 21,
    "last": 21,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Zeta": {
    "best": 38,
    "last": 31,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Zscaler": {
    "best": 397,
    "last": 320,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "eBay": {
    "best": 108,
@@ -291390,6 +291750,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-25T01:38:46Z",
+ "updated": "2026-12-25T06:50:02Z",
  "version": 1
 }
