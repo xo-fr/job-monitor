@@ -206673,6 +206673,19 @@
    "title": "Senior Software Engineer – AgentOps",
    "url": "https://www.linkedin.com/jobs/view/4454752709"
   },
+  "pearson:5ac8939abee9": {
+   "company": "Pearson",
+   "first_seen": "2026-12-25",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer (Forward Deployed Engineer)",
+   "url": "https://www.linkedin.com/jobs/view/4496945020"
+  },
   "pearson:88e62b14ca26": {
    "company": "Pearson",
    "employment_type": "Full-time",
@@ -291892,8 +291905,8 @@
   },
   "Boeing": {
    "best": 17,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 5,
+   "last_ok": "2026-12-25"
   },
   "Broadridge": {
    "best": 42,
@@ -292037,7 +292050,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 154,
+   "last": 133,
    "last_ok": "2026-12-25"
   },
   "Intel": {
@@ -292052,7 +292065,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 230,
+   "last": 131,
    "last_ok": "2026-12-25"
   },
   "Lowe's": {
@@ -292097,7 +292110,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 268,
+   "last": 93,
    "last_ok": "2026-12-25"
   },
   "Netskope": {
@@ -292117,7 +292130,7 @@
   },
   "Nike": {
    "best": 180,
-   "last": 15,
+   "last": 0,
    "last_ok": "2026-12-25"
   },
   "Notion": {
@@ -292157,7 +292170,7 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 255,
+   "last": 254,
    "last_ok": "2026-12-25"
   },
   "Rubrik": {
@@ -292212,7 +292225,7 @@
   },
   "Target": {
    "best": 76,
-   "last": 30,
+   "last": 0,
    "last_ok": "2026-12-25"
   },
   "Thomson Reuters": {
@@ -292237,7 +292250,7 @@
   },
   "Waymo": {
    "best": 382,
-   "last": 304,
+   "last": 303,
    "last_ok": "2026-12-25"
   },
   "Wells Fargo": {
@@ -292271,6 +292284,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-25T17:54:54Z",
+ "updated": "2026-12-25T21:30:09Z",
  "version": 1
 }
