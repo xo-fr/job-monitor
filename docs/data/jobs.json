@@ -72514,6 +72514,18 @@
    "title": "Software Engineer – Full Stack",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer---Full-Stack_2029300"
   },
+  "cisco:5abf4f1ee5d3": {
+   "company": "Cisco",
+   "first_seen": "2026-12-26",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer (004)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--004-_2034667-1"
+  },
   "cisco:5b89bb364882": {
    "company": "Cisco",
    "first_seen": "2026-11-12",
@@ -72897,6 +72909,18 @@
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031495"
   },
+  "cisco:7f2e8bde38ee": {
+   "company": "Cisco",
+   "first_seen": "2026-12-26",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2034672-1"
+  },
   "cisco:7fc693f375b8": {
    "company": "Cisco",
    "first_seen": "2026-11-06",
@@ -73199,6 +73223,18 @@
    "tier": "mid",
    "title": "Software Engineer",
    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027270-1"
+  },
+  "cisco:99762afa4a4c": {
+   "company": "Cisco",
+   "first_seen": "2026-12-26",
+   "location": "Bangalore, India",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer (5-8 years | CASB & DLP)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Bangalore-India/Software-Engineer--5-8-years---Golang--Nodejs--and-Python-_2029682"
   },
   "cisco:9b056cb0fc4c": {
    "company": "Cisco",
@@ -293112,8 +293148,8 @@
   },
   "Cisco": {
    "best": 270,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 100,
+   "last_ok": "2026-12-26"
   },
   "Citi": {
    "best": 292,
@@ -293367,7 +293403,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 66,
+   "last": 65,
    "last_ok": "2026-12-26"
   },
   "Samsara": {
@@ -293466,6 +293502,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-26T17:53:17Z",
+ "updated": "2026-12-26T21:02:19Z",
  "version": 1
 }
