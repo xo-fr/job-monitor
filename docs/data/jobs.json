@@ -124750,6 +124750,7 @@
    "company": "Google",
    "first_seen": "2026-12-24",
    "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-24",
    "role": "fullstack",
    "source": "google careers",
    "status": "new",
@@ -282196,6 +282197,18 @@
    "title": "Senior Software Engineer, Platform",
    "url": "https://www.linkedin.com/jobs/view/4224020640"
   },
+  "wells-fargo:00ea107bbf85": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-593704"
+  },
   "wells-fargo:036182ed6b4b": {
    "company": "Wells Fargo",
    "employment_type": "Full-time",
@@ -282243,12 +282256,11 @@
    "location": "Bengaluru, Karnataka, India",
    "posted_at": "2026-12-22",
    "role": "java",
-   "soft_dedupe": true,
-   "source": "jobspy-linkedin",
+   "source": "workday",
    "status": "new",
    "tier": "lead",
    "title": "Lead Software Engineer- Java Fullstack Developer",
-   "url": "https://www.linkedin.com/jobs/view/4505484563"
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer--Java-Fullstack--Developer_R-593701"
   },
   "wells-fargo:10bada6e93f2": {
    "company": "Wells Fargo",
@@ -282300,6 +282312,18 @@
    "tier": "mid",
    "title": "Software Engineer - Java Fullstack",
    "url": "https://www.linkedin.com/jobs/view/4489932399"
+  },
+  "wells-fargo:1f8a3dbbf3fa": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-593328"
   },
   "wells-fargo:22b1608c5bd3": {
    "company": "Wells Fargo",
@@ -282353,6 +282377,18 @@
    "title": "Senior Software Engineer - Java Developer - Spark",
    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Java-Developer---Spark_R-569017",
    "workplace": "Work From Office"
+  },
+  "wells-fargo:28522448fdab": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer_R-593714"
   },
   "wells-fargo:2a47d29edc95": {
    "company": "Wells Fargo",
@@ -282543,6 +282579,18 @@
    "tier": "lead",
    "title": "Lead Software Engineer-Java",
    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer_R-537605"
+  },
+  "wells-fargo:5562530f073e": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-19",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer_R-593331"
   },
   "wells-fargo:5a0ca4232263": {
    "company": "Wells Fargo",
@@ -282759,6 +282807,18 @@
    "title": "Senior Software Engineer-Java Full Stack",
    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer-Java-Full-Stack_R-577547"
   },
+  "wells-fargo:7c2ab060504e": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-23",
+   "role": "java",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer - Java Full stack Developer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Java-Full-stack-Developer_R-593703-1"
+  },
   "wells-fargo:7c4a2b50100b": {
    "company": "Wells Fargo",
    "employment_type": "Full-time",
@@ -282800,6 +282860,18 @@
    "tier": "senior",
    "title": "Senior Specialty Software Engineer - Full Stack Developer",
    "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Specialty-Software-Engineer---Full-Stack-Developer_R-584992"
+  },
+  "wells-fargo:838ced921205": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-593710"
   },
   "wells-fargo:914455db5c11": {
    "company": "Wells Fargo",
@@ -283068,6 +283140,18 @@
    "title": "Senior Software Engineer - Java , Spring boot, Microservices",
    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Java---Spring-boot--Microservices_R-537630"
   },
+  "wells-fargo:b72451c38fb5": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer_R-593716-1"
+  },
   "wells-fargo:b96e26a56b3b": {
    "company": "Wells Fargo",
    "first_seen": "2026-10-02",
@@ -283330,6 +283414,18 @@
    "tier": "senior",
    "title": "Senior Specialty Software Engineer - Full Stack Developer",
    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/BENGALURU-KA/Senior-Specialty-Software-Engineer_R-545513-1"
+  },
+  "wells-fargo:eb30001039a6": {
+   "company": "Wells Fargo",
+   "first_seen": "2026-12-26",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer_R-593707"
   },
   "wells-fargo:ebcdf1eca51d": {
    "company": "Wells Fargo",
@@ -291861,17 +291957,17 @@
   "Agoda": {
    "best": 360,
    "last": 296,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Airbnb": {
    "best": 217,
    "last": 198,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Amazon": {
    "best": 249,
    "last": 229,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Applied Materials": {
    "best": 134,
@@ -291886,7 +291982,7 @@
   "Atlan": {
    "best": 10,
    "last": 6,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Autodesk": {
    "best": 37,
@@ -291905,8 +292001,8 @@
   },
   "Boeing": {
    "best": 17,
-   "last": 5,
-   "last_ok": "2026-12-25"
+   "last": 3,
+   "last_ok": "2026-12-26"
   },
   "Broadridge": {
    "best": 42,
@@ -291916,12 +292012,12 @@
   "CRED": {
    "best": 16,
    "last": 15,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Capital One": {
    "best": 264,
    "last": 235,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Ciena": {
    "best": 16,
@@ -291941,22 +292037,22 @@
   "Cloudflare": {
    "best": 563,
    "last": 542,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Coinbase": {
    "best": 286,
    "last": 214,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Databricks": {
    "best": 929,
    "last": 719,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Datadog": {
    "best": 445,
    "last": 375,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -291966,22 +292062,22 @@
   "Druva": {
    "best": 38,
    "last": 17,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Elastic": {
    "best": 430,
    "last": 316,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Expedia": {
    "best": 137,
    "last": 101,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Fidelity": {
    "best": 18,
@@ -291991,32 +292087,32 @@
   "Fivetran": {
    "best": 210,
    "last": 170,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Flexport": {
    "best": 231,
    "last": 231,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "GitLab": {
    "best": 259,
    "last": 246,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Google": {
    "best": 105,
    "last": 100,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Groww": {
    "best": 11,
    "last": 8,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "HP": {
    "best": 99,
@@ -292026,32 +292122,32 @@
   "HackerRank": {
    "best": 33,
    "last": 30,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Harvey": {
    "best": 397,
    "last": 329,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Hevo Data": {
    "best": 55,
    "last": 39,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "HighRadius": {
    "best": 80,
    "last": 61,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "InMobi": {
    "best": 82,
    "last": 55,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 133,
-   "last_ok": "2026-12-25"
+   "last": 125,
+   "last_ok": "2026-12-26"
   },
   "Intel": {
    "best": 202,
@@ -292061,17 +292157,17 @@
   "Komodo Health": {
    "best": 30,
    "last": 21,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 131,
-   "last_ok": "2026-12-25"
+   "last": 116,
+   "last_ok": "2026-12-26"
   },
   "Lowe's": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2026-12-25"
+   "last": 36,
+   "last_ok": "2026-12-26"
   },
   "Mastercard": {
    "best": 273,
@@ -292081,22 +292177,22 @@
   "Meesho": {
    "best": 65,
    "last": 63,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Mindtickle": {
    "best": 22,
    "last": 17,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Mixpanel": {
    "best": 66,
    "last": 42,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "MongoDB": {
    "best": 456,
    "last": 441,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -292110,33 +292206,33 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 93,
+   "last": 0,
    "last_ok": "2026-12-25"
   },
   "Netskope": {
    "best": 154,
    "last": 132,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "New Relic": {
    "best": 59,
    "last": 34,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Nike": {
    "best": 180,
-   "last": 0,
-   "last_ok": "2026-12-25"
+   "last": 15,
+   "last_ok": "2026-12-26"
   },
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Nvidia": {
    "best": 169,
@@ -292146,7 +292242,7 @@
   "Okta": {
    "best": 400,
    "last": 314,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "PayPal": {
    "best": 170,
@@ -292156,12 +292252,12 @@
   "Paytm": {
    "best": 206,
    "last": 188,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "PubMatic": {
    "best": 86,
    "last": 84,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Red Hat": {
    "best": 9,
@@ -292171,47 +292267,47 @@
   "Roblox": {
    "best": 277,
    "last": 254,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Rubrik": {
    "best": 241,
    "last": 234,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Sabre": {
    "best": 45,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 1,
+   "last_ok": "2026-12-26"
   },
   "Salesforce": {
    "best": 113,
    "last": 66,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Samsara": {
    "best": 340,
-   "last": 312,
-   "last_ok": "2026-12-25"
+   "last": 311,
+   "last_ok": "2026-12-26"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 47,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "ServiceNow": {
    "best": 100,
    "last": 1,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Sigmoid": {
    "best": 49,
    "last": 48,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Snowflake": {
    "best": 418,
-   "last": 399,
-   "last_ok": "2026-12-25"
+   "last": 398,
+   "last_ok": "2026-12-26"
   },
   "State Street": {
    "best": 161,
@@ -292221,7 +292317,7 @@
   "Stripe": {
    "best": 795,
    "last": 721,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Target": {
    "best": 76,
@@ -292236,27 +292332,27 @@
   "Toast": {
    "best": 358,
    "last": 307,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Twilio": {
    "best": 148,
    "last": 111,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Verizon": {
    "best": 150,
    "last": 125,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Waymo": {
    "best": 382,
    "last": 303,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Wells Fargo": {
    "best": 123,
-   "last": 0,
-   "last_ok": "2026-11-20"
+   "last": 23,
+   "last_ok": "2026-12-26"
   },
   "Workday": {
    "best": 29,
@@ -292266,17 +292362,17 @@
   "Yugabyte": {
    "best": 21,
    "last": 21,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Zeta": {
    "best": 38,
    "last": 31,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "Zscaler": {
    "best": 397,
    "last": 320,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   "eBay": {
    "best": 108,
@@ -292284,6 +292380,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-25T23:31:39Z",
+ "updated": "2026-12-26T02:34:39Z",
  "version": 1
 }
