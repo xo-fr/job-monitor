@@ -124678,6 +124678,17 @@
    "title": "Senior Software Engineer, Core",
    "url": "https://www.google.com/about/careers/applications/jobs/results/114874935083442886-senior-software-engineer-core"
   },
+  "google:61b496aef951": {
+   "company": "Google",
+   "first_seen": "2026-12-26",
+   "location": "Bengaluru, Karnataka, India",
+   "role": "fullstack",
+   "source": "google careers",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Engineer III, Full Stack, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/101212497425375942-software-engineer-iii-full-stack-google-cloud"
+  },
   "google:62909910c174": {
    "company": "Google",
    "first_seen": "2026-11-04",
@@ -292106,7 +292117,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 100,
+   "last": 101,
    "last_ok": "2026-12-26"
   },
   "Groww": {
@@ -292380,6 +292391,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-26T02:34:39Z",
+ "updated": "2026-12-26T07:42:38Z",
  "version": 1
 }
