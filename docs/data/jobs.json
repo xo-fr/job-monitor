@@ -197601,6 +197601,18 @@
    "title": "Senior Data Platform Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586"
   },
+  "nvidia:346917e26451": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-26",
+   "location": "India, Bengaluru",
+   "posted_at": "2026-12-21",
+   "role": "platform",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2029980"
+  },
   "nvidia:3b30ad2f75b5": {
    "company": "NVIDIA",
    "employment_type": "Full-time",
@@ -197665,6 +197677,18 @@
    "title": "Senior Product Engineer - Board Products",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Product-Engineer---Board-Products_JR2016886"
   },
+  "nvidia:746e7b61e69a": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-26",
+   "location": "India, Bengaluru",
+   "posted_at": "2026-12-21",
+   "role": "platform",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2030110"
+  },
   "nvidia:7cf48e2711ff": {
    "company": "NVIDIA",
    "employment_type": "Full-time",
@@ -197714,6 +197738,18 @@
    "tier": "senior",
    "title": "Senior Software Engineer, Cloud Platform",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer--Cloud-Platform_JR2010936"
+  },
+  "nvidia:91418a34e476": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-26",
+   "location": "India, Bengaluru",
+   "posted_at": "2026-12-21",
+   "role": "platform",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Platform Software Engineer, DriveAV - Autonomous Vehicles",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Platform-Software-Engineer--DriveAV---Autonomous-Vehicles_JR2029769"
   },
   "nvidia:b54243b44c9e": {
    "company": "Nvidia",
@@ -197840,6 +197876,18 @@
    "tier": "mid",
    "title": "Software Solutions Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Software-Solutions-Engineer_JR2018442-1"
+  },
+  "nvidia:f21c4e64f83f": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-26",
+   "location": "India, Bengaluru",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer -  Autonomous Vehicles",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Engineer----Autonomous-Vehicles_JR2029767"
   },
   "nvidia:f24d43f78069": {
    "company": "Nvidia",
@@ -292797,8 +292845,8 @@
   },
   "Nvidia": {
    "best": 169,
-   "last": 0,
-   "last_ok": "2026-12-21"
+   "last": 100,
+   "last_ok": "2026-12-26"
   },
   "Okta": {
    "best": 400,
@@ -292941,6 +292989,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-26T11:18:10Z",
+ "updated": "2026-12-26T15:50:24Z",
  "version": 1
 }
