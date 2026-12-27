@@ -67260,6 +67260,19 @@
    "title": "Software Engineer (Java Full Stack)",
    "url": "https://www.linkedin.com/jobs/view/4482450613"
   },
+  "caterpillar-inc:f3ea8ee04dec": {
+   "company": "Caterpillar Inc.",
+   "first_seen": "2026-12-27",
+   "location": "Bengaluru East, Karnataka, India",
+   "posted_at": "2026-12-27",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Akeneo Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506638946"
+  },
   "caterpillar-inc:f5c12b15d5dc": {
    "company": "Caterpillar Inc",
    "first_seen": "2026-12-16",
@@ -84623,6 +84636,21 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4450239176"
   },
+  "cognition-technology:f79fec491918": {
+   "comp": "₹2.4L - ₹3L / yr",
+   "company": "Cognition Technology",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-27",
+   "location": "MH, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer",
+   "url": "https://in.indeed.com/viewjob?jk=df76e850dbf9616c"
+  },
   "cognitive-softsol-and-tech:dd91dc40a637": {
    "comp": "₹1.5L - ₹5L / yr",
    "company": "Cognitive Softsol And Tech",
@@ -91678,6 +91706,19 @@
    "url": "https://csgi.wd5.myworkdayjobs.com/en-US/CSGCareers/job/India-Remote/Software-Dev-Engr-II_32523",
    "workplace": "Remote"
   },
+  "csg:b24074d40b22": {
+   "company": "CSG",
+   "first_seen": "2026-12-27",
+   "location": "India",
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Quadient Developer Senior",
+   "url": "https://www.linkedin.com/jobs/view/4489572282"
+  },
   "csg:b36c34d5c6e8": {
    "company": "CSG",
    "first_seen": "2026-10-14",
@@ -91690,6 +91731,19 @@
    "tier": "mid",
    "title": "Software Dev Engr II",
    "url": "https://www.linkedin.com/jobs/view/4478472535"
+  },
+  "csg:bc02a1ef9136": {
+   "company": "CSG",
+   "first_seen": "2026-12-27",
+   "location": "India",
+   "posted_at": "2026-12-27",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Dev Engr Sr",
+   "url": "https://www.linkedin.com/jobs/view/4489024495"
   },
   "ctebs:8102eecea946": {
    "company": "CTeBS",
@@ -99295,6 +99349,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer II - Storage",
    "url": "https://www.linkedin.com/jobs/view/4483541799"
+  },
+  "digitalocean:cfe656ca860e": {
+   "company": "DigitalOcean",
+   "first_seen": "2026-12-27",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer II-DigitalOcean Kubernetes (DOKS)",
+   "url": "https://www.linkedin.com/jobs/view/4498514906"
   },
   "digitalxnode:25dc70e599fa": {
    "company": "DigitalXNode",
@@ -119093,6 +119160,19 @@
    "tier": "mid",
    "title": "Full-Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4470933392"
+  },
+  "fujitsu:6b4029c8b7e2": {
+   "company": "Fujitsu",
+   "first_seen": "2026-12-27",
+   "location": "Pune/Pimpri-Chinchwad Area",
+   "posted_at": "2026-12-27",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Application Developer",
+   "url": "https://www.linkedin.com/jobs/view/4498575770"
   },
   "fujitsu:6bb12c02d03b": {
    "company": "Fujitsu",
@@ -143572,6 +143652,19 @@
    "title": "Full Stack Engineer",
    "url": "https://www.linkedin.com/jobs/view/4475076995"
   },
+  "info-way-solutions:c9571141cc49": {
+   "company": "Info Way Solutions",
+   "first_seen": "2026-12-27",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Teamcenter Integration Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506394475"
+  },
   "infobeans:17786162677c": {
    "company": "InfoBeans",
    "first_seen": "2026-10-12",
@@ -151194,6 +151287,19 @@
    "title": "Java Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-infovision-labs-bengaluru-5-to-11-years-131026013431",
    "workplace": "Work From Office"
+  },
+  "infoway-solution:2e34b055f276": {
+   "company": "Infoway Solution",
+   "first_seen": "2026-12-27",
+   "location": "India",
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Teamcenter Integration Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506603473"
   },
   "infoya:0e5d9d683445": {
    "company": "Infoya",
@@ -175057,6 +175163,19 @@
    "tier": "lead",
    "title": "Tech Lead: Java, Spring Boot, Kafka, MongoDB - Contract role - 8 years plus",
    "url": "https://www.linkedin.com/jobs/view/4504702758"
+  },
+  "magneton-technologies-pvt-ltd:8f5d94a9796d": {
+   "company": "Magneton Technologies Pvt Ltd",
+   "first_seen": "2026-12-27",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer: Java, Spring Boot, Kafka, MongoDB, Layer 7 - Contract",
+   "url": "https://www.linkedin.com/jobs/view/4504723040"
   },
   "magus-consulting:ff1f2db0cc7a": {
    "comp": "₹9L - ₹14.4L / yr",
@@ -205754,6 +205873,19 @@
    "title": "Senior Java Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4486970602"
   },
+  "oxoo:7d2ba1d179c6": {
+   "company": "OXOO",
+   "first_seen": "2026-12-27",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-27",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "SENIOR ERP FULL-STACK SOFTWARE ENGINEER",
+   "url": "https://www.linkedin.com/jobs/view/4505541119"
+  },
   "oyo:558c7b62d406": {
    "company": "OYO",
    "first_seen": "2026-11-05",
@@ -215889,6 +216021,19 @@
    "tier": "mid",
    "title": "Java Solution Engineer | 3+ Years",
    "url": "https://www.protectt.ai/careers"
+  },
+  "protegrity:30d653435188": {
+   "company": "Protegrity",
+   "first_seen": "2026-12-27",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "posted_at": "2026-12-27",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer, Big Data (829)",
+   "url": "https://www.linkedin.com/jobs/view/4490790727"
   },
   "protolabs:15cd6affafad": {
    "company": "Protolabs",
@@ -232024,6 +232169,19 @@
    "tier": "mid",
    "title": "Backend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4476276531"
+  },
+  "scalemetrics:4022cfa90fc3": {
+   "company": "Scalemetrics",
+   "first_seen": "2026-12-27",
+   "location": "India",
+   "posted_at": "2026-12-27",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full-stack Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504749067"
   },
   "scalio:72ff79d82b11": {
    "company": "Scalio",
@@ -274371,6 +274529,19 @@
    "title": "Java Full Stack Developer III",
    "url": "https://usource.ripplehire.com/candidate/?token=wcKyWsyfpiX69mZOUBIt&lang=en&source=INDEED&ref=INDEED#detail/job/70319"
   },
+  "ust:c583d533844f": {
+   "company": "UST",
+   "first_seen": "2026-12-27",
+   "location": "TN, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer - JAVA & AWS",
+   "url": "https://usource.ripplehire.com/candidate/?token=Bs0eDvduJXIEnc6knOM1&lang=en&source=INDEED&ref=INDEED#detail/job/70339"
+  },
   "ust:c5dea33aa003": {
    "company": "UST",
    "first_seen": "2026-11-12",
@@ -293419,8 +293590,8 @@
   },
   "BlackRock": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2026-12-25"
+   "last": 63,
+   "last_ok": "2026-12-27"
   },
   "Boeing": {
    "best": 17,
@@ -293429,8 +293600,8 @@
   },
   "Broadridge": {
    "best": 42,
-   "last": 0,
-   "last_ok": "2026-12-22"
+   "last": 15,
+   "last_ok": "2026-12-27"
   },
   "CRED": {
    "best": 16,
@@ -293459,7 +293630,7 @@
   },
   "Cloudflare": {
    "best": 563,
-   "last": 541,
+   "last": 540,
    "last_ok": "2026-12-27"
   },
   "Coinbase": {
@@ -293489,7 +293660,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 316,
+   "last": 315,
    "last_ok": "2026-12-27"
   },
   "Expedia": {
@@ -293569,7 +293740,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 30,
+   "last": 31,
    "last_ok": "2026-12-27"
   },
   "Intel": {
@@ -293584,7 +293755,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 112,
+   "last": 222,
    "last_ok": "2026-12-27"
   },
   "Lowe's": {
@@ -293669,7 +293840,7 @@
   },
   "PayPal": {
    "best": 170,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-27"
   },
   "Paytm": {
@@ -293699,7 +293870,7 @@
   },
   "Sabre": {
    "best": 45,
-   "last": 1,
+   "last": 0,
    "last_ok": "2026-12-27"
   },
   "Salesforce": {
@@ -293754,7 +293925,7 @@
   },
   "Toast": {
    "best": 358,
-   "last": 307,
+   "last": 306,
    "last_ok": "2026-12-27"
   },
   "Twilio": {
@@ -293764,7 +293935,7 @@
   },
   "Verizon": {
    "best": 150,
-   "last": 123,
+   "last": 120,
    "last_ok": "2026-12-27"
   },
   "Waymo": {
@@ -293803,6 +293974,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-27T21:33:51Z",
+ "updated": "2026-12-27T22:40:25Z",
  "version": 1
 }
