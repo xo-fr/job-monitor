@@ -246036,6 +246036,19 @@
    "url": "https://www.naukri.com/job-listings-senior-full-stack-developer-steps-talent-consulting-pune-5-to-10-years-241226028194",
    "workplace": "Hybrid"
   },
+  "steps-talent:e7c5d37c0f88": {
+   "company": "STEPS Talent",
+   "first_seen": "2026-12-27",
+   "location": "Pune District, Maharashtra, India",
+   "posted_at": "2026-12-27",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4506619943"
+  },
   "stitch:bcb2e2255a0c": {
    "company": "Stitch",
    "first_seen": "2026-11-23",
@@ -261806,6 +261819,19 @@
    "title": "Java Back End Developer",
    "url": "https://www.naukri.com/job-listings-java-back-end-developer-tekskills-india-private-limited-chennai-3-to-5-years-131026919531",
    "workplace": "Work From Office"
+  },
+  "tekskyes:0fc21d8fe502": {
+   "company": "TekskyES",
+   "first_seen": "2026-12-27",
+   "location": "India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java developer",
+   "url": "https://www.linkedin.com/jobs/view/4506620916"
   },
   "tekskyes:2831a968a564": {
    "company": "TekskyES",
@@ -293215,7 +293241,7 @@
   },
   "Adobe": {
    "best": 80,
-   "last": 27,
+   "last": 0,
    "last_ok": "2026-12-27"
   },
   "Agoda": {
@@ -293280,7 +293306,7 @@
   },
   "Capital One": {
    "best": 264,
-   "last": 236,
+   "last": 234,
    "last_ok": "2026-12-27"
   },
   "Ciena": {
@@ -293410,7 +293436,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 46,
+   "last": 36,
    "last_ok": "2026-12-27"
   },
   "Intel": {
@@ -293425,7 +293451,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 197,
+   "last": 150,
    "last_ok": "2026-12-27"
   },
   "Lowe's": {
@@ -293470,7 +293496,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 130,
+   "last": 153,
    "last_ok": "2026-12-27"
   },
   "Netskope": {
@@ -293480,7 +293506,7 @@
   },
   "New Relic": {
    "best": 59,
-   "last": 34,
+   "last": 33,
    "last_ok": "2026-12-27"
   },
   "NielsenIQ": {
@@ -293550,7 +293576,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 314,
+   "last": 324,
    "last_ok": "2026-12-27"
   },
   "Sarvam AI": {
@@ -293605,7 +293631,7 @@
   },
   "Verizon": {
    "best": 150,
-   "last": 124,
+   "last": 123,
    "last_ok": "2026-12-27"
   },
   "Waymo": {
@@ -293644,6 +293670,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-27T07:41:16Z",
+ "updated": "2026-12-27T09:17:10Z",
  "version": 1
 }
