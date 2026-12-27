@@ -98954,6 +98954,21 @@
    "title": "Python & kotlin developer",
    "url": "https://in.indeed.com/viewjob?jk=7480db49809daa57"
   },
+  "digifyde-india-private-limited:5b0d0f99728f": {
+   "comp": "₹20L - ₹30L / yr",
+   "company": "DigiFyde India private limited",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-27",
+   "location": "TS, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Sr. Java Developer",
+   "url": "https://in.indeed.com/viewjob?jk=5adfacee70ff1568"
+  },
   "digihelic-solutions-pvt-ltd:264492f9f015": {
    "company": "DigiHelic Solutions Pvt. Ltd.",
    "first_seen": "2026-11-22",
@@ -129554,6 +129569,19 @@
    "url": "https://www.naukri.com/job-listings-walk-in-drive-on-hyderabad-technical-specialist-java-reactjs-hcltech-vijayawada-hyderabad-6-to-11-years-101226021529",
    "workplace": "Work From Office"
   },
+  "hcltech:1c57fc284808": {
+   "company": "HCLTech",
+   "first_seen": "2026-12-27",
+   "location": "KA, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Spring Boot Technical Specialist - Hibernate",
+   "url": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=169127&lang=en_US&jobPipeline=Indeed"
+  },
   "hcltech:1c6386ffe921": {
    "company": "HCLTech",
    "first_seen": "2026-10-15",
@@ -155259,6 +155287,20 @@
    "url": "https://www.naukri.com/job-listings-senior-backend-engineer-java-or-groovy-intrics-solutions-hyderabad-9-to-14-years-031226026036",
    "workplace": "Work From Office"
   },
+  "intrics-solutions:4fee1fd6cb6e": {
+   "company": "Intrics Solutions",
+   "first_seen": "2026-12-27",
+   "location": "Noida, India",
+   "posted_at": "2026-12-27",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-intrics-solutions-noida-3-to-5-years-271226003879",
+   "workplace": "Work From Office"
+  },
   "intrics-solutions:61759b275a63": {
    "company": "Intrics Solutions",
    "first_seen": "2026-12-03",
@@ -155271,6 +155313,20 @@
    "tier": "senior",
    "title": "Sr AIML Backend Developer",
    "url": "https://www.naukri.com/job-listings-sr-aiml-backend-developer-intrics-solutions-hyderabad-8-to-13-years-031226048313",
+   "workplace": "Work From Office"
+  },
+  "intrics-solutions:8a486afc00dd": {
+   "company": "Intrics Solutions",
+   "first_seen": "2026-12-27",
+   "location": "Noida, India",
+   "posted_at": "2026-12-27",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer Full Stack",
+   "url": "https://www.naukri.com/job-listings-software-engineer-full-stack-intrics-solutions-noida-3-to-5-years-271226003895",
    "workplace": "Work From Office"
   },
   "intrics-solutions:a09fa2330c8a": {
@@ -158136,6 +158192,19 @@
    "title": "Software Development Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4466204137"
   },
+  "jiostar:9f90c09d3551": {
+   "company": "JioStar",
+   "first_seen": "2026-12-27",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-26",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Development Engineer - Trust Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4432395405"
+  },
   "jiostar:b263e8d2e7b9": {
    "company": "JioStar",
    "first_seen": "2026-11-06",
@@ -158550,6 +158619,19 @@
    "title": "Software Developer",
    "url": "https://www.naukri.com/job-listings-software-developer-jobaaj-com-hyderabad-pune-bengaluru-0-to-1-years-261026000185",
    "workplace": "Work From Office"
+  },
+  "jobaaj-com:c3e21d1fb6a9": {
+   "company": "Jobaaj.com",
+   "first_seen": "2026-12-27",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer J151",
+   "url": "https://www.linkedin.com/jobs/view/4505531189"
   },
   "jobaaj-com:c8ac5c7b8c85": {
    "company": "Jobaaj.com",
@@ -180575,6 +180657,19 @@
    "tier": "mid",
    "title": "Software Engineer 2",
    "url": "https://www.linkedin.com/jobs/view/4480360923"
+  },
+  "microsoft:3a5507fae46e": {
+   "company": "Microsoft",
+   "first_seen": "2026-12-27",
+   "location": "Hyderabad, Telangana, India",
+   "posted_at": "2026-12-25",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer - GitHub",
+   "url": "https://www.linkedin.com/jobs/view/4490354716"
   },
   "microsoft:4349e7410420": {
    "company": "Microsoft",
@@ -206978,6 +207073,18 @@
    "title": "Software Engineer",
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731"
   },
+  "paypal:54e1eb9b4f56": {
+   "company": "PayPal",
+   "first_seen": "2026-12-27",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2026-12-17",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer, Fullstack",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1"
+  },
   "paypal:555b477561d3": {
    "company": "PayPal",
    "first_seen": "2026-12-23",
@@ -228726,6 +228833,19 @@
    "tier": "mid",
    "title": "Product Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4475199449"
+  },
+  "saatvik-agro:b00efd2f8b03": {
+   "company": "Saatvik Agro",
+   "first_seen": "2026-12-27",
+   "location": "Noida, Uttar Pradesh, India",
+   "posted_at": "2026-12-27",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505525561"
   },
   "saatvik-agro:ebeec82b3625": {
    "company": "Saatvik Agro",
@@ -273652,6 +273772,19 @@
    "title": "Java Backend Developer",
    "url": "https://usource.ripplehire.com/candidate/?token=DPrQQlA3qCsiKCEdAnaO&lang=en&source=INDEED&ref=INDEED#detail/job/68135"
   },
+  "ust:69ea33a7a57a": {
+   "company": "UST",
+   "first_seen": "2026-12-27",
+   "location": "Trivandrum, Kerala, India",
+   "posted_at": "2026-12-26",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead II - Software Engineering- Java- High throughput, Low Latency",
+   "url": "https://www.linkedin.com/jobs/view/4488530747"
+  },
   "ust:6aa08d621074": {
    "company": "UST",
    "first_seen": "2026-11-05",
@@ -293246,7 +293379,7 @@
   },
   "Agoda": {
    "best": 360,
-   "last": 295,
+   "last": 294,
    "last_ok": "2026-12-27"
   },
   "Airbnb": {
@@ -293336,7 +293469,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 717,
+   "last": 716,
    "last_ok": "2026-12-27"
   },
   "Datadog": {
@@ -293436,7 +293569,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 36,
+   "last": 30,
    "last_ok": "2026-12-27"
   },
   "Intel": {
@@ -293451,7 +293584,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 150,
+   "last": 112,
    "last_ok": "2026-12-27"
   },
   "Lowe's": {
@@ -293496,7 +293629,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 153,
+   "last": 173,
    "last_ok": "2026-12-27"
   },
   "Netskope": {
@@ -293536,12 +293669,12 @@
   },
   "PayPal": {
    "best": 170,
-   "last": 0,
-   "last_ok": "2026-12-25"
+   "last": 100,
+   "last_ok": "2026-12-27"
   },
   "Paytm": {
    "best": 206,
-   "last": 188,
+   "last": 187,
    "last_ok": "2026-12-27"
   },
   "PubMatic": {
@@ -293566,8 +293699,8 @@
   },
   "Sabre": {
    "best": 45,
-   "last": 0,
-   "last_ok": "2026-12-26"
+   "last": 1,
+   "last_ok": "2026-12-27"
   },
   "Salesforce": {
    "best": 113,
@@ -293576,7 +293709,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 324,
+   "last": 319,
    "last_ok": "2026-12-27"
   },
   "Sarvam AI": {
@@ -293661,7 +293794,7 @@
   },
   "Zscaler": {
    "best": 397,
-   "last": 320,
+   "last": 319,
    "last_ok": "2026-12-27"
   },
   "eBay": {
@@ -293670,6 +293803,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-27T16:30:06Z",
+ "updated": "2026-12-27T17:06:20Z",
  "version": 1
 }
