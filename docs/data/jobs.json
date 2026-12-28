@@ -294157,7 +294157,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 230,
+   "last": 231,
    "last_ok": "2026-12-28"
   },
   "Applied Materials": {
@@ -294237,7 +294237,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 715,
+   "last": 716,
    "last_ok": "2026-12-28"
   },
   "Datadog": {
@@ -294262,7 +294262,7 @@
   },
   "Expedia": {
    "best": 137,
-   "last": 100,
+   "last": 95,
    "last_ok": "2026-12-28"
   },
   "Experian": {
@@ -294571,6 +294571,6 @@
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-28T07:17:40Z",
+ "updated": "2026-12-28T12:14:16Z",
  "version": 1
 }
