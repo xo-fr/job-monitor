@@ -33027,6 +33027,20 @@
    "url": "https://www.naukri.com/job-listings-mern-stack-developer-ally-integrated-solutions-chennai-2-to-4-years-221226030698",
    "workplace": "Work From Office"
   },
+  "almasons:79898c00ab60": {
+   "company": "Almasons",
+   "first_seen": "2026-12-30",
+   "location": "Mangaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Programmer / Software Developer",
+   "url": "https://almasons.com/careers/programmer-experienced",
+   "workplace": "Work From Office"
+  },
   "alo-info-tech-pvt-ltd:ab3e5f35ae76": {
    "comp": "₹10,000 - ₹20,000 / month",
    "company": "Alo Info-Tech Pvt Ltd",
@@ -76070,6 +76084,18 @@
    "title": "Lead Software Engineer",
    "url": "https://jobs.citi.com/job/chennai/lead-software-engineer/287/102286994448"
   },
+  "citi:38ac4931afb1": {
+   "company": "Citi",
+   "first_seen": "2026-12-30",
+   "location": "2 Locations",
+   "posted_at": "2026-12-01",
+   "role": "java",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java React Full Stack Engineer",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Chennai-Tamil-Nadu-India/Java-React-Full-Stack-Engineer_261008093"
+  },
   "citi:3997faafa71f": {
    "company": "Citi",
    "first_seen": "2026-10-13",
@@ -100294,6 +100320,34 @@
    "url": "https://www.naukri.com/job-listings-senior-software-engineer-digital-convergence-technologies-pune-6-to-11-years-211226024492",
    "workplace": "Hybrid"
   },
+  "digital-convergence-technologies:bd22c4b05e66": {
+   "company": "Digital Convergence Technologies",
+   "first_seen": "2026-12-30",
+   "location": "Pune(Mundhwa), India",
+   "posted_at": "2026-12-30",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Backend Engineer (Playback & Monetization)",
+   "url": "https://www.naukri.com/job-listings-senior-backend-engineer-playback-monetization-digital-convergence-technologies-pune-5-to-10-years-301226027989",
+   "workplace": "Work From Office"
+  },
+  "digital-convergence-technologies:c953b0ce55d2": {
+   "company": "Digital Convergence Technologies",
+   "first_seen": "2026-12-30",
+   "location": "Pune(Mundhwa), India",
+   "posted_at": "2026-12-30",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Backend Streaming Engineer",
+   "url": "https://www.naukri.com/job-listings-backend-streaming-engineer-digital-convergence-technologies-pune-5-to-10-years-301226026590",
+   "workplace": "Work From Office"
+  },
   "digital-crats:dacdd53fcca4": {
    "company": "Digital Crats",
    "first_seen": "2026-10-22",
@@ -104550,6 +104604,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-eg-innovations-chennai-5-to-8-years-211026014387",
    "workplace": "Work From Office"
   },
+  "eg-innovations:1a8a5d6cdb97": {
+   "company": "eG Innovations",
+   "first_seen": "2026-12-30",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer - Java",
+   "url": "https://www.naukri.com/job-listings-software-engineer-java-eg-innovations-chennai-2-to-4-years-080525916492",
+   "workplace": "Work From Office"
+  },
   "eg-innovations:7618a4431d06": {
    "company": "eG Innovations",
    "first_seen": "2026-12-04",
@@ -105080,6 +105148,20 @@
    "tier": "mid",
    "title": "Backend Developer (Microservices)",
    "url": "https://www.naukri.com/job-listings-backend-developer-microservices-electreps-bengaluru-0-to-1-years-071126007818",
+   "workplace": "Work From Office"
+  },
+  "electrodrive-powertrain-solutions:db3c08a25eeb": {
+   "company": "Electrodrive Powertrain Solutions",
+   "first_seen": "2026-12-30",
+   "location": "Pune(Hinjewadi), India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Base Software (BSW) Engineer",
+   "url": "https://www.naukri.com/job-listings-lead-base-software-bsw-engineer-electrodrive-powertrain-solutions-pune-5-to-8-years-301226028625",
    "workplace": "Work From Office"
   },
   "electrolux-group:17ccb2cf9bd5": {
@@ -113993,6 +114075,20 @@
    "title": "Java Full Stack Developer",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-experis-pune-chennai-5-to-10-years-151026007808",
    "workplace": "Hybrid"
+  },
+  "experis:7bf98b76b373": {
+   "company": "Experis",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Pune, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-experis-hyderabad-pune-bengaluru-5-to-10-years-301226025783",
+   "workplace": "Work From Office"
   },
   "experis:86aa342cc5eb": {
    "company": "Experis",
@@ -128604,6 +128700,21 @@
    "title": "Java Developer",
    "url": "https://in.indeed.com/viewjob?jk=8ab59a7873b6d515"
   },
+  "gritsys-technologies:0d7a69ace923": {
+   "comp": "₹25,000 - ₹60,000 / month",
+   "company": "Gritsys Technologies",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-30",
+   "location": "TN, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Spring Boot Developer",
+   "url": "https://in.indeed.com/viewjob?jk=58bb8527b4d4247c"
+  },
   "gritsys-technologies:b77f3d0fcbac": {
    "comp": "₹20,000 - ₹75,000 / month",
    "company": "Gritsys Technologies",
@@ -130144,6 +130255,20 @@
    "tier": "lead",
    "title": "TECHNICAL LEAD - FullStack-Java",
    "url": "https://www.linkedin.com/jobs/view/4505494594"
+  },
+  "happiest-minds-technologies:665d44a65ad4": {
+   "company": "Happiest Minds Technologies",
+   "first_seen": "2026-12-30",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "SENIOR SOFTWARE ENGINEER - Power Automate",
+   "url": "https://www.naukri.com/job-listings-senior-software-engineer-power-automate-happiest-minds-technologies-bengaluru-3-to-5-years-301226026971",
+   "workplace": "Work From Office"
   },
   "happiest-minds-technologies:6a46167530ff": {
    "company": "Happiest Minds Technologies",
@@ -145169,6 +145294,34 @@
    "url": "https://infios.wd502.myworkdayjobs.com/en-US/infios/job/Remote-India/Senior-Software-Engineer_JR103039",
    "workplace": "Remote"
   },
+  "inflection-io:77aa41c0442e": {
+   "company": "Inflection.io",
+   "first_seen": "2026-12-30",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-30",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "SDE2-Backend",
+   "url": "https://www.linkedin.com/jobs/view/4507381996"
+  },
+  "inflection:f70b7232d971": {
+   "company": "Inflection",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "SDE2-Backend",
+   "url": "https://jobs.ashbyhq.com/inflectionio/8fdb37d1-b172-4d8f-89d9-794e5e9949e1?utm_source=L9nkmmP6Bz",
+   "workplace": "Remote"
+  },
   "info-edge-india-ltd:58a8185e5284": {
    "comp": "₹10L - ₹15L / yr",
    "company": "Info Edge India Ltd",
@@ -146536,6 +146689,19 @@
    "title": "Java Cloud Senior Developer",
    "url": "https://www.linkedin.com/jobs/view/4471396120"
   },
+  "infosys:0775d1034ab0": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Springboot Microservices",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-258316&sourceId=4010"
+  },
   "infosys:07ae6c936e51": {
    "company": "Infosys",
    "first_seen": "2026-11-14",
@@ -147143,6 +147309,20 @@
    "title": "Java Full stack +Angular",
    "url": "https://www.linkedin.com/jobs/view/4498014346"
   },
+  "infosys:1f76246290e9": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Finacle_Q4FY27_Technology Lead (Java)",
+   "url": "https://www.naukri.com/job-listings-finacle-q4fy27-technology-lead-java-infosys-limited-bengaluru-5-to-8-years-301226920927",
+   "workplace": "Work From Office"
+  },
   "infosys:1fbee46897fb": {
    "company": "Infosys",
    "first_seen": "2026-10-20",
@@ -147212,6 +147392,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-ab-pan-india-infosys-pune-chennai-bengaluru-3-to-8-years-040425019070",
    "workplace": "Work From Office"
   },
+  "infosys:22cfc95c91a8": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java full Stack Developer+ Angular + AWS/Azure",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-angular-aws-azure-infosys-hyderabad-8-to-13-years-301226027244",
+   "workplace": "Hybrid"
+  },
   "infosys:22f2704d83b0": {
    "comp": "₹2L - ₹7L / yr",
    "company": "Infosys",
@@ -147227,6 +147421,20 @@
    "url": "https://www.naukri.com/job-listings-java-developer-hyderabad-infosys-hyderabad-chennai-bengaluru-5-to-9-years-270726029827",
    "workplace": "Hybrid"
   },
+  "infosys:2339673f509f": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java +GCP (5-9 years)",
+   "url": "https://www.naukri.com/job-listings-java-gcp-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226026627",
+   "workplace": "Hybrid"
+  },
   "infosys:23aa95160f90": {
    "company": "Infosys",
    "first_seen": "2026-12-28",
@@ -147240,6 +147448,19 @@
    "title": "Java + Spring boot Developer_2-3yrs",
    "url": "https://www.naukri.com/job-listings-java-spring-boot-developer-2-3yrs-infosys-hyderabad-chennai-bengaluru-2-to-3-years-200826032888",
    "workplace": "Hybrid"
+  },
+  "infosys:23ae89c92fbd": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java + GCP",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-258307&sourceId=4010"
   },
   "infosys:2438377a2847": {
    "company": "Infosys",
@@ -147712,6 +147933,20 @@
    "tier": "mid",
    "title": "Java Backend Developer (Kafka)_2026",
    "url": "https://www.naukri.com/job-listings-java-backend-developer-kafka-2026-infosys-mohali-chandigarh-pune-5-to-10-years-091226057136",
+   "workplace": "Hybrid"
+  },
+  "infosys:36da4704de68": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java+Azure(5-9 years)",
+   "url": "https://www.naukri.com/job-listings-java-azure-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226026395",
    "workplace": "Hybrid"
   },
   "infosys:37784754e138": {
@@ -148696,6 +148931,20 @@
    "url": "https://www.naukri.com/job-listings-java-springboot-lead-infosys-chennai-5-to-9-years-010626922545",
    "workplace": "Work From Office"
   },
+  "infosys:543769e0b604": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "JAVA + AWS (5-9 years)",
+   "url": "https://www.naukri.com/job-listings-java-aws-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226026476",
+   "workplace": "Hybrid"
+  },
   "infosys:54515abb7d53": {
    "company": "Infosys",
    "first_seen": "2026-10-17",
@@ -148762,6 +149011,20 @@
    "tier": "mid",
    "title": "Java Full Stack Developer (React.js) -Nagpur",
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-react-js-nagpur-infosys-indore-nagpur-jaipur-7-to-10-years-171126032903",
+   "workplace": "Hybrid"
+  },
+  "infosys:5698a13a1021": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Spring Boot Microservices Developer(5-15 Years)",
+   "url": "https://www.naukri.com/job-listings-java-spring-boot-microservices-developer-5-15-years-infosys-hyderabad-chennai-bengaluru-10-to-15-years-301226027881",
    "workplace": "Hybrid"
   },
   "infosys:56a8ca0fb624": {
@@ -149894,6 +150157,19 @@
    "title": "Java Developer with AWS",
    "url": "https://www.linkedin.com/jobs/view/4495000227"
   },
+  "infosys:8130fed582c3": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java + Azure",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-258295&sourceId=4010"
+  },
   "infosys:813db1535084": {
    "company": "Infosys",
    "first_seen": "2026-10-05",
@@ -150621,6 +150897,20 @@
    "url": "https://www.naukri.com/job-listings-java-fullstack-react-engineer-infosys-limited-hyderabad-2-to-3-years-081026947318",
    "workplace": "Work From Office"
   },
+  "infosys:9ccfc83e50e8": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer(6 months-2 Years)-Pan India",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-6-months-2-years-pan-india-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226027762",
+   "workplace": "Hybrid"
+  },
   "infosys:9d260372868e": {
    "company": "Infosys",
    "first_seen": "2026-10-05",
@@ -150745,6 +151035,20 @@
    "title": "Java Angular Developer - PAN INDIA",
    "url": "https://www.naukri.com/job-listings-java-angular-developer-pan-india-infosys-hyderabad-pune-bengaluru-4-to-9-years-101025027906",
    "workplace": "Work From Office"
+  },
+  "infosys:a176a4884ff2": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Mysuru, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Full Stack Developer(0-2 Years)-Pan India",
+   "url": "https://www.naukri.com/job-listings-java-full-stack-developer-0-2-years-pan-india-infosys-mysuru-chennai-bengaluru-0-to-2-years-301226027834",
+   "workplace": "Hybrid"
   },
   "infosys:a2050042b3a6": {
    "company": "Infosys",
@@ -151623,6 +151927,19 @@
    "url": "https://www.naukri.com/job-listings-java-selenium-pan-india-infy-infosys-hyderabad-chennai-bengaluru-3-to-8-years-150726038400",
    "workplace": "Work From Office"
   },
+  "infosys:c8731168663b": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java + Reactjs",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-258309&sourceId=4010"
+  },
   "infosys:c88ad649a7d3": {
    "company": "Infosys",
    "first_seen": "2026-10-13",
@@ -151924,6 +152241,19 @@
    "url": "https://www.naukri.com/job-listings-java-full-stack-developer-angular-react-3-8-years-infosys-hyderabad-pune-chennai-3-to-8-years-100826022879",
    "workplace": "Hybrid"
   },
+  "infosys:d3ea8fbb2694": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java +AWS",
+   "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-258311&sourceId=4010"
+  },
   "infosys:d46d4ac23b9a": {
    "company": "Infosys",
    "first_seen": "2026-10-05",
@@ -152143,6 +152473,20 @@
    "tier": "mid",
    "title": "Java Spring Boot + AWS Developer",
    "url": "https://www.naukri.com/job-listings-java-spring-boot-aws-developer-infosys-kolkata-pune-mumbai-all-areas-6-to-11-years-251126030867",
+   "workplace": "Hybrid"
+  },
+  "infosys:dbc77452752c": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java + React (5-9 years)",
+   "url": "https://www.naukri.com/job-listings-java-react-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226026656",
    "workplace": "Hybrid"
   },
   "infosys:dca572023017": {
@@ -153030,6 +153374,20 @@
    "tier": "mid",
    "title": "Power Programmer - Specialist Programmer Java Full Stack (Q3-FY-27)",
    "url": "https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-254802&sourceId=4010"
+  },
+  "infosys:fd5da403dc9f": {
+   "company": "Infosys",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java spring microservices (5-9 Years)",
+   "url": "https://www.naukri.com/job-listings-java-spring-microservices-5-9-years-infosys-hyderabad-chennai-bengaluru-5-to-9-years-301226027882",
+   "workplace": "Hybrid"
   },
   "infosys:fdd632ea47c4": {
    "company": "Infosys",
@@ -168818,6 +169176,21 @@
    "url": "https://www.naukri.com/job-listings-java-developer-kryon-knowledge-works-noida-bengaluru-5-to-7-years-111226035623",
    "workplace": "Work From Office"
   },
+  "kshetrapati-industries:f2639a218139": {
+   "comp": "₹5L - ₹8L / yr",
+   "company": "Kshetrapati Industries",
+   "first_seen": "2026-12-30",
+   "location": "Navi Mumbai, Pune, Mumbai (All Areas), India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Engineer",
+   "url": "https://www.naukri.com/job-listings-software-engineer-kshetrapati-industries-navi-mumbai-pune-mumbai-all-areas-0-to-0-years-301226028435",
+   "workplace": "Work From Office"
+  },
   "ktree-com:633c07dcf2df": {
    "company": "ktree.com",
    "first_seen": "2026-10-27",
@@ -174299,6 +174672,20 @@
    "title": "Java Developer",
    "url": "https://www.naukri.com/job-listings-java-developer-ltm-chennai-6-to-9-years-250826024940",
    "workplace": "Hybrid"
+  },
+  "ltm:316e30f06739": {
+   "company": "LTM",
+   "first_seen": "2026-12-30",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Java Backend Technical Lead - Spring Boot, Microservices, Kafka",
+   "url": "https://www.naukri.com/job-listings-java-backend-technical-lead-spring-boot-microservices-kafka-ltm-chennai-12-to-16-years-301226027133",
+   "workplace": "Work From Office"
   },
   "ltm:330031e0f463": {
    "company": "LTM",
@@ -187065,6 +187452,482 @@
    "url": "https://mdipl.org/job-registration",
    "workplace": "Work From Office"
   },
+  "moxieit-digital:1190508ed123": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Vadodara, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-vadodara-5-to-10-years-301226925704",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:11ee9e950ac4": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Chennai, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-chennai-4-to-9-years-301226924457",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:15dd44a4f929": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Vadodara, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-vadodara-4-to-9-years-301226925863",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:169e9e64632d": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Surat, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-surat-4-to-9-years-301226925500",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:1fbc9871eda6": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Chandigarh, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-chandigarh-4-to-9-years-301226925619",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:20b2da340a8b": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Noida, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-noida-4-to-9-years-301226924305",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:291ab8c40b21": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-hyderabad-5-to-10-years-301226925943",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:2d22a343d602": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Nagpur, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-nagpur-4-to-9-years-301226923206",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:38c8674b374b": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Lucknow, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-lucknow-4-to-9-years-301226923378",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:447bb1f809b6": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Coimbatore, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-coimbatore-4-to-9-years-301226923576",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:44a2d1fff430": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Jaipur, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-jaipur-4-to-9-years-301226923753",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:450ad7d624d5": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Navi Mumbai, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-navi-mumbai-4-to-9-years-301226922849",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:45648d7b8bbe": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Kolkata, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Tech Lead",
+   "url": "https://www.naukri.com/job-listings-full-stack-tech-lead-moxieit-digital-kolkata-10-to-15-years-301226925908",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:46013078b2a1": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Gurugram, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-gurugram-4-to-9-years-301226923021",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:550e4b36c951": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Greater Noida, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-greater-noida-4-to-9-years-301226925995",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:55bbe61d873a": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Kochi, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-kochi-4-to-9-years-301226925332",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:622e582125f5": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Kolkata, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-kolkata-4-to-9-years-301226924015",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:6367dc340652": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Pune, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-pune-4-to-9-years-301226922509",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:70c5e46d895f": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Mumbai Suburban, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-mumbai-suburban-4-to-9-years-301226924893",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:7ae32e936650": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Lucknow, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Tech Lead",
+   "url": "https://www.naukri.com/job-listings-full-stack-tech-lead-moxieit-digital-lucknow-10-to-15-years-301226925418",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:8156ddf58b10": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Mysuru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-mysuru-4-to-9-years-301226924761",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:99e2584bf1eb": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-bengaluru-4-to-9-years-301226922697",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:9c29908f92bc": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Greater Noida, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-greater-noida-5-to-10-years-301226925822",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:af9a9e849fb0": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Jaipur, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Tech Lead",
+   "url": "https://www.naukri.com/job-listings-full-stack-tech-lead-moxieit-digital-jaipur-10-to-15-years-301226925673",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:b61c125b843a": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Vijayawada, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-vijayawada-4-to-9-years-301226925018",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:b92a76421562": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Ahmedabad, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-ahmedabad-4-to-9-years-301226925745",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:c1aa9fb47530": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Surat, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-surat-5-to-10-years-301226925265",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:c410c076e9d8": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Coimbatore, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Tech Lead",
+   "url": "https://www.naukri.com/job-listings-full-stack-tech-lead-moxieit-digital-coimbatore-10-to-15-years-301226925550",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:cb0ca7efeb17": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Mumbai, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates",
+   "url": "https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-mumbai-4-to-9-years-301226924609",
+   "workplace": "Work From Office"
+  },
+  "moxieit-digital:cb7e397afcf4": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Chandigarh, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-chandigarh-5-to-10-years-301226925457",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:cc7f5e03d922": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Ahmedabad, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-ahmedabad-5-to-10-years-301226925576",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:e2dbde5e6a73": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Pune, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend (AWS)_C2H-Immediate Joiners_Bangalore",
+   "url": "https://www.naukri.com/job-listings-java-backend-aws-c2h-immediate-joiners-bangalore-moxieit-digital-pune-5-to-10-years-301226926107",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:f154332f97c2": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Full Stack Tech Lead",
+   "url": "https://www.naukri.com/job-listings-full-stack-tech-lead-moxieit-digital-hyderabad-chennai-bengaluru-10-to-15-years-301226926343",
+   "workplace": "Hybrid"
+  },
+  "moxieit-digital:fcb6bac8b46a": {
+   "company": "Moxieit Digital",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backbase developer",
+   "url": "https://www.naukri.com/job-listings-java-backbase-developer-moxieit-digital-hyderabad-chennai-bengaluru-5-to-10-years-301226926145",
+   "workplace": "Hybrid"
+  },
   "moxizo:4b2b658d5c2d": {
    "company": "Moxizo",
    "employment_type": "Full-time",
@@ -191852,6 +192715,21 @@
    "title": "Java Developer (Core Java + SQL)",
    "url": "https://www.naukri.com/job-listings-java-developer-core-java-sql-ncs-softsolutions-mumbai-chennai-2-to-3-years-181126017082",
    "workplace": "Work From Office"
+  },
+  "nebula-finance-ai:873829e9a925": {
+   "comp": "₹8L - ₹12L / yr",
+   "company": "Nebula Finance AI",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=70c1386e49b78473"
   },
   "nec-corporation:0779a05a807f": {
    "company": "NEC Corporation",
@@ -201845,6 +202723,7 @@
    "workplace": "Work From Office"
   },
   "nxtwave-disruptive-technologies:dae7bc245d82": {
+   "comp": "₹6L - ₹8L / yr",
    "company": "Nxtwave Disruptive Technologies",
    "first_seen": "2026-11-28",
    "location": "Hyderabad, India",
@@ -230568,6 +231447,19 @@
    "url": "https://roboclickinfotech.com/careers/job/89?source=HRRecruiter",
    "workplace": "Work From Office"
   },
+  "robomq:2b1f6e060b16": {
+   "company": "RoboMQ",
+   "first_seen": "2026-12-30",
+   "location": "Jaipur, Rajasthan, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4507376223"
+  },
   "robomq:799358ff2139": {
    "company": "RoboMQ",
    "first_seen": "2026-10-02",
@@ -235207,6 +236099,20 @@
    "tier": "senior",
    "title": "Software Development Engineer 3, Samvaad",
    "url": "https://www.linkedin.com/jobs/view/4486509105"
+  },
+  "sarvam:21c5e86571cd": {
+   "company": "Sarvam",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-30",
+   "location": "KA, India",
+   "posted_at": "2026-12-30",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Software Development Engineer 3, Enterprise Platform",
+   "url": "https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8?utm_source=DEOx3xoke9"
   },
   "sarvam:8361ba56e834": {
    "company": "Sarvam",
@@ -246668,6 +247574,20 @@
    "title": "Software Engineer - NDC Travel",
    "url": "https://www.linkedin.com/jobs/view/4503679040"
   },
+  "sov-technologies:f695ee195aa8": {
+   "company": "Sov Technologies",
+   "first_seen": "2026-12-30",
+   "location": "Pune, Chennai, Coimbatore, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Backend Developer",
+   "url": "https://arnnimasolution.com/careers",
+   "workplace": "Work From Office"
+  },
   "soxo:00b234b2b1b1": {
    "company": "Soxo",
    "first_seen": "2026-11-21",
@@ -254715,6 +255635,19 @@
    "title": "Java Lead Developer",
    "url": "https://in.indeed.com/viewjob?jk=3d8dcf74cf225793"
   },
+  "talent-hire-rpo:b0d140b85240": {
+   "company": "Talent Hire RPO",
+   "first_seen": "2026-12-30",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Developer – Spring Boot, Kafka (PIM / Akeneo)",
+   "url": "https://www.linkedin.com/jobs/view/4505360283"
+  },
   "talent-hr-networks:e9289d3abd08": {
    "company": "Talent Hr Networks",
    "first_seen": "2026-12-08",
@@ -262396,6 +263329,20 @@
    "url": "https://www.naukri.com/job-listings-full-stack-java-lead-techhire-global-gurugram-10-to-15-years-281026034295",
    "workplace": "Work From Office"
   },
+  "techila-global-services:01caf53ec2a6": {
+   "company": "Techila Global Services",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-30",
+   "location": "India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "mid",
+   "title": "Java Developer with Kafka Streams | 5–10 yrs | Full-time",
+   "url": "https://techilaservices.com/careers/java-developer-with-kafka-streams-5-10-yrs-india-jb002367"
+  },
   "techila-global-services:0c5475646bdd": {
    "company": "Techila Global Services",
    "employment_type": "Full-time",
@@ -265516,6 +266463,20 @@
    "title": "Lead Java Developer",
    "url": "https://www.naukri.com/job-listings-lead-java-developer-tekskills-noida-10-to-16-years-131026928798",
    "workplace": "Work From Office"
+  },
+  "tekskills:a2ceb24d747e": {
+   "company": "Tekskills",
+   "first_seen": "2026-12-30",
+   "location": "Hyderabad, Chennai, Bengaluru, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Fullstack Developer",
+   "url": "https://www.naukri.com/job-listings-fullstack-developer-tekskills-hyderabad-chennai-bengaluru-8-to-13-years-301226026499",
+   "workplace": "Hybrid"
   },
   "tekskills:a3c1bad6c14f": {
    "comp": "₹8L - ₹12L / yr",
@@ -269311,6 +270272,20 @@
    "tier": "senior",
    "title": "IND Senior Software Engineer",
    "url": "https://www.jointhehartford.com/job/7000/ind-senior-software-engineer-data-analytics-in-telangana-hyderabad/"
+  },
+  "the-hartford:ca286dc64923": {
+   "company": "The Hartford",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-30",
+   "location": "TS, India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer/Guidewire",
+   "url": "https://www.jointhehartford.com/job/7962/lead-software-engineer-guidewire-information-technology-in-telangana-hyderabad/"
   },
   "the-hunter:8dc5fbb66ac1": {
    "comp": "₹50L - ₹100L / yr",
@@ -274295,6 +275270,21 @@
    "url": "https://www.naukri.com/job-listings-technology-lead-mern-stack-developer-truquantum-it-private-limited-mohali-6-to-10-years-290926014217",
    "workplace": "Work From Office"
   },
+  "trusted-aerospace-engineering:b78cb496a2ab": {
+   "comp": "₹6L - ₹15L / yr",
+   "company": "Trusted Aerospace Engineering",
+   "first_seen": "2026-12-30",
+   "location": "Sriperumbudur, India",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Aerospace NC Programmer  CATIA V5 and Vericut",
+   "url": "https://www.naukri.com/job-listings-senior-aerospace-nc-programmer-catia-v5-and-vericut-trusted-aerospace-engineering-sriperumbudur-6-to-11-years-231226002107",
+   "workplace": "Work From Office"
+  },
   "trutalent-ai:d91c34d872dc": {
    "company": "TruTalent.ai",
    "first_seen": "2026-10-17",
@@ -274320,6 +275310,19 @@
    "tier": "senior",
    "title": "Senior Software Engineer (Full Stack) – Clinical Intelligence",
    "url": "https://www.linkedin.com/jobs/view/4457285386"
+  },
+  "truveta:baef26813773": {
+   "company": "Truveta",
+   "first_seen": "2026-12-30",
+   "location": "TS, India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Engineer (Full-Stack)",
+   "url": "https://grnh.se/13lbmqy74us"
   },
   "truveta:bb2d00db6057": {
    "company": "Truveta",
@@ -279019,6 +280022,20 @@
    "tier": "lead",
    "title": "Lead I - Software Engineering",
    "url": "https://usource.ripplehire.com/candidate/?token=lwEhEPQbifDN2uNDffBH&lang=en&source=INDEED&ref=INDEED#detail/job/68063",
+   "workplace": "Work From Office"
+  },
+  "ust:b02ba500ac6e": {
+   "company": "UST",
+   "first_seen": "2026-12-30",
+   "location": "Thiruvananthapuram, India",
+   "posted_at": "2026-12-30",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead I - Soft engg - Java Backend Capital Market/Fin Service/Banking",
+   "url": "https://usource.ripplehire.com/candidate/?token=tW9pDapUrdIauOK07Wzb&lang=en#detail/job/68925",
    "workplace": "Work From Office"
   },
   "ust:b0bfece96267": {
@@ -294092,6 +295109,21 @@
    "title": "Senior Full Stack Developer",
    "url": "https://www.linkedin.com/jobs/view/4489738110"
   },
+  "xpertdox:8dfacc8eef8b": {
+   "comp": "₹15L - ₹25L / yr",
+   "company": "Xpertdox",
+   "first_seen": "2026-12-30",
+   "location": "Noida(Sector 142), India",
+   "posted_at": "2026-12-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Full Stack Developer",
+   "url": "https://www.naukri.com/job-listings-full-stack-developer-xpertdox-noida-2-to-4-years-021224014989",
+   "workplace": "Work From Office"
+  },
   "xpertlab-technologies:7cac35b92610": {
    "company": "Xpertlab Technologies",
    "first_seen": "2026-12-09",
@@ -298522,7 +299554,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 231,
+   "last": 229,
    "last_ok": "2026-12-30"
   },
   "Applied Materials": {
@@ -298562,8 +299594,8 @@
   },
   "Broadridge": {
    "best": 42,
-   "last": 0,
-   "last_ok": "2026-12-27"
+   "last": 14,
+   "last_ok": "2026-12-30"
   },
   "CRED": {
    "best": 16,
@@ -298572,7 +299604,7 @@
   },
   "Capital One": {
    "best": 264,
-   "last": 226,
+   "last": 220,
    "last_ok": "2026-12-30"
   },
   "Ciena": {
@@ -298587,8 +299619,8 @@
   },
   "Citi": {
    "best": 292,
-   "last": 0,
-   "last_ok": "2026-12-16"
+   "last": 100,
+   "last_ok": "2026-12-30"
   },
   "Cloudflare": {
    "best": 563,
@@ -298602,12 +299634,12 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 685,
+   "last": 683,
    "last_ok": "2026-12-30"
   },
   "Datadog": {
    "best": 445,
-   "last": 373,
+   "last": 372,
    "last_ok": "2026-12-30"
   },
   "Deutsche Bank": {
@@ -298622,12 +299654,12 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 297,
+   "last": 296,
    "last_ok": "2026-12-30"
   },
   "Expedia": {
    "best": 137,
-   "last": 86,
+   "last": 85,
    "last_ok": "2026-12-30"
   },
   "Experian": {
@@ -298682,7 +299714,7 @@
   },
   "Harvey": {
    "best": 397,
-   "last": 322,
+   "last": 325,
    "last_ok": "2026-12-30"
   },
   "Hevo Data": {
@@ -298702,7 +299734,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 151,
+   "last": 140,
    "last_ok": "2026-12-30"
   },
   "Intel": {
@@ -298717,7 +299749,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 173,
+   "last": 36,
    "last_ok": "2026-12-30"
   },
   "Lowe's": {
@@ -298747,7 +299779,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 430,
+   "last": 432,
    "last_ok": "2026-12-30"
   },
   "Morgan Stanley": {
@@ -298762,7 +299794,7 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 361,
+   "last": 328,
    "last_ok": "2026-12-30"
   },
   "Netskope": {
@@ -298797,7 +299829,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 309,
+   "last": 307,
    "last_ok": "2026-12-30"
   },
   "PayPal": {
@@ -298812,7 +299844,7 @@
   },
   "PubMatic": {
    "best": 86,
-   "last": 84,
+   "last": 83,
    "last_ok": "2026-12-30"
   },
   "Red Hat": {
@@ -298822,12 +299854,12 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 253,
+   "last": 252,
    "last_ok": "2026-12-30"
   },
   "Rubrik": {
    "best": 241,
-   "last": 233,
+   "last": 234,
    "last_ok": "2026-12-30"
   },
   "Sabre": {
@@ -298842,7 +299874,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 314,
+   "last": 311,
    "last_ok": "2026-12-30"
   },
   "Sarvam AI": {
@@ -298862,7 +299894,7 @@
   },
   "Snowflake": {
    "best": 418,
-   "last": 392,
+   "last": 391,
    "last_ok": "2026-12-30"
   },
   "State Street": {
@@ -298872,12 +299904,12 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 720,
+   "last": 719,
    "last_ok": "2026-12-30"
   },
   "Target": {
    "best": 76,
-   "last": 5,
+   "last": 30,
    "last_ok": "2026-12-30"
   },
   "Thomson Reuters": {
@@ -298887,7 +299919,7 @@
   },
   "Toast": {
    "best": 358,
-   "last": 298,
+   "last": 289,
    "last_ok": "2026-12-30"
   },
   "Twilio": {
@@ -298897,7 +299929,7 @@
   },
   "Verizon": {
    "best": 150,
-   "last": 120,
+   "last": 119,
    "last_ok": "2026-12-30"
   },
   "Waymo": {
@@ -298927,7 +299959,7 @@
   },
   "Zscaler": {
    "best": 397,
-   "last": 313,
+   "last": 309,
    "last_ok": "2026-12-30"
   },
   "eBay": {
@@ -298936,6 +299968,6 @@
    "last_ok": "2026-12-29"
   }
  },
- "updated": "2026-12-30T13:04:48Z",
+ "updated": "2026-12-30T19:52:37Z",
  "version": 1
 }
