@@ -301722,7 +301722,7 @@
   },
   "Amazon": {
    "best": 249,
-   "last": 229,
+   "last": 230,
    "last_ok": "2026-12-31"
   },
   "Applied Materials": {
@@ -301802,7 +301802,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 682,
+   "last": 683,
    "last_ok": "2026-12-31"
   },
   "Datadog": {
@@ -301862,7 +301862,7 @@
   },
   "Google": {
    "best": 105,
-   "last": 100,
+   "last": 97,
    "last_ok": "2026-12-31"
   },
   "Groww": {
@@ -302037,7 +302037,7 @@
   },
   "Salesforce": {
    "best": 113,
-   "last": 66,
+   "last": 65,
    "last_ok": "2026-12-31"
   },
   "Samsara": {
@@ -302136,6 +302136,6 @@
    "last_ok": "2026-12-29"
   }
  },
- "updated": "2026-12-31T18:03:50Z",
+ "updated": "2026-12-31T18:58:39Z",
  "version": 1
 }
