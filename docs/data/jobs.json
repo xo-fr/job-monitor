@@ -164927,6 +164927,19 @@
    "title": "Software Engineer III - Fullstack, AWS",
    "url": "https://JPMorganChase.contacthr.com/154493745"
   },
+  "jpmorganchase:97f70d07fc10": {
+   "company": "JPMorganChase",
+   "first_seen": "2027-01-02",
+   "location": "Bengaluru, Karnataka, India",
+   "posted_at": "2027-01-01",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "lead",
+   "title": "Lead Software Engineer-Java Backend / Full Stack Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4507897912"
+  },
   "jpmorganchase:984888d89a53": {
    "company": "JPMorganChase",
    "first_seen": "2026-10-26",
@@ -182953,6 +182966,20 @@
    "tier": "senior",
    "title": "Senior Software Development Engineer| NR-2026-0280 (0)",
    "url": "https://www.linkedin.com/jobs/view/4484081165"
+  },
+  "mediamint:7090cdb2d787": {
+   "company": "Mediamint",
+   "first_seen": "2027-01-02",
+   "location": "Hyderabad, India",
+   "posted_at": "2027-01-01",
+   "role": "platform",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Platform Engineer",
+   "url": "https://www.naukri.com/job-listings-platform-engineer-mediamint-hyderabad-2-to-7-years-010127008452",
+   "workplace": "Work From Office"
   },
   "mediamint:a628ebf105e9": {
    "company": "MediaMint",
@@ -302580,27 +302607,27 @@
   },
   "Adobe": {
    "best": 80,
-   "last": 5,
+   "last": 0,
    "last_ok": "2027-01-01"
   },
   "Agoda": {
    "best": 360,
    "last": 285,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Airbnb": {
    "best": 217,
    "last": 197,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Amazon": {
    "best": 249,
    "last": 230,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Applied Materials": {
    "best": 134,
-   "last": 6,
+   "last": 0,
    "last_ok": "2027-01-01"
   },
   "Athenahealth": {
@@ -302611,7 +302638,7 @@
   "Atlan": {
    "best": 10,
    "last": 6,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Autodesk": {
    "best": 37,
@@ -302620,12 +302647,12 @@
   },
   "Barclays": {
    "best": 240,
-   "last": 0,
-   "last_ok": "2026-12-30"
+   "last": 127,
+   "last_ok": "2027-01-02"
   },
   "BlackRock": {
    "best": 166,
-   "last": 12,
+   "last": 0,
    "last_ok": "2027-01-01"
   },
   "Boeing": {
@@ -302641,12 +302668,12 @@
   "CRED": {
    "best": 16,
    "last": 12,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Capital One": {
    "best": 264,
    "last": 217,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Ciena": {
    "best": 16,
@@ -302666,22 +302693,22 @@
   "Cloudflare": {
    "best": 563,
    "last": 531,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Coinbase": {
    "best": 286,
    "last": 211,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Databricks": {
    "best": 929,
    "last": 683,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Datadog": {
    "best": 445,
    "last": 373,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Deutsche Bank": {
    "best": 162,
@@ -302691,22 +302718,22 @@
   "Druva": {
    "best": 38,
    "last": 19,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Elastic": {
    "best": 430,
    "last": 293,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Expedia": {
    "best": 137,
    "last": 73,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Experian": {
    "best": 100,
    "last": 100,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Fidelity": {
    "best": 18,
@@ -302716,32 +302743,32 @@
   "Fivetran": {
    "best": 210,
    "last": 169,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Flexport": {
    "best": 236,
    "last": 236,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Freshworks": {
    "best": 100,
    "last": 100,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "GitLab": {
    "best": 259,
    "last": 242,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Google": {
    "best": 105,
    "last": 97,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Groww": {
    "best": 11,
    "last": 9,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "HP": {
    "best": 99,
@@ -302751,32 +302778,32 @@
   "HackerRank": {
    "best": 33,
    "last": 30,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Harvey": {
    "best": 397,
    "last": 324,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Hevo Data": {
    "best": 55,
    "last": 38,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "HighRadius": {
    "best": 80,
    "last": 58,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "InMobi": {
    "best": 82,
    "last": 55,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 65,
-   "last_ok": "2027-01-01"
+   "last": 58,
+   "last_ok": "2027-01-02"
   },
   "Intel": {
    "best": 202,
@@ -302786,16 +302813,16 @@
   "Komodo Health": {
    "best": 30,
    "last": 21,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 42,
-   "last_ok": "2027-01-01"
+   "last": 49,
+   "last_ok": "2027-01-02"
   },
   "Lowe's": {
    "best": 166,
-   "last": 33,
+   "last": 0,
    "last_ok": "2027-01-01"
   },
   "Mastercard": {
@@ -302806,22 +302833,22 @@
   "Meesho": {
    "best": 65,
    "last": 61,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Mindtickle": {
    "best": 22,
    "last": 16,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Mixpanel": {
    "best": 66,
    "last": 42,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "MongoDB": {
    "best": 456,
    "last": 426,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Morgan Stanley": {
    "best": 102,
@@ -302835,23 +302862,23 @@
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 332,
-   "last_ok": "2027-01-01"
+   "last": 333,
+   "last_ok": "2027-01-02"
   },
   "Netskope": {
    "best": 154,
    "last": 126,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "New Relic": {
    "best": 59,
-   "last": 35,
-   "last_ok": "2027-01-01"
+   "last": 34,
+   "last_ok": "2027-01-02"
   },
   "NielsenIQ": {
    "best": 100,
    "last": 100,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Nike": {
    "best": 180,
@@ -302861,7 +302888,7 @@
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Nvidia": {
    "best": 169,
@@ -302871,22 +302898,22 @@
   "Okta": {
    "best": 400,
    "last": 306,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "PayPal": {
    "best": 170,
    "last": 72,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Paytm": {
    "best": 206,
    "last": 189,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "PubMatic": {
    "best": 86,
    "last": 82,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Red Hat": {
    "best": 9,
@@ -302895,13 +302922,13 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 251,
-   "last_ok": "2027-01-01"
+   "last": 247,
+   "last_ok": "2027-01-02"
   },
   "Rubrik": {
    "best": 241,
    "last": 239,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Sabre": {
    "best": 45,
@@ -302911,32 +302938,32 @@
   "Salesforce": {
    "best": 113,
    "last": 65,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Samsara": {
    "best": 340,
-   "last": 306,
-   "last_ok": "2027-01-01"
+   "last": 310,
+   "last_ok": "2027-01-02"
   },
   "Sarvam AI": {
    "best": 60,
    "last": 48,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "ServiceNow": {
    "best": 100,
    "last": 1,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Sigmoid": {
    "best": 49,
    "last": 46,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Snowflake": {
    "best": 418,
    "last": 390,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "State Street": {
    "best": 161,
@@ -302945,8 +302972,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 717,
-   "last_ok": "2027-01-01"
+   "last": 716,
+   "last_ok": "2027-01-02"
   },
   "Target": {
    "best": 76,
@@ -302961,22 +302988,22 @@
   "Toast": {
    "best": 358,
    "last": 283,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Twilio": {
    "best": 148,
    "last": 111,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Verizon": {
    "best": 150,
    "last": 115,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Waymo": {
    "best": 382,
    "last": 292,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Wells Fargo": {
    "best": 123,
@@ -302991,17 +303018,17 @@
   "Yugabyte": {
    "best": 21,
    "last": 21,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Zeta": {
    "best": 38,
    "last": 31,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "Zscaler": {
    "best": 397,
    "last": 303,
-   "last_ok": "2027-01-01"
+   "last_ok": "2027-01-02"
   },
   "eBay": {
    "best": 108,
@@ -303009,6 +303036,6 @@
    "last_ok": "2026-12-29"
   }
  },
- "updated": "2027-01-01T17:40:08Z",
+ "updated": "2027-01-02T00:00:41Z",
  "version": 1
 }
