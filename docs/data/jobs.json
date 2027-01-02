@@ -231256,6 +231256,20 @@
    "title": "Sr Software Engineer – Backend",
    "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000164231158-sr-software-engineer-backend"
   },
+  "renew-coder:0ff2c5318454": {
+   "company": "Renew Coder",
+   "first_seen": "2027-01-02",
+   "location": "Bathinda, India",
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "mid",
+   "title": "Developers",
+   "url": "https://www.renewcoder.com/careers",
+   "workplace": "Work From Office"
+  },
   "renew-coder:50930f02b299": {
    "company": "Renew Coder",
    "first_seen": "2026-10-06",
@@ -260426,6 +260440,19 @@
    "tier": "mid",
    "title": "Specialist Java API AWS Engineer",
    "url": "https://in.indeed.com/viewjob?jk=f9ca243783de3c18"
+  },
+  "taskverse:9b24c0b5f320": {
+   "company": "TaskVerse",
+   "first_seen": "2027-01-02",
+   "location": "India",
+   "posted_at": "2027-01-02",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4507963525"
   },
   "tata-advanced-systems-tasl:0434bbff0bcc": {
    "company": "Tata Advanced Systems (TASL)",
@@ -300732,6 +300759,7 @@
   },
   "zensar-technologies:7bfffa63437b": {
    "company": "Zensar Technologies",
+   "employment_type": "Full-time",
    "first_seen": "2026-12-31",
    "location": "India",
    "posted_at": "2026-12-31",
@@ -302642,12 +302670,12 @@
   },
   "Autodesk": {
    "best": 37,
-   "last": 0,
-   "last_ok": "2026-12-16"
+   "last": 1,
+   "last_ok": "2027-01-02"
   },
   "Barclays": {
    "best": 240,
-   "last": 127,
+   "last": 12,
    "last_ok": "2027-01-02"
   },
   "BlackRock": {
@@ -302697,7 +302725,7 @@
   },
   "Coinbase": {
    "best": 286,
-   "last": 211,
+   "last": 210,
    "last_ok": "2027-01-02"
   },
   "Databricks": {
@@ -302757,7 +302785,7 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 242,
+   "last": 240,
    "last_ok": "2027-01-02"
   },
   "Google": {
@@ -302802,7 +302830,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 58,
+   "last": 54,
    "last_ok": "2027-01-02"
   },
   "Intel": {
@@ -302817,13 +302845,13 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 49,
+   "last": 44,
    "last_ok": "2027-01-02"
   },
   "Lowe's": {
    "best": 166,
-   "last": 0,
-   "last_ok": "2027-01-01"
+   "last": 2,
+   "last_ok": "2027-01-02"
   },
   "Mastercard": {
    "best": 273,
@@ -302857,12 +302885,12 @@
   },
   "Motorola Solutions": {
    "best": 8,
-   "last": 0,
-   "last_ok": "2026-12-23"
+   "last": 1,
+   "last_ok": "2027-01-02"
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 333,
+   "last": 349,
    "last_ok": "2027-01-02"
   },
   "Netskope": {
@@ -302902,7 +302930,7 @@
   },
   "PayPal": {
    "best": 170,
-   "last": 72,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "Paytm": {
@@ -302917,8 +302945,8 @@
   },
   "Red Hat": {
    "best": 9,
-   "last": 0,
-   "last_ok": "2026-12-31"
+   "last": 4,
+   "last_ok": "2027-01-02"
   },
   "Roblox": {
    "best": 277,
@@ -302942,7 +302970,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 310,
+   "last": 311,
    "last_ok": "2027-01-02"
   },
   "Sarvam AI": {
@@ -302967,8 +302995,8 @@
   },
   "State Street": {
    "best": 161,
-   "last": 0,
-   "last_ok": "2026-12-19"
+   "last": 33,
+   "last_ok": "2027-01-02"
   },
   "Stripe": {
    "best": 795,
@@ -302997,7 +303025,7 @@
   },
   "Verizon": {
    "best": 150,
-   "last": 115,
+   "last": 114,
    "last_ok": "2027-01-02"
   },
   "Waymo": {
@@ -303036,6 +303064,6 @@
    "last_ok": "2026-12-29"
   }
  },
- "updated": "2027-01-02T00:54:26Z",
+ "updated": "2027-01-02T06:58:58Z",
  "version": 1
 }
