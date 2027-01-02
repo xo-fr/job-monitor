@@ -28771,6 +28771,21 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4479931993"
   },
+  "aethryn:bf0e459a0137": {
+   "comp": "₹16L / yr",
+   "company": "Aethryn",
+   "employment_type": "Full-time",
+   "first_seen": "2027-01-02",
+   "location": "GJ, India",
+   "posted_at": "2027-01-02",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Full Stack Software Engineer",
+   "url": "https://in.indeed.com/viewjob?jk=af7d3fea2cffb2c3"
+  },
   "aetram-group-of-companies:f7988514c2f6": {
    "company": "Aetram Group Of Companies",
    "first_seen": "2026-10-15",
@@ -92831,6 +92846,21 @@
    "title": "Senior Full Stack Developer",
    "url": "https://jobs.smartrecruiters.com/CRUX1/744000163873948-senior-full-stack-developer-",
    "workplace": "Remote"
+  },
+  "crypto-india-exchange:66092e8483a2": {
+   "comp": "₹60,000 - ₹80,000 / yr",
+   "company": "Crypto India Exchange",
+   "first_seen": "2027-01-02",
+   "location": "Jaipur(C Scheme), India",
+   "posted_at": "2027-01-02",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-naukri",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Backend Developer",
+   "url": "https://www.naukri.com/job-listings-senior-backend-developer-crypto-india-exchange-jaipur-5-to-10-years-020127007294",
+   "workplace": "Work From Office"
   },
   "crypto:b1a37ad2897d": {
    "comp": "₹12L - ₹16.8L / yr",
@@ -189936,6 +189966,21 @@
    "title": "Lead Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4486027290"
   },
+  "mtk-it-service:c1e6fcd45088": {
+   "comp": "₹30,000 - ₹50,000 / month",
+   "company": "MTK IT Service",
+   "employment_type": "Full-time",
+   "first_seen": "2027-01-02",
+   "location": "MH, India",
+   "posted_at": "2027-01-02",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-indeed",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Software Developer",
+   "url": "https://in.indeed.com/viewjob?jk=92fe5c008f945255"
+  },
   "mufg-pension-market-services:59da47b0c21e": {
    "company": "MUFG Pension & Market Services",
    "first_seen": "2026-11-19",
@@ -230399,6 +230444,19 @@
    "title": "Senior Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4482537852"
   },
+  "reknomics:a5c73119aa93": {
+   "company": "RekNomics",
+   "first_seen": "2027-01-02",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted_at": "2027-01-02",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Backend Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506044183"
+  },
   "reknomics:bea72b86bf2a": {
    "comp": "₹20L - ₹35L / yr",
    "company": "RekNomics",
@@ -234704,6 +234762,19 @@
    "tier": "mid",
    "title": "Product Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4475199449"
+  },
+  "saatvik-agro:a83e4807dca0": {
+   "company": "Saatvik Agro",
+   "first_seen": "2027-01-02",
+   "location": "Noida, Uttar Pradesh, India",
+   "posted_at": "2027-01-02",
+   "role": "java",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "senior",
+   "title": "Senior Java Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4507153390"
   },
   "saatvik-agro:b00efd2f8b03": {
    "company": "Saatvik Agro",
@@ -302670,12 +302741,12 @@
   },
   "Autodesk": {
    "best": 37,
-   "last": 1,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "Barclays": {
    "best": 240,
-   "last": 12,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "BlackRock": {
@@ -302735,7 +302806,7 @@
   },
   "Datadog": {
    "best": 445,
-   "last": 373,
+   "last": 378,
    "last_ok": "2027-01-02"
   },
   "Deutsche Bank": {
@@ -302830,7 +302901,7 @@
   },
   "Indeed India (JobSpy)": {
    "best": 283,
-   "last": 54,
+   "last": 35,
    "last_ok": "2027-01-02"
   },
   "Intel": {
@@ -302845,12 +302916,12 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 509,
-   "last": 44,
+   "last": 53,
    "last_ok": "2027-01-02"
   },
   "Lowe's": {
    "best": 166,
-   "last": 2,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "Mastercard": {
@@ -302885,12 +302956,12 @@
   },
   "Motorola Solutions": {
    "best": 8,
-   "last": 1,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "Naukri (JobSpy)": {
    "best": 453,
-   "last": 349,
+   "last": 190,
    "last_ok": "2027-01-02"
   },
   "Netskope": {
@@ -302945,7 +303016,7 @@
   },
   "Red Hat": {
    "best": 9,
-   "last": 4,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "Roblox": {
@@ -302970,7 +303041,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 311,
+   "last": 310,
    "last_ok": "2027-01-02"
   },
   "Sarvam AI": {
@@ -302995,7 +303066,7 @@
   },
   "State Street": {
    "best": 161,
-   "last": 33,
+   "last": 0,
    "last_ok": "2027-01-02"
   },
   "Stripe": {
@@ -303015,7 +303086,7 @@
   },
   "Toast": {
    "best": 358,
-   "last": 283,
+   "last": 282,
    "last_ok": "2027-01-02"
   },
   "Twilio": {
@@ -303055,7 +303126,7 @@
   },
   "Zscaler": {
    "best": 397,
-   "last": 303,
+   "last": 304,
    "last_ok": "2027-01-02"
   },
   "eBay": {
@@ -303064,6 +303135,6 @@
    "last_ok": "2026-12-29"
   }
  },
- "updated": "2027-01-02T08:16:20Z",
+ "updated": "2027-01-02T15:41:19Z",
  "version": 1
 }
